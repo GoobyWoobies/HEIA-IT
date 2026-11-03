@@ -67,7 +67,7 @@ Java : bases du langage, orienté objet et bonnes pratiques.
 {% column %}
 #### [Téléinformatique](teleinformatique/README.md)
 
-Réseaux locaux et Wireshark, Ethernet à l'oscilloscope, fibre optique, Nyquist, Shannon et Hamming.
+Réseaux locaux et Wireshark, Ethernet à l'oscilloscope, fibre optique, Nyquist, Shannon et Hamming. [3 TE blancs](teleinformatique/evaluations/evaluations.md) corrigés.
 
 #### [Technique Numérique](technique-numerique/README.md)
 
@@ -107,7 +107,7 @@ Culture générale d'entreprise et droit appliqué à l'informatique.
 | ---------- | --------------------------- | --------------------------------------------------------------------- |
 | ISC        | Méthodologie et Sécurité IT | <mark style="color:green;">Linux & Shell, Docker</mark>               |
 | ISC        | Programmation               | <mark style="color:green;">15 chapitres</mark>                        |
-| ISC        | Téléinformatique            | <mark style="color:green;">5 thèmes (26 pages), TP01 à TP03 corrigés</mark> |
+| ISC        | Téléinformatique            | <mark style="color:green;">5 thèmes (26 pages), TP01 à TP03 corrigés, 3 TE blancs</mark> |
 | ISC        | Technique Numérique         | <mark style="color:green;">Concepts de base (3), codage des nombres (8)</mark> |
 | Autres     | Allemand                    | <mark style="color:green;">Conjugaison (5), grammaire (2), vocabulaire (1)</mark> |
 | Autres     | Anglais                     | <mark style="color:green;">Conjugaison (9), grammaire (8)</mark>          |
@@ -171,7 +171,8 @@ Les couleurs ont toujours un sens :
 │   ├── reseaux-locaux/
 │   ├── ethernet-physique/
 │   ├── fibre-optique/
-│   └── transmission-et-codage/
+│   ├── transmission-et-codage/
+│   └── evaluations/
 ├── technique-numerique/
 │   ├── 01-concepts-de-base/
 │   └── 02-codage-des-nombres/

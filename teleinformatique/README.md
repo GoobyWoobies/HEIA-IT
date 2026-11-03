@@ -51,12 +51,14 @@ flowchart LR
     E --> F["Fibre optique<br/>atténuation, lasers, FTTH, OTDR"]
     T["Transmission et codage<br/>dB, Nyquist, Shannon, Hamming"] -.-> E
     T -.-> F
+    F --> V["Évaluations<br/>3 TE blancs corrigés"]
 
     style R fill:#f8fafc,stroke:#94a3b8,color:#475569
     style L fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
     style E fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
     style F fill:#fce7f3,stroke:#ec4899,color:#831843
     style T fill:#dcfce7,stroke:#22c55e,color:#14532d
+    style V fill:#ffedd5,stroke:#f97316,color:#7c2d12
 ```
 
 &#x20;
@@ -100,11 +102,19 @@ Atténuation et dispersion, fibres et fenêtres, connecteurs, lasers FP et DFB, 
 Décibels et dBm, théorème de Nyquist et loi de Shannon, code de Hamming.
 
 <mark style="color:green;">**3 pages · exercices 3-01 et 2.5-bis corrigés**</mark>
+
+&#x20;
+
+### [Évaluations](evaluations/evaluations.md)
+
+Format du TE1, thèmes qui reviennent chaque année, erreurs fréquentes, et trois TE blancs de 55 points avec corrigé.
+
+<mark style="color:green;">**3 TE blancs**</mark>
 {% endcolumn %}
 {% endcolumns %}
 
 &#x20;
 
 {% hint style="success" %}
-**Dans quel ordre ?** Suis l'ordre des TP : **Réseaux locaux** (TP01), **Ethernet** (TP02), **Fibre optique** (TP03). Consulte **Transmission et codage** dès qu'un calcul en dB ou un exercice apparaît. Lis **Rapports de TP** avant de rendre ton premier rapport.
+**Dans quel ordre ?** Suis l'ordre des TP : **Réseaux locaux** (TP01), **Ethernet** (TP02), **Fibre optique** (TP03). Consulte **Transmission et codage** dès qu'un calcul en dB ou un exercice apparaît. Lis **Rapports de TP** avant de rendre ton premier rapport. Avant le TE, fais les **TE blancs** en conditions d'examen.
 {% endhint %}

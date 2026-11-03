@@ -290,4 +290,4 @@ $$\Large y^T_{(1\times 12)} = x^T_{(1\times 8)} \cdot H_{(8\times 12)} \pmod 2$$
 
 &#x20;
 
-<mark style="color:green;">**→ Retour :**</mark> [Téléinformatique](../README.md)
+<mark style="color:green;">**→ Chapitre suivant :**</mark> [Évaluations](../evaluations/evaluations.md)
