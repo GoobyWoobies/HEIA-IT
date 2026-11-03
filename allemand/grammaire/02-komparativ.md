@@ -360,17 +360,125 @@ C'est plus naturel que de couper la parenthèse : *Ich habe heute mehr gearbeite
 | **noch** + comparatif               | encore plus             | Die neue Version ist **noch besser**.                |
 | **etwas** / **ein bisschen** + comparatif | un peu plus       | Der Laptop ist **etwas teurer**.                     |
 | **immer** + comparatif              | de plus en plus         | Die Computer werden **immer schneller**.             |
-| **je** … **desto** …                | plus … plus …           | **Je mehr** ich übe, **desto besser** spreche ich.   |
+| **je** … **desto** …                | plus … plus …           | voir la section suivante                             |
 
 &#x20;
 
-{% hint style="warning" %}
-**Je … desto : attention à l'ordre des mots**
+***
 
-* Après **je**, le verbe conjugué va **à la fin** : *Je mehr ich **übe**, …*
-* Après **desto** + comparatif, le verbe revient en **position 2** et passe avant le sujet : *… desto besser **spreche** ich.*
+&#x20;
 
-En français : « Plus je m'entraîne, mieux je parle. »
+## <mark style="color:purple;">11</mark> · Je … desto … : « plus … plus … »
+
+&#x20;
+
+### L'idée
+
+&#x20;
+
+On relie **deux comparaisons** : quand la première augmente, la seconde augmente aussi.
+
+&#x20;
+
+* **Je mehr** ich übe, **desto besser** spreche ich. — **Plus** je m'entraîne, **mieux** je parle.
+* **Je schneller** der Computer ist, **desto teurer** ist er. — **Plus** l'ordinateur est rapide, **plus** il est cher.
+
+&#x20;
+
+Il y a **deux morceaux**, séparés par une **virgule**, et chacun commence par un **comparatif** (avec *-er*, ou *mehr*, *besser*…).
+
+&#x20;
+
+### La structure
+
+&#x20;
+
+```mermaid
+flowchart LR
+    J["JE + comparatif<br/>Je mehr"] --> S1["sujet + reste<br/>ich"]
+    S1 --> V1["VERBE à la FIN<br/>übe,"]
+    V1 --> D["DESTO + comparatif<br/>desto besser"]
+    D --> V2["VERBE en position 2<br/>spreche"]
+    V2 --> S2["sujet + reste<br/>ich."]
+
+    style J fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
+    style V1 fill:#fce7f3,stroke:#ec4899,color:#831843
+    style D fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
+    style V2 fill:#fce7f3,stroke:#ec4899,color:#831843
+```
+
+&#x20;
+
+| Partie « je » : verbe **à la fin**        |                | Partie « desto » : verbe **en position 2** |                |                    |
+| ----------------------------------------- | -------------- | ------------------------------------------ | -------------- | ------------------ |
+| **Je** + comparatif + sujet + …           | **verbe**,     | **desto** + comparatif                     | **verbe**      | sujet + …          |
+| Je mehr ich                               | **übe**,       | desto besser                               | **spreche**    | ich.               |
+| Je schneller der Computer                 | **ist**,       | desto teurer                               | **ist**        | er.                |
+| Je länger ich                             | **programmiere**, | desto müder                             | **werde**      | ich.               |
+| Je mehr Daten wir                         | **speichern**, | desto mehr Speicher                        | **brauchen**   | wir.               |
+| Je mehr Tests wir schreiben               | **können**,    | desto weniger Fehler                       | **gibt**       | es.                |
+
+&#x20;
+
+### Pourquoi ce drôle d'ordre ?
+
+&#x20;
+
+{% columns %}
+{% column %}
+### Partie « je » → verbe à la fin
+
+&#x20;
+
+C'est une **subordonnée** (une phrase qui dépend de l'autre), comme celles qui commencent par *weil* ou *dass*. Dans une subordonnée allemande, le verbe conjugué va **toujours à la fin**.
+
+&#x20;
+
+*… weil ich viel **übe**.*
+*Je mehr ich **übe**, …*
+{% endcolumn %}
+
+{% column %}
+### Partie « desto » → verbe en position 2
+
+&#x20;
+
+C'est la **phrase principale**. Le bloc « **desto + comparatif** » occupe la **position 1**. Le verbe prend donc la **position 2**, et le sujet passe **derrière** : exactement comme *Heute **arbeite** ich* (voir la [page 1](01-place-du-verbe-et-questions.md)).
+
+&#x20;
+
+*desto besser **spreche** ich*
+{% endcolumn %}
+{% endcolumns %}
+
+&#x20;
+
+{% hint style="danger" %}
+**Les deux erreurs typiques**
+
+* <mark style="color:red;">~~Je mehr ich übe, desto ich spreche besser.~~</mark> → le comparatif doit **suivre directement** *desto* : <mark style="color:green;">desto besser spreche ich</mark>.
+* <mark style="color:red;">~~Je mehr übe ich, …~~</mark> → dans la partie *je*, le verbe va **à la fin** : <mark style="color:green;">Je mehr ich übe, …</mark>
+{% endhint %}
+
+&#x20;
+
+### Variantes à connaître
+
+&#x20;
+
+* **umso** = **desto** (même sens, même ordre des mots) : *Je größer das Projekt ist, **umso** wichtiger ist die Planung.*
+* **Forme courte**, sans verbe : ***Je früher, desto besser.*** — Le plus tôt sera le mieux.
+* **Ordre inversé** (plus rare) : la phrase principale d'abord, avec le verbe en position 2 normale. *Ich spreche desto besser, je mehr ich übe.*
+* Le comparatif peut être suivi d'un **nom** : *Je **mehr Daten** …, desto **mehr Speicher** …*
+
+&#x20;
+
+{% hint style="success" %}
+**Méthode en 3 étapes**
+
+1. Écris les deux comparatifs : *mehr … besser*.
+2. Partie **je** : *Je mehr* + sujet + … + **verbe à la fin**.
+3. Virgule, puis *desto besser* + **verbe** + **sujet** + …
 {% endhint %}
 
 &#x20;
@@ -379,7 +487,7 @@ En français : « Plus je m'entraîne, mieux je parle. »
 
 &#x20;
 
-## <mark style="color:purple;">11</mark> · Exercices
+## <mark style="color:purple;">12</mark> · Exercices
 
 &#x20;
 
@@ -611,11 +719,77 @@ Correct : **Er ist am schnellsten.** — sans nom après l'adjectif, on utilise 
 
 &#x20;
 
+### E. Je … desto …
+
+&#x20;
+
+<details>
+
+<summary>18. Complète : Je ___ (viel) ich lerne, desto ___ (gut) verstehe ich.</summary>
+
+&#x20;
+
+**Je mehr ich lerne, desto besser verstehe ich.** — *viel* et *gut* sont irréguliers.
+
+&#x20;
+
+</details>
+
+<details>
+
+<summary>19. Remets dans l'ordre : je / das Passwort / länger / ist / desto / sicherer / es / ist</summary>
+
+&#x20;
+
+**Je länger das Passwort ist, desto sicherer ist es.** — *ist* à la fin dans la partie *je*, puis *desto sicherer* + **ist** + *es*.
+
+&#x20;
+
+</details>
+
+<details>
+
+<summary>20. Traduis : Plus le réseau est rapide, plus le téléchargement est court.</summary>
+
+&#x20;
+
+**Je schneller das Netzwerk ist, desto kürzer ist der Download.**
+
+&#x20;
+
+</details>
+
+<details>
+
+<summary>21. Trouve l'erreur : « Je mehr ich arbeite, desto ich bin müder. »</summary>
+
+&#x20;
+
+Correct : **Je mehr ich arbeite, desto müder bin ich.** — le comparatif suit directement *desto*, puis le verbe, puis le sujet.
+
+&#x20;
+
+</details>
+
+<details>
+
+<summary>22. Comment dit-on « Le plus tôt sera le mieux » ?</summary>
+
+&#x20;
+
+**Je früher, desto besser.**
+
+&#x20;
+
+</details>
+
+&#x20;
+
 ***
 
 &#x20;
 
-## <mark style="color:purple;">12</mark> · À retenir
+## <mark style="color:purple;">13</mark> · À retenir
 
 &#x20;
 
@@ -625,6 +799,7 @@ Correct : **Er ist am schnellsten.** — sans nom après l'adjectif, on utilise 
 * Adjectifs courts avec a, o, u : souvent un <mark style="color:blue;">**Umlaut**</mark> (*älter, größer, jünger*).
 * Irréguliers : **gut – besser – am besten**, **viel – mehr – am meisten**, **gern – lieber – am liebsten**, **hoch – höher – am höchsten**.
 * La comparaison avec *als* se met en général **après** la parenthèse verbale.
+* **Je** + comparatif … **verbe à la fin**, **desto** + comparatif + **verbe** + sujet (*Je mehr ich übe, desto besser spreche ich*).
 
 &#x20;
 
