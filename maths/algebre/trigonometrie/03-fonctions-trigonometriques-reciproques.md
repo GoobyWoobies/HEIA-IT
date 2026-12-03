@@ -20,7 +20,7 @@ $$\large \sin x = \frac{1}{2} \quad\text{pour}\quad x = \frac{\pi}{6},\ \frac{5\
 
 Or une fonction ne peut renvoyer qu'<mark style="color:blue;">une seule valeur</mark>.
 
-<figure><img src="../../.gitbook/assets/alg03-restriction.png" alt="Restriction du sinus" width="720"><figcaption><p>Sur la partie rouge, le sinus prend chaque valeur une seule fois.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg03-restriction.png" alt="Restriction du sinus" width="720"><figcaption><p>Sur la partie rouge, le sinus prend chaque valeur une seule fois.</p></figcaption></figure>
 
 On restreint donc chaque fonction à un intervalle où elle est <mark style="color:green;">bijective</mark> (strictement monotone et prenant toutes ses valeurs une seule fois). Sa réciproque est alors bien définie.
 
@@ -40,9 +40,9 @@ $$\Large \boxed{y = \arcsin x \iff \sin y = x \ \text{ et } \ y \in \left[-\tfra
 
 Le graphe d'une réciproque est le <mark style="color:blue;">symétrique</mark> du graphe de la fonction (restreinte) par rapport à la droite y = x.
 
-<figure><img src="../../.gitbook/assets/alg03-symetrie-reciproque.png" alt="Symétrie sin / arcsin" width="380"><figcaption><p>arcsin (bleu) est le miroir du sinus restreint (rouge).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg03-symetrie-reciproque.png" alt="Symétrie sin / arcsin" width="380"><figcaption><p>arcsin (bleu) est le miroir du sinus restreint (rouge).</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/alg03-graphes-reciproques.png" alt="Graphes de arcsin, arccos, arctan" width="780"><figcaption><p>Les trois fonctions réciproques.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg03-graphes-reciproques.png" alt="Graphes de arcsin, arccos, arctan" width="780"><figcaption><p>Les trois fonctions réciproques.</p></figcaption></figure>
 
 * <mark style="color:blue;">arcsin</mark> : croissante, impaire, passe par (−1 ; −π/2), (0 ; 0), (1 ; π/2). Tangentes verticales aux extrémités.
 * <mark style="color:green;">arccos</mark> : décroissante, passe par (−1 ; π), (0 ; π/2), (1 ; 0). Ni paire ni impaire.
@@ -70,7 +70,7 @@ $$\Large \arcsin(\sin x) = x \qquad \text{seulement si } x \in \left[-\tfrac{\pi
 
 Sinon, le résultat est <mark style="color:blue;">l'angle de l'image</mark> \[−π/2, π/2] qui a le même sinus que x.
 
-<figure><img src="../../.gitbook/assets/alg03-arcsin-sin.png" alt="Graphe de arcsin(sin x)" width="700"><figcaption><p>arcsin(sin x) ne coïncide avec x que dans la bande verte.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg03-arcsin-sin.png" alt="Graphe de arcsin(sin x)" width="700"><figcaption><p>arcsin(sin x) ne coïncide avec x que dans la bande verte.</p></figcaption></figure>
 
 Mêmes règles pour arccos (image \[0, π]) et arctan (image ]−π/2, π/2\[).
 
@@ -113,7 +113,7 @@ flowchart TD
 
 ### Exemple 1 — Valeurs exactes (Test 1, variante A)
 
-<figure><img src="../../.gitbook/assets/alg03-images-cercle.png" alt="Images des réciproques sur le cercle" width="560"><figcaption><p>Où chercher le résultat : à droite pour arcsin / arctan, en haut pour arccos.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg03-images-cercle.png" alt="Images des réciproques sur le cercle" width="560"><figcaption><p>Où chercher le résultat : à droite pour arcsin / arctan, en haut pour arccos.</p></figcaption></figure>
 
 <mark style="color:orange;">a)</mark> arcsin(−√3/2) : l'angle de référence est π/3 ; on cherche dans \[−π/2, π/2] un angle de sinus <mark style="color:red;">négatif</mark> :
 
@@ -157,7 +157,7 @@ Erreur fréquente vue dans les copies : répondre sin(3π/4). L'angle 3π/4 a bi
 
 *Un avion vole horizontalement à altitude inconnue y et vitesse constante. L'observateur en O le voit sous l'angle d'élévation α à l'instant t, sous β une minute plus tard, et sous γ encore une minute plus tard. Les trois angles sont aigus. Exprimer γ en fonction de α et β.*
 
-<figure><img src="../../.gitbook/assets/alg03-avion.png" alt="Problème de l'avion" width="720"><figcaption><p>En une minute, l'avion parcourt la distance d.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg03-avion.png" alt="Problème de l'avion" width="720"><figcaption><p>En une minute, l'avion parcourt la distance d.</p></figcaption></figure>
 
 <mark style="color:orange;">Étape 1 — Notations.</mark> L'avion s'approche de O. Soit x sa distance horizontale à O au 3e instant et d la distance parcourue en une minute. Aux trois instants, les distances horizontales valent x + 2d, x + d et x.
 

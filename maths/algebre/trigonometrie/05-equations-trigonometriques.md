@@ -68,7 +68,7 @@ Ensuite, par définition :
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../.gitbook/assets/alg02-cercle-unite.png" alt="Cercle trigonométrique" width="360"><figcaption><p>cos x = abscisse de M, sin x = ordonnée de M.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg02-cercle-unite.png" alt="Cercle trigonométrique" width="360"><figcaption><p>cos x = abscisse de M, sin x = ordonnée de M.</p></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -126,7 +126,7 @@ On trace la courbe $$y = \sin x$$ et la droite horizontale $$y = \frac{1}{2}$$. 
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-deux-familles.png" alt="Les solutions de sin x = 1/2 sur le graphe" width="720"><figcaption><p>sin x = 1/2 : les points bleus forment une famille, les points verts une autre. Dans chaque famille, deux points voisins sont séparés de 2π.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-deux-familles.png" alt="Les solutions de sin x = 1/2 sur le graphe" width="720"><figcaption><p>sin x = 1/2 : les points bleus forment une famille, les points verts une autre. Dans chaque famille, deux points voisins sont séparés de 2π.</p></figcaption></figure>
 
 &#x20;
 
@@ -169,7 +169,7 @@ et on la lit : « x vaut π/6 plus **k tours complets**, où k est **n'importe q
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-k-tours.png" alt="Le k compte les tours" width="480"><figcaption><p>Tourner de π/6, ou de π/6 plus un tour, ou de π/6 moins un tour : on arrive toujours au même point M, donc au même sinus.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-k-tours.png" alt="Le k compte les tours" width="480"><figcaption><p>Tourner de π/6, ou de π/6 plus un tour, ou de π/6 moins un tour : on arrive toujours au même point M, donc au même sinus.</p></figcaption></figure>
 
 &#x20;
 
@@ -314,7 +314,7 @@ Le sinus est la **hauteur** du point sur le cercle. On trace donc la droite hori
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-sin-cercle.png" alt="sin x = 1/2 sur le cercle" width="460"><figcaption><p>La droite y = 1/2 coupe le cercle en deux points, symétriques par rapport à l'axe vertical.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-sin-cercle.png" alt="sin x = 1/2 sur le cercle" width="460"><figcaption><p>La droite y = 1/2 coupe le cercle en deux points, symétriques par rapport à l'axe vertical.</p></figcaption></figure>
 
 &#x20;
 
@@ -426,7 +426,7 @@ Même raisonnement, mais le cosinus est la **position horizontale** du point. On
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-cos-cercle.png" alt="cos x = 1/2 sur le cercle" width="460"><figcaption><p>La droite x = 1/2 coupe le cercle en deux points, symétriques par rapport à l'axe horizontal.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-cos-cercle.png" alt="cos x = 1/2 sur le cercle" width="460"><figcaption><p>La droite x = 1/2 coupe le cercle en deux points, symétriques par rapport à l'axe horizontal.</p></figcaption></figure>
 
 &#x20;
 
@@ -516,7 +516,7 @@ $$\color{#2F9E44} x = \pm\frac{5\pi}{6} + 2k\pi$$
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-tan-cercle.png" alt="tan x = 1 sur le cercle" width="460"><figcaption><p>Les deux points qui ont la même tangente sont aux deux bouts d'une même droite passant par le centre.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-tan-cercle.png" alt="tan x = 1 sur le cercle" width="460"><figcaption><p>Les deux points qui ont la même tangente sont aux deux bouts d'une même droite passant par le centre.</p></figcaption></figure>
 
 &#x20;
 
@@ -568,7 +568,7 @@ Parfois la droite ne coupe pas le cercle en deux points bien séparés :
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-cas-particuliers.png" alt="Cas particuliers sur le cercle" width="780"><figcaption><p>Une droite qui touche le cercle (1 point), qui passe par le centre (2 points opposés), ou qui le rate (aucune solution).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-cas-particuliers.png" alt="Cas particuliers sur le cercle" width="780"><figcaption><p>Une droite qui touche le cercle (1 point), qui passe par le centre (2 points opposés), ou qui le rate (aucune solution).</p></figcaption></figure>
 
 &#x20;
 
@@ -716,7 +716,7 @@ Regardons concrètement les valeurs données par $$x = \frac{\pi}{6} + \frac{2k\
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-diviser-periode.png" alt="Les trois solutions de sin(3x) = 1 sur un tour" width="440"><figcaption><p>sin(3x) = 1 a trois solutions sur un tour : elles forment un triangle régulier.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-diviser-periode.png" alt="Les trois solutions de sin(3x) = 1 sur un tour" width="440"><figcaption><p>sin(3x) = 1 a trois solutions sur un tour : elles forment un triangle régulier.</p></figcaption></figure>
 
 &#x20;
 
@@ -809,7 +809,7 @@ $$2x = \frac{\pi}{3} + 2k\pi \iff x = \frac{\pi}{6} + k\pi \qquad\qquad 2x = \pi
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-intervalle-k.png" alt="sin(2x) = racine(3)/2 sur [0 ; 2π[" width="720"><figcaption><p>La courbe sin(2x) fait deux oscillations sur [0 ; 2π[ : elle croise la droite 4 fois.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-intervalle-k.png" alt="sin(2x) = racine(3)/2 sur [0 ; 2π[" width="720"><figcaption><p>La courbe sin(2x) fait deux oscillations sur [0 ; 2π[ : elle croise la droite 4 fois.</p></figcaption></figure>
 
 &#x20;
 
@@ -1154,7 +1154,7 @@ $$\cos^2 x - 2\sin x\cos x + \sin^2 x = 1 \iff 1 - \sin(2x) = 1 \iff \sin(2x) = 
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-parasites.png" alt="Solutions parasites" width="600"><figcaption><p>Les croix rouges sont les solutions de cos x − sin x = −1, introduites par le carré.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-parasites.png" alt="Solutions parasites" width="600"><figcaption><p>Les croix rouges sont les solutions de cos x − sin x = −1, introduites par le carré.</p></figcaption></figure>
 
 &#x20;
 
@@ -1216,7 +1216,7 @@ $$\Large n = \frac{2\pi}{\text{écart entre deux solutions}} \qquad \text{ici } 
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05-polygones.png" alt="Familles de solutions sur le cercle" width="720"><figcaption><p>Chaque famille dessine un polygone régulier sur le cercle.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05-polygones.png" alt="Familles de solutions sur le cercle" width="720"><figcaption><p>Chaque famille dessine un polygone régulier sur le cercle.</p></figcaption></figure>
 
 &#x20;
 

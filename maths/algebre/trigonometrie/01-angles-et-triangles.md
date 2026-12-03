@@ -21,7 +21,7 @@ Un angle mesure une <mark style="color:blue;">ouverture</mark> entre deux demi-d
 
 Le radian est l'unité « naturelle » : un angle de 1 rad intercepte, sur un cercle de rayon r, <mark style="color:green;">un arc de longueur exactement r</mark>.
 
-<figure><img src="../../.gitbook/assets/alg01-radian.png" alt="Définition du radian" width="360"><figcaption><p>Un radian : l'arc rouge a la même longueur que le rayon bleu.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-radian.png" alt="Définition du radian" width="360"><figcaption><p>Un radian : l'arc rouge a la même longueur que le rayon bleu.</p></figcaption></figure>
 
 D'où la règle de conversion, à connaître par cœur :
 
@@ -39,7 +39,7 @@ $$\large 1° = 60' \qquad 1' = 60'' \qquad \text{exemple : } 7{,}5° = 7°30'$$
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Radians | $$0$$ | $$\frac{\pi}{6}$$ | $$\frac{\pi}{4}$$ | $$\frac{\pi}{3}$$ | $$\frac{\pi}{2}$$ | $$\pi$$ | $$\frac{3\pi}{2}$$ | $$2\pi$$ |
 
-<figure><img src="../../.gitbook/assets/alg01-angles-remarquables.png" alt="Angles remarquables en degrés et radians" width="460"><figcaption><p>Les angles remarquables, en degrés (bleu) et en radians (rouge).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-angles-remarquables.png" alt="Angles remarquables en degrés et radians" width="460"><figcaption><p>Les angles remarquables, en degrés (bleu) et en radians (rouge).</p></figcaption></figure>
 
 ### 1.2 Arc et secteur de cercle
 
@@ -47,7 +47,7 @@ Sur un cercle de rayon r, un angle au centre α (<mark style="color:red;">en rad
 
 $$\Large \boxed{\color{#E03131} L = r\,\alpha} \qquad \boxed{\color{#2F9E44} A = \tfrac{1}{2}\, r^2 \alpha}$$
 
-<figure><img src="../../.gitbook/assets/alg01-arc-secteur.png" alt="Arc et secteur" width="360"><figcaption><p>L'arc (rouge) et le secteur (vert) interceptés par l'angle α.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-arc-secteur.png" alt="Arc et secteur" width="360"><figcaption><p>L'arc (rouge) et le secteur (vert) interceptés par l'angle α.</p></figcaption></figure>
 
 {% hint style="danger" %}
 Ces deux formules ne sont vraies <mark style="color:red;">qu'en radians</mark>. En degrés, il faudrait écrire :
@@ -68,13 +68,13 @@ $$\Large \alpha_{\text{centre}} = 2\,\theta_{\text{inscrit}}$$
 
 Cas particulier, le <mark style="color:blue;">théorème de Thalès</mark> : un angle inscrit qui intercepte un demi-cercle vaut 90°. Tout triangle inscrit dans un demi-cercle, avec le diamètre comme côté, est donc <mark style="color:green;">rectangle</mark>.
 
-<figure><img src="../../.gitbook/assets/alg01-angle-inscrit-thales.png" alt="Angle inscrit et théorème de Thalès" width="680"><figcaption><p>À gauche : l'angle au centre (vert) vaut le double de l'angle inscrit (bleu). À droite : Thalès.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-angle-inscrit-thales.png" alt="Angle inscrit et théorème de Thalès" width="680"><figcaption><p>À gauche : l'angle au centre (vert) vaut le double de l'angle inscrit (bleu). À droite : Thalès.</p></figcaption></figure>
 
 ### 1.4 Trigonométrie du triangle rectangle
 
 Dans un triangle rectangle, pour un angle aigu α :
 
-<figure><img src="../../.gitbook/assets/alg01-soh-cah-toa.png" alt="Triangle rectangle SOH CAH TOA" width="420"><figcaption><p>Les trois côtés vus depuis l'angle α.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-soh-cah-toa.png" alt="Triangle rectangle SOH CAH TOA" width="420"><figcaption><p>Les trois côtés vus depuis l'angle α.</p></figcaption></figure>
 
 $$\Large \sin\alpha = \frac{\color{#E03131}\text{opposé}}{\color{#2E86DE}\text{hypoténuse}} \qquad \cos\alpha = \frac{\color{#2F9E44}\text{adjacent}}{\color{#2E86DE}\text{hypoténuse}} \qquad \tan\alpha = \frac{\color{#E03131}\text{opposé}}{\color{#2F9E44}\text{adjacent}}$$
 
@@ -88,7 +88,7 @@ $$\large \sec\alpha = \frac{1}{\cos\alpha} \qquad \csc\alpha = \frac{1}{\sin\alp
 
 Soit un triangle de côtés a, b, c et d'angles <mark style="color:blue;">opposés</mark> α, β, γ.
 
-<figure><img src="../../.gitbook/assets/alg01-triangle-quelconque.png" alt="Triangle quelconque" width="440"><figcaption><p>Convention : le côté a est en face de l'angle α, etc.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-triangle-quelconque.png" alt="Triangle quelconque" width="440"><figcaption><p>Convention : le côté a est en face de l'angle α, etc.</p></figcaption></figure>
 
 <mark style="color:blue;">Loi des sinus</mark> :
 
@@ -118,7 +118,7 @@ Un objet qui tourne (roue, aiguille, disque) est décrit par :
 * la <mark style="color:blue;">fréquence</mark> f (en tours/s = Hz) : le nombre de tours par seconde ;
 * la <mark style="color:red;">vitesse linéaire</mark> v (en m/s) d'un point situé à la distance r du centre.
 
-<figure><img src="../../.gitbook/assets/alg01-mouvement-circulaire.png" alt="Mouvement circulaire" width="360"><figcaption><p>La vitesse linéaire est tangente au cercle.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-mouvement-circulaire.png" alt="Mouvement circulaire" width="360"><figcaption><p>La vitesse linéaire est tangente au cercle.</p></figcaption></figure>
 
 $$\Large \boxed{\omega = 2\pi f} \qquad \boxed{v = r\,\omega} \qquad \boxed{T = \frac{1}{f} = \frac{2\pi}{\omega}}$$
 
@@ -174,7 +174,7 @@ $$\large v = r_A\,\omega_A = r_B\,\omega_B$$
 
 *L'arc BC mesure 10 cm et on le voit depuis le point A du cercle sous un angle de 20°. Calculer r.*
 
-<figure><img src="../../.gitbook/assets/alg01-exemple-rayon.png" alt="Exemple 1 : arc vu sous 20°" width="340"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-exemple-rayon.png" alt="Exemple 1 : arc vu sous 20°" width="340"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">Étape 1 — Angle au centre.</mark> L'angle de 20° est inscrit (sommet A sur le cercle). L'angle au centre qui intercepte le même arc vaut le double :
 
@@ -230,7 +230,7 @@ Le diamètre vaut donc environ <mark style="color:green;">14 cm</mark>. La roue 
 
 *Il est 2 h 38. La petite aiguille mesure 20 cm, la grande 30 cm. a) Vitesses angulaires ? b) Angle entre les aiguilles ? c) Distance entre leurs extrémités ?*
 
-<figure><img src="../../.gitbook/assets/alg01-montre.png" alt="Montre à 2h38" width="320"><figcaption><p>La distance δ entre les extrémités se calcule par la loi des cosinus.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01-montre.png" alt="Montre à 2h38" width="320"><figcaption><p>La distance δ entre les extrémités se calcule par la loi des cosinus.</p></figcaption></figure>
 
 <mark style="color:orange;">a)</mark> La grande aiguille fait un tour en 60 min, la petite en 12 h = 720 min :
 

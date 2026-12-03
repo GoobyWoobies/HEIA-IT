@@ -131,7 +131,7 @@ Le sinus est la **hauteur**. On trace la droite horizontale $$y = \frac{1}{2}$$.
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05b-sin-cercle.png" alt="sin x > 1/2 sur le cercle" width="460"><figcaption><p>L'arc vert est l'ensemble des points du cercle dont la hauteur dépasse 1/2.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05b-sin-cercle.png" alt="sin x > 1/2 sur le cercle" width="460"><figcaption><p>L'arc vert est l'ensemble des points du cercle dont la hauteur dépasse 1/2.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -189,7 +189,7 @@ La même inéquation se lit aussi sur la courbe $$y = \sin x$$ : on garde les mo
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05b-sin-graphe.png" alt="sin x > 1/2 sur le graphe" width="760"><figcaption><p>En vert : les morceaux de courbe au-dessus de 1/2. En bas : les intervalles de solutions, un par valeur de k.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05b-sin-graphe.png" alt="sin x > 1/2 sur le graphe" width="760"><figcaption><p>En vert : les morceaux de courbe au-dessus de 1/2. En bas : les intervalles de solutions, un par valeur de k.</p></figcaption></figure>
 
 &#x20;
 
@@ -223,7 +223,7 @@ On voit bien le rôle du k : **le même intervalle**, décalé de $$2\pi$$ à ch
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05b-cos-piege.png" alt="Le piège du sens de lecture pour cos x > 1/2" width="780"><figcaption><p>À gauche, la bonne lecture. À droite, l'erreur classique : partir de π/3 et tourner jusqu'à 5π/3 donne l'arc opposé.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05b-cos-piege.png" alt="Le piège du sens de lecture pour cos x > 1/2" width="780"><figcaption><p>À gauche, la bonne lecture. À droite, l'erreur classique : partir de π/3 et tourner jusqu'à 5π/3 donne l'arc opposé.</p></figcaption></figure>
 
 &#x20;
 
@@ -329,7 +329,7 @@ La tangente ne se lit pas aussi facilement sur le cercle : on utilise son **grap
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05b-tan.png" alt="tan x > 1" width="720"><figcaption><p>Sur chaque branche, tan est croissante : elle dépasse 1 à partir de π/4, jusqu'à l'asymptote (exclue).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05b-tan.png" alt="tan x > 1" width="720"><figcaption><p>Sur chaque branche, tan est croissante : elle dépasse 1 à partir de π/4, jusqu'à l'asymptote (exclue).</p></figcaption></figure>
 
 &#x20;
 
@@ -373,7 +373,7 @@ L'intervalle $$[0 ; 2\pi[$$ contient **plusieurs branches** de la tangente, coup
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05b-tan-0-2pi.png" alt="tan x ≤ 1 sur [0 ; 2π[" width="720"><figcaption><p>Sur [0 ; 2π[ on voit un bout de branche, une branche entière, puis encore un bout de branche.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05b-tan-0-2pi.png" alt="tan x ≤ 1 sur [0 ; 2π[" width="720"><figcaption><p>Sur [0 ; 2π[ on voit un bout de branche, une branche entière, puis encore un bout de branche.</p></figcaption></figure>
 
 &#x20;
 
@@ -425,7 +425,7 @@ $$\frac{\pi}{12} + k\pi \leq x \leq \frac{5\pi}{12} + k\pi$$
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg05b-sin2x.png" alt="sin(2x) >= 1/2 sur [0 ; 2π[" width="720"><figcaption><p>sin(2x) oscille deux fois plus vite : deux bosses au-dessus de 1/2, donc deux intervalles.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg05b-sin2x.png" alt="sin(2x) >= 1/2 sur [0 ; 2π[" width="720"><figcaption><p>sin(2x) oscille deux fois plus vite : deux bosses au-dessus de 1/2, donc deux intervalles.</p></figcaption></figure>
 
 &#x20;
 

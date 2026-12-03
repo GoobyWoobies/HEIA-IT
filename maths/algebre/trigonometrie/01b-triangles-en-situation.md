@@ -205,7 +205,7 @@ L'ombre de la tour mesure **9,0 m**. Au même moment, une étudiante de **1,70 m
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg01b-ombres.png" alt="Triangles semblables formés par les ombres" width="720"><figcaption><p>Le Soleil est si loin que ses rayons arrivent parallèles : la tour et l'étudiante sont éclairées sous le même angle α.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01b-ombres.png" alt="Triangles semblables formés par les ombres" width="720"><figcaption><p>Le Soleil est si loin que ses rayons arrivent parallèles : la tour et l'étudiante sont éclairées sous le même angle α.</p></figcaption></figure>
 
 &#x20;
 
@@ -250,7 +250,7 @@ $$\text{horizontal} = L\cos\alpha \qquad\qquad \text{vertical} = L\sin\alpha$$
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg01b-composantes.png" alt="Composantes horizontale et verticale, et cap" width="780"><figcaption><p>À gauche, angle mesuré depuis l'horizontale. À droite, un cap est mesuré depuis le nord : les rôles de sin et cos s'échangent.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01b-composantes.png" alt="Composantes horizontale et verticale, et cap" width="780"><figcaption><p>À gauche, angle mesuré depuis l'horizontale. À droite, un cap est mesuré depuis le nord : les rôles de sin et cos s'échangent.</p></figcaption></figure>
 
 &#x20;
 
@@ -317,7 +317,7 @@ On veut la hauteur h d'une tour, mais on ne connaît **pas** la distance x jusqu
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg01b-deux-visees.png" alt="Deux visées du sommet d'une tour" width="680"><figcaption><p>Deux triangles rectangles partagent la même hauteur h : deux équations pour deux inconnues.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01b-deux-visees.png" alt="Deux visées du sommet d'une tour" width="680"><figcaption><p>Deux triangles rectangles partagent la même hauteur h : deux équations pour deux inconnues.</p></figcaption></figure>
 
 &#x20;
 
@@ -436,7 +436,7 @@ Une chaîne relie deux roues de diamètres **100 cm** et **40 cm**. La grande ro
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg01b-chaine.png" alt="Deux roues reliées par une chaîne" width="560"><figcaption><p>La chaîne ne s'étire pas : elle fait parcourir le même arc aux deux roues.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01b-chaine.png" alt="Deux roues reliées par une chaîne" width="560"><figcaption><p>La chaîne ne s'étire pas : elle fait parcourir le même arc aux deux roues.</p></figcaption></figure>
 
 &#x20;
 
@@ -469,7 +469,7 @@ Entre deux points d'un cercle, il y a deux « distances » :
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg01b-corde-arc.png" alt="Arc et corde" width="480"><figcaption><p>En coupant le triangle isocèle en deux, on obtient deux triangles rectangles d'angle θ/2.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg01b-corde-arc.png" alt="Arc et corde" width="480"><figcaption><p>En coupant le triangle isocèle en deux, on obtient deux triangles rectangles d'angle θ/2.</p></figcaption></figure>
 
 &#x20;
 

@@ -20,7 +20,7 @@ Une <mark style="color:blue;">identité</mark> est une égalité vraie pour <mar
 
 $$\Large \boxed{\sin^2 x + \cos^2 x = 1} \qquad 1 + \tan^2 x = \sec^2 x \qquad 1 + \cot^2 x = \csc^2 x$$
 
-<figure><img src="../../.gitbook/assets/alg04-pythagore-tan-sec.png" alt="1 + tan² = sec²" width="360"><figcaption><p>Le triangle de côtés 1, tan x, sec x donne directement 1 + tan²x = sec²x.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg04-pythagore-tan-sec.png" alt="1 + tan² = sec²" width="360"><figcaption><p>Le triangle de côtés 1, tan x, sec x donne directement 1 + tan²x = sec²x.</p></figcaption></figure>
 
 #### Formules d'addition
 
@@ -40,7 +40,7 @@ $$\Large \boxed{\sin(2x) = 2\sin x\cos x}$$
 
 $$\Large \boxed{\cos(2x) = \cos^2 x - \sin^2 x = 2\cos^2 x - 1 = 1 - 2\sin^2 x}$$
 
-<figure><img src="../../.gitbook/assets/alg04-sin2x.png" alt="sin(2x) comparé à 2 sin x" width="700"><figcaption><p>sin(2x) n'est pas 2 sin x : il oscille deux fois plus vite, sans changer d'amplitude.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg04-sin2x.png" alt="sin(2x) comparé à 2 sin x" width="700"><figcaption><p>sin(2x) n'est pas 2 sin x : il oscille deux fois plus vite, sans changer d'amplitude.</p></figcaption></figure>
 
 #### Formules de linéarisation
 
@@ -48,7 +48,7 @@ On les obtient en isolant cos² ou sin² ci-dessus :
 
 $$\Large \cos^2 x = \frac{1 + \cos(2x)}{2} \qquad\qquad \sin^2 x = \frac{1 - \cos(2x)}{2}$$
 
-<figure><img src="../../.gitbook/assets/alg04-linearisation.png" alt="Linéarisation de cos² et sin²" width="700"><figcaption><p>cos² x et sin² x sont des sinusoïdes de période π centrées sur 1/2.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg04-linearisation.png" alt="Linéarisation de cos² et sin²" width="700"><figcaption><p>cos² x et sin² x sont des sinusoïdes de période π centrées sur 1/2.</p></figcaption></figure>
 
 #### Angles associés (voir le chapitre 2)
 

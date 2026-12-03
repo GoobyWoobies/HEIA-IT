@@ -97,7 +97,7 @@ La position à t = 0 donne en général **deux** angles possibles. Le **sens** (
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg06b-sens-phase.png" alt="Choisir la phase selon le sens du mouvement" width="460"><figcaption><p>Deux angles ont le même sinus, mais sur le côté droit le point monte, sur le côté gauche il descend.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06b-sens-phase.png" alt="Choisir la phase selon le sens du mouvement" width="460"><figcaption><p>Deux angles ont le même sinus, mais sur le côté droit le point monte, sur le côté gauche il descend.</p></figcaption></figure>
 
 &#x20;
 
@@ -222,7 +222,7 @@ $$\frac{\pi t_1}{20} = \frac{\pi}{6} \Longrightarrow t_1 = \frac{20}{6} = \frac{
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg06b-roue.png" alt="Grande roue : hauteur en fonction du temps" width="780"><figcaption><p>La nacelle passe deux fois à 17 m pendant un tour : en montant (t₁) et en descendant (t₂).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06b-roue.png" alt="Grande roue : hauteur en fonction du temps" width="780"><figcaption><p>La nacelle passe deux fois à 17 m pendant un tour : en montant (t₁) et en descendant (t₂).</p></figcaption></figure>
 
 &#x20;
 
@@ -453,7 +453,7 @@ C'est une seule sinusoïde, d'amplitude $$A = 4\left|\cos\frac{\Delta\varphi}{2}
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg06b-interferences.png" alt="Interférences constructive, partielle, destructive" width="800"><figcaption><p>En pointillés les deux signaux, en trait épais leur somme.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06b-interferences.png" alt="Interférences constructive, partielle, destructive" width="800"><figcaption><p>En pointillés les deux signaux, en trait épais leur somme.</p></figcaption></figure>
 
 &#x20;
 
@@ -489,7 +489,7 @@ $$\Large y(t) = 2\cos(2\pi t)\,\sin(10\pi t)$$
 
 &#x20;
 
-<figure><img src="../../.gitbook/assets/alg06b-battements.png" alt="Battements de deux diapasons" width="780"><figcaption><p>Une oscillation rapide (5 Hz) dont l'amplitude monte et descend lentement (pointillés rouges : l'enveloppe).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06b-battements.png" alt="Battements de deux diapasons" width="780"><figcaption><p>Une oscillation rapide (5 Hz) dont l'amplitude monte et descend lentement (pointillés rouges : l'enveloppe).</p></figcaption></figure>
 
 &#x20;
 
@@ -624,5 +624,5 @@ $$A = 4\left|\cos\frac{\Delta\varphi}{2}\right| = 4\cos\frac{\pi}{3} = 4 \cdot \
 &#x20;
 
 {% hint style="info" %}
-**Page suivante** → [7. Nombres complexes](07-nombres-complexes.md)
+**Page suivante** → [7. Nombres complexes](../07-nombres-complexes.md)
 {% endhint %}

@@ -21,7 +21,7 @@ Le <mark style="color:blue;">cercle trigonométrique</mark> est le cercle de cen
 
 À chaque angle α correspond un point M du cercle. <mark style="color:blue;">Par définition</mark> :
 
-<figure><img src="../../.gitbook/assets/alg02-cercle-unite.png" alt="Cercle trigonométrique" width="420"><figcaption><p>cos α = abscisse de M, sin α = ordonnée de M, tan α se lit sur la droite x = 1.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg02-cercle-unite.png" alt="Cercle trigonométrique" width="420"><figcaption><p>cos α = abscisse de M, sin α = ordonnée de M, tan α se lit sur la droite x = 1.</p></figcaption></figure>
 
 $$\Large \color{#2F9E44}\cos\alpha = x_M \qquad \color{#E03131}\sin\alpha = y_M \qquad \color{#2E86DE}\tan\alpha = \frac{\sin\alpha}{\cos\alpha}$$
 
@@ -37,7 +37,7 @@ $$\large 1 + \tan^2\alpha = \sec^2\alpha \qquad\qquad 1 + \cot^2\alpha = \csc^2\
 
 ### 1.2 Les quatre quadrants et les signes
 
-<figure><img src="../../.gitbook/assets/alg02-quadrants.png" alt="Quadrants et signes" width="400"><figcaption><p>Le signe de chaque fonction dépend uniquement du quadrant.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg02-quadrants.png" alt="Quadrants et signes" width="400"><figcaption><p>Le signe de chaque fonction dépend uniquement du quadrant.</p></figcaption></figure>
 
 | Quadrant | Angles | sin | cos | tan |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ Les fonctions sec, csc, cot ont respectivement le signe de cos, sin, tan.
 | cos α | $$1$$ | $$\frac{\sqrt{3}}{2}$$ | $$\frac{\sqrt{2}}{2}$$ | $$\frac{1}{2}$$ | $$0$$ |
 | tan α | $$0$$ | $$\frac{\sqrt{3}}{3}$$ | $$1$$ | $$\sqrt{3}$$ | non défini |
 
-<figure><img src="../../.gitbook/assets/alg02-coordonnees-remarquables.png" alt="Coordonnées des angles remarquables" width="520"><figcaption><p>Chaque point du cercle a pour coordonnées (cos α ; sin α).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg02-coordonnees-remarquables.png" alt="Coordonnées des angles remarquables" width="520"><figcaption><p>Chaque point du cercle a pour coordonnées (cos α ; sin α).</p></figcaption></figure>
 
 {% hint style="success" %}
 **Astuce mémoire** : les sinus de 0, π/6, π/4, π/3, π/2 valent
@@ -70,7 +70,7 @@ et les cosinus sont <mark style="color:green;">la même liste à l'envers</mark>
 
 Toutes ces formules se <mark style="color:blue;">lisent sur le cercle</mark> : il suffit de dessiner l'angle x et l'angle transformé.
 
-<figure><img src="../../.gitbook/assets/alg02-symetries.png" alt="Symétries sur le cercle" width="760"><figcaption><p>L'angle x (bleu) et son angle associé (rouge).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg02-symetries.png" alt="Symétries sur le cercle" width="760"><figcaption><p>L'angle x (bleu) et son angle associé (rouge).</p></figcaption></figure>
 
 | Transformation | Symétrie sur le cercle | Résultat |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ $$\large \tan(-x) = -\tan x \qquad \tan(\pi + x) = \tan x \qquad \tan\left(\tfra
 
 La tangente a donc une <mark style="color:green;">période π</mark> (et non 2π).
 
-<figure><img src="../../.gitbook/assets/alg02-graphes-sin-cos-tan.png" alt="Graphes de sin, cos et tan" width="760"><figcaption><p>Graphes de sin, cos (période 2π) et tan (période π).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg02-graphes-sin-cos-tan.png" alt="Graphes de sin, cos et tan" width="760"><figcaption><p>Graphes de sin, cos (période 2π) et tan (période π).</p></figcaption></figure>
 
 ---
 
@@ -131,7 +131,7 @@ flowchart TD
 
 *Donner sin, cos et tan de −2π/3.*
 
-<figure><img src="../../.gitbook/assets/alg02-exemple-angle-negatif.png" alt="Angle -2π/3" width="320"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg02-exemple-angle-negatif.png" alt="Angle -2π/3" width="320"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">Étape 1 — Placer l'angle.</mark> −2π/3 = −120° : on tourne de 120° dans le sens horaire. On arrive dans le <mark style="color:blue;">quadrant III</mark> (sin < 0, cos < 0).
 
@@ -175,7 +175,7 @@ $$\large \tan\left(\frac{5\pi}{4}\right) = \tan\left(\frac{\pi}{4}\right) = \col
 
 *cos(4π/5) arrondi à 1 décimale vaut-il 0,3 ; −0,3 ; 0,8 ou −0,8 ?*
 
-<figure><img src="../../.gitbook/assets/alg02-exemple-estimation.png" alt="Estimation de cos(144°)" width="380"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg02-exemple-estimation.png" alt="Estimation de cos(144°)" width="380"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">1.</mark> 4π/5 = 144° est dans le quadrant II : le cosinus est <mark style="color:red;">négatif</mark>. Il reste −0,3 ou −0,8.
 

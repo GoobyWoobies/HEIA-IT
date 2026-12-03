@@ -18,7 +18,7 @@ Un <mark style="color:blue;">signal harmonique</mark> (ou sinusoïdal) s'écrit 
 
 $$\Large \boxed{y(t) = {\color{#E03131}A}\sin({\color{#7048E8}\omega} t + {\color{#2F9E44}\varphi})}$$
 
-<figure><img src="../../.gitbook/assets/alg06-parametres.png" alt="Paramètres d'une sinusoïde" width="720"><figcaption><p>Amplitude, période et départ ; les points clés sont espacés d'un quart de période.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06-parametres.png" alt="Paramètres d'une sinusoïde" width="720"><figcaption><p>Amplitude, période et départ ; les points clés sont espacés d'un quart de période.</p></figcaption></figure>
 
 | Symbole | Nom | Unité | Lecture sur le graphe |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ $$\Large \Delta t = \frac{\varphi}{\omega}$$
 * Si <mark style="color:green;">φ > 0</mark>, le départ a lieu en t = −φ/ω < 0 : le signal est <mark style="color:green;">en avance</mark>.
 * Si <mark style="color:red;">φ < 0</mark>, le départ a lieu en t > 0 : le signal est <mark style="color:red;">en retard</mark>.
 
-<figure><img src="../../.gitbook/assets/alg06-avance-retard.png" alt="Avance et retard" width="720"><figcaption><p>Le point marque le départ de chaque signal.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06-avance-retard.png" alt="Avance et retard" width="720"><figcaption><p>Le point marque le départ de chaque signal.</p></figcaption></figure>
 
 Comme φ est défini à 2π près, un même signal a une avance <mark style="color:blue;">et</mark> un retard équivalents (différant d'une période T).
 
@@ -71,7 +71,7 @@ C'est un vecteur de longueur A faisant l'angle φ avec l'axe horizontal.
 **Propriété fondamentale** : pour deux signaux de <mark style="color:green;">même pulsation ω</mark>, le phaseur de la somme est <mark style="color:green;">la somme des phaseurs</mark>. On additionne donc des oscillations comme on additionne des vecteurs.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/alg06-phaseurs.png" alt="Addition de phaseurs" width="780"><figcaption><p>Exemple 3 : à gauche la somme vectorielle des phaseurs, à droite les signaux correspondants.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06-phaseurs.png" alt="Addition de phaseurs" width="780"><figcaption><p>Exemple 3 : à gauche la somme vectorielle des phaseurs, à droite les signaux correspondants.</p></figcaption></figure>
 
 Si y₁ + y₂ = A sin(ωt + φ), les composantes s'additionnent :
 
@@ -133,7 +133,7 @@ flowchart TD
 
 *Un signal oscille entre −3 et 3 ; on lit deux départs consécutifs (passages par 0 en montant) en t = −1 et t = 4.*
 
-<figure><img src="../../.gitbook/assets/alg06-exemple-lecture.png" alt="Exemple 1 : lecture de graphe" width="700"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06-exemple-lecture.png" alt="Exemple 1 : lecture de graphe" width="700"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">1. Amplitude</mark> : A = 3.
 
@@ -172,7 +172,7 @@ $$\large t_0 = -\frac{\varphi}{\omega} = \frac{9\pi/8}{3/2} = \frac{3\pi}{4} \qq
 | t | −7π/12 | −π/4 | π/12 | 5π/12 | 3π/4 |
 | y | 0 | <mark style="color:red;">2</mark> | 0 | <mark style="color:purple;">−2</mark> | 0 |
 
-<figure><img src="../../.gitbook/assets/alg06-exemple-trace.png" alt="Exemple 2 : tracé" width="700"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06-exemple-trace.png" alt="Exemple 2 : tracé" width="700"><figcaption></figcaption></figure>
 
 ### Exemple 3 — Superposition (Test 2 Pb 1, variante A)
 
@@ -240,7 +240,7 @@ $$\large 10\sin\varphi = 5 \iff \sin\varphi = \frac{1}{2} \iff \varphi = \frac{\
 
 $$\large A = 10 \text{ cm} \qquad T = \frac{2\pi}{\pi/6} = 12 \text{ s} \qquad f = \frac{1}{12} \text{ Hz} \qquad t_0 = -\frac{5\pi/6}{\pi/6} = -5 \text{ s}$$
 
-<figure><img src="../../.gitbook/assets/alg06-ressort.png" alt="Le ressort" width="700"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg06-ressort.png" alt="Le ressort" width="700"><figcaption></figcaption></figure>
 
 Le signal est <mark style="color:green;">en avance de 5 s</mark> (départ en t = −5, sommet en t = −2, zéro descendant en t = 1).
 
