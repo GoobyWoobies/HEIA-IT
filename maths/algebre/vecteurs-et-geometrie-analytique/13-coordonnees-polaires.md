@@ -21,7 +21,7 @@ Au lieu de donner (x ; y), on peut donner :
 
 Ce sont les <mark style="color:blue;">coordonnées polaires</mark> (r ; θ). C'est exactement le module et l'argument d'un nombre complexe (chapitre 7).
 
-<figure><img src="../../.gitbook/assets/alg13-polaire.png" alt="Coordonnées polaires" width="400"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg13-polaire.png" alt="Coordonnées polaires" width="400"><figcaption></figcaption></figure>
 
 <mark style="color:blue;">Polaire → cartésien</mark> :
 
@@ -41,7 +41,7 @@ On garde la hauteur z et on passe en polaire dans le plan horizontal :
 
 $$\Large (r\,;\,\theta\,;\,z) \qquad x = r\cos\theta \quad y = r\sin\theta \quad z = z$$
 
-<figure><img src="../../.gitbook/assets/alg13-cylindriques.png" alt="Coordonnées cylindriques" width="400"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg13-cylindriques.png" alt="Coordonnées cylindriques" width="400"><figcaption></figcaption></figure>
 
 ### 1.3 Courbes polaires
 
@@ -107,7 +107,7 @@ $$\large x = r\cos\theta \qquad y = r\sin\theta \qquad x^2 + y^2 = r^2$$
 
 $$\large \text{a) } r = 1 + \sin(2\theta) \qquad \text{b) } r = \frac{2}{\cos\theta + 2\sin\theta} \qquad \text{c) } r = 2 + \cos^2(4\theta)$$
 
-<figure><img src="../../.gitbook/assets/alg13-exemple-courbes.png" alt="Exemple 1 : trois courbes polaires" width="780"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg13-exemple-courbes.png" alt="Exemple 1 : trois courbes polaires" width="780"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">b)</mark> On multiplie par le dénominateur :
 
@@ -158,7 +158,7 @@ $$\large r = \sqrt{10^2 + 1{,}5^2} \approx \color{#2F9E44}10{,}11 \qquad \theta 
 
 On relie : partant de la gauche à l'infini (en dessous de l'axe, θ proche de −π), la courbe arrive à l'origine, passe par (1 ; 0), monte à (0 ; 2) puis repart vers la gauche à l'infini (au-dessus de l'axe).
 
-<figure><img src="../../.gitbook/assets/alg13-esquisse.png" alt="Esquisse d'une courbe polaire" width="720"><figcaption><p>Une fonction r(θ) possible vérifiant les données, et la courbe polaire correspondante.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg13-esquisse.png" alt="Esquisse d'une courbe polaire" width="720"><figcaption><p>Une fonction r(θ) possible vérifiant les données, et la courbe polaire correspondante.</p></figcaption></figure>
 
 ---
 
@@ -220,7 +220,7 @@ Pour a) et b), calculez la période de la fonction trigonométrique et les borne
 
 <mark style="color:orange;">c)</mark> r sin θ = 3 ⟺ y = 3 : la <mark style="color:green;">droite horizontale y = 3</mark>.
 
-<figure><img src="../../.gitbook/assets/alg13-fleurs.png" alt="Fleurs polaires" width="780"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg13-fleurs.png" alt="Fleurs polaires" width="780"><figcaption></figcaption></figure>
 </details>
 
 ### Exercice 3 — Cartésien vers polaire
@@ -252,5 +252,5 @@ $$\large r^2 = 6r\cos\theta \iff x^2 + y^2 = 6x \iff \color{#2F9E44}(x - 3)^2 + 
 
 Cercle de centre (3 ; 0) et de rayon 3.
 
-<figure><img src="../../.gitbook/assets/alg13-cercles.png" alt="Cercles polaires" width="420"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg13-cercles.png" alt="Cercles polaires" width="420"><figcaption></figcaption></figure>
 </details>

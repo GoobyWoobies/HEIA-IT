@@ -22,7 +22,7 @@ Une droite peut s'écrire de trois façons :
 | Explicite | $$y = mx + p$$ | pente m, ordonnée à l'origine p |
 | Paramétrique | $$x = x_0 + t\,d_1, \ \ y = y_0 + t\,d_2$$ | point (x₀ ; y₀), vecteur <mark style="color:blue;">directeur</mark> d = (d₁ ; d₂) |
 
-<figure><img src="../../.gitbook/assets/alg12-normal-directeur.png" alt="Vecteur normal et directeur" width="440"><figcaption><p>Les coefficients de l'équation cartésienne donnent le vecteur normal.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg12-normal-directeur.png" alt="Vecteur normal et directeur" width="440"><figcaption><p>Les coefficients de l'équation cartésienne donnent le vecteur normal.</p></figcaption></figure>
 
 Liens :
 
@@ -65,7 +65,7 @@ Entre une droite et un plan : on utilise un <mark style="color:red;">sinus</mark
 
 $$\Large \sin\theta = \frac{\lvert(\vec{d}, \vec{n})\rvert}{\lVert\vec{d}\rVert\lVert\vec{n}\rVert}$$
 
-<figure><img src="../../.gitbook/assets/alg12-angle-droite-plan.png" alt="Angle droite-plan" width="440"><figcaption><p>L'angle avec le plan est le complément de l'angle avec la normale.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg12-angle-droite-plan.png" alt="Angle droite-plan" width="440"><figcaption><p>L'angle avec le plan est le complément de l'angle avec la normale.</p></figcaption></figure>
 
 ---
 
@@ -82,11 +82,11 @@ Isoler t dans une équation, remplacer dans l'autre.
 * <mark style="color:blue;">Deux plans</mark> : la droite d'intersection a pour direction n₁ × n₂ ; un point s'obtient en fixant une coordonnée (par exemple z = 0) et en résolvant le système restant.
 * <mark style="color:blue;">Plan et axes</mark> : poser deux coordonnées nulles.
 
-<figure><img src="../../.gitbook/assets/alg12-deux-plans.png" alt="Deux plans sécants" width="440"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg12-deux-plans.png" alt="Deux plans sécants" width="440"><figcaption></figcaption></figure>
 
 ### Méthode C — Position relative d'une droite et d'un plan
 
-<figure><img src="../../.gitbook/assets/alg12-positions-droite-plan.png" alt="Positions relatives droite-plan" width="780"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg12-positions-droite-plan.png" alt="Positions relatives droite-plan" width="780"><figcaption></figcaption></figure>
 
 ```mermaid
 flowchart TD
@@ -110,7 +110,7 @@ Calculer l'intersection de deux d'entre elles, puis tester si ce point est sur l
 
 $$\large \Delta_1 : -x + 2y + 1 = 0 \qquad \Delta_2 : x = -3t,\ y = t - \frac{4}{3} \qquad \Delta_3 : x = -\frac{1}{2}$$
 
-<figure><img src="../../.gitbook/assets/alg12-exemple-droites.png" alt="Exemple 1 : trois droites" width="460"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg12-exemple-droites.png" alt="Exemple 1 : trois droites" width="460"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">a) Forme cartésienne de Δ₂.</mark> De x = −3t : t = −x/3. Dans la 2e équation :
 
@@ -144,7 +144,7 @@ $$\Large \Pi : 3x - 2y + 4z - 2 = 0$$
 
 $$\large I_x\left(\tfrac{2}{3}\,;\,0\,;\,0\right) \qquad I_y(0\,;\,-1\,;\,0) \qquad I_z\left(0\,;\,0\,;\,\tfrac{1}{2}\right)$$
 
-<figure><img src="../../.gitbook/assets/alg12-plan-axes.png" alt="Plan et ses traces sur les axes" width="440"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg12-plan-axes.png" alt="Plan et ses traces sur les axes" width="440"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">b) Forme paramétrique.</mark> Point P = I\_y ; directeurs u = I\_yI\_x et v = I\_yI\_z :
 

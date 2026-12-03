@@ -624,5 +624,5 @@ $$A = 4\left|\cos\frac{\Delta\varphi}{2}\right| = 4\cos\frac{\pi}{3} = 4 \cdot \
 &#x20;
 
 {% hint style="info" %}
-**Page suivante** → [7. Nombres complexes](../07-nombres-complexes.md)
+**Page suivante** → [7. Nombres complexes](../nombres-complexes/07-nombres-complexes.md)
 {% endhint %}

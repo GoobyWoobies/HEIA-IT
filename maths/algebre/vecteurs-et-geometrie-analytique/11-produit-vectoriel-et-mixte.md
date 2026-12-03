@@ -28,7 +28,7 @@ $$\Large \vec{a}\times\vec{b} = \begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix}\
 
 $$\Large \boxed{\lVert\vec{a}\times\vec{b}\rVert = \lVert\vec{a}\rVert\,\lVert\vec{b}\rVert\sin\gamma}$$
 
-<figure><img src="../../.gitbook/assets/alg11-produit-vectoriel.png" alt="Produit vectoriel" width="460"><figcaption><p>a × b est normal au plan de a et b ; sa norme est l'aire du parallélogramme vert.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg11-produit-vectoriel.png" alt="Produit vectoriel" width="460"><figcaption><p>a × b est normal au plan de a et b ; sa norme est l'aire du parallélogramme vert.</p></figcaption></figure>
 
 <mark style="color:blue;">Propriétés algébriques</mark> :
 
@@ -48,7 +48,7 @@ Le <mark style="color:blue;">produit mixte</mark> de trois vecteurs de ℝ³ est
 
 $$\Large \boxed{[\vec{a}, \vec{b}, \vec{c}] = (\vec{a}\times\vec{b}, \vec{c}) = \det\begin{pmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{pmatrix}}$$
 
-<figure><img src="../../.gitbook/assets/alg11-parallelepipede.png" alt="Parallélépipède" width="440"><figcaption><p>La valeur absolue du produit mixte est le volume du parallélépipède.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg11-parallelepipede.png" alt="Parallélépipède" width="440"><figcaption><p>La valeur absolue du produit mixte est le volume du parallélépipède.</p></figcaption></figure>
 
 * |\[a, b, c]| est le <mark style="color:green;">volume du parallélépipède</mark> construit sur les trois vecteurs.
 * \[a, b, c] = 0 ⟺ les trois vecteurs sont <mark style="color:red;">coplanaires</mark> (linéairement dépendants).
@@ -69,7 +69,7 @@ $$\Large \boxed{[\vec{a}, \vec{b}, \vec{c}] = (\vec{a}\times\vec{b}, \vec{c}) = 
 
 Les deux formules de distance découlent de <mark style="color:green;">« aire = base × hauteur »</mark> et <mark style="color:green;">« volume = aire de base × hauteur »</mark>.
 
-<figure><img src="../../.gitbook/assets/alg11-distance-droite.png" alt="Distance point-droite" width="480"><figcaption><p>La hauteur du parallélogramme est la distance de C à la droite (AB).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg11-distance-droite.png" alt="Distance point-droite" width="480"><figcaption><p>La hauteur du parallélogramme est la distance de C à la droite (AB).</p></figcaption></figure>
 
 ---
 
@@ -101,7 +101,7 @@ flowchart TD
 
 *A(1 ; −1 ; 2), B(2 ; 0 ; 1), C(3 ; −4 ; 1), D(2 ; 1 ; 5) en mètres. 𝒫 est le plan (ABC) et ℒ la droite (AD).*
 
-<figure><img src="../../.gitbook/assets/alg11-tetraedre.png" alt="Tétraèdre ABCD" width="440"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg11-tetraedre.png" alt="Tétraèdre ABCD" width="440"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">Vecteurs de base :</mark>
 
@@ -157,7 +157,7 @@ $$\large [\vec{a}, \vec{b}, \vec{c}] = (\vec{a}\times\vec{b}, \vec{c}) = 9 - 3 +
 
 *Une pyramide a pour base le carré ABCD au sol avec A(1 ; 1 ; 0), B(5 ; −1 ; 0), C(7 ; 3 ; 0), D(3 ; 5 ; 0) et pour sommet S(4 ; 2 ; 9). Montrer que la base est un carré et calculer le volume.*
 
-<figure><img src="../../.gitbook/assets/alg11-pyramide.png" alt="Pyramide" width="400"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg11-pyramide.png" alt="Pyramide" width="400"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">Carré</mark> :
 

@@ -26,7 +26,7 @@ $$\Large \boxed{\overrightarrow{AB} = \overrightarrow{OB} - \overrightarrow{OA}}
 
 $$\Large \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$$
 
-<figure><img src="../../.gitbook/assets/alg09-chasles.png" alt="Arrivée moins départ et Chasles" width="720"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg09-chasles.png" alt="Arrivée moins départ et Chasles" width="720"><figcaption></figcaption></figure>
 
 ### 1.2 Configurations classiques
 
@@ -46,7 +46,7 @@ $$\large \overrightarrow{DP} = \frac{1}{4}\overrightarrow{DC}$$
 
 $$\Large \overrightarrow{OS} = \frac{1}{3}\left(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC}\right) \qquad \overrightarrow{AS} = \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right)$$
 
-<figure><img src="../../.gitbook/assets/alg09-barycentre.png" alt="Barycentre d'un triangle" width="420"><figcaption><p>Le barycentre S est à l'intersection des médianes (en pointillés verts).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg09-barycentre.png" alt="Barycentre d'un triangle" width="420"><figcaption><p>Le barycentre S est à l'intersection des médianes (en pointillés verts).</p></figcaption></figure>
 
 ### 1.3 Combinaison linéaire, span
 
@@ -68,7 +68,7 @@ $$\Large \lambda_1\vec{a}_1 + \dots + \lambda_k\vec{a}_k = \vec{0} \implies \lam
 
 Sinon, ils sont <mark style="color:red;">dépendants</mark> : l'un d'eux au moins s'écrit comme combinaison des autres.
 
-<figure><img src="../../.gitbook/assets/alg09-dependance.png" alt="Dépendance et indépendance" width="760"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg09-dependance.png" alt="Dépendance et indépendance" width="760"><figcaption></figcaption></figure>
 
 Repères rapides :
 
@@ -132,7 +132,7 @@ Sur une figure (quadrillage, carré), on exprime un vecteur en <mark style="colo
 
 $$\Large \vec{v} = -2\vec{a}_1 + \vec{a}_2 \qquad [\vec{v}]_{\mathcal{B}} = \begin{pmatrix} -2 \\ 1 \end{pmatrix}$$
 
-<figure><img src="../../.gitbook/assets/alg09-base-graphique.png" alt="Lecture graphique dans une base" width="440"><figcaption><p>Le quadrillage oblique est construit sur les vecteurs de la base.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg09-base-graphique.png" alt="Lecture graphique dans une base" width="440"><figcaption><p>Le quadrillage oblique est construit sur les vecteurs de la base.</p></figcaption></figure>
 
 ---
 
@@ -164,7 +164,7 @@ $$\large \overrightarrow{AD} = \begin{pmatrix} 2 \\ 4 \end{pmatrix} = \frac{1}{2
 
 AD est <mark style="color:red;">colinéaire</mark> à AB : les quatre points sont alignés, le parallélogramme est <mark style="color:red;">dégénéré (aplati)</mark>. Il faut le signaler dans la réponse (voir aussi l'exercice 1).
 
-<figure><img src="../../.gitbook/assets/alg09-parallelogramme.png" alt="Exemple 1 : parallélogramme aplati" width="380"><figcaption><p>Les données de cette variante donnent quatre points alignés.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg09-parallelogramme.png" alt="Exemple 1 : parallélogramme aplati" width="380"><figcaption><p>Les données de cette variante donnent quatre points alignés.</p></figcaption></figure>
 
 ### Exemple 2 — Barycentre (Test 3 Pb 1, variante A)
 

@@ -20,13 +20,13 @@ Ce cours reconstruit, chapitre par chapitre, <mark style="color:blue;">toute la 
 | 5 bis | [Inéquations trigonométriques](trigonometrie/05b-inequations-trigonometriques.md)                      | Complément : arcs, intervalles et tableaux de signes               |
 | 6   | [Oscillations harmoniques et phaseurs](trigonometrie/06-oscillations-harmoniques.md)                     | Test 2 Pb 1, TE F-1 « Oscillations »                               |
 | 6 bis | [Modéliser des oscillations](trigonometrie/06b-modeliser-des-oscillations.md)                          | Séries 3 et 4 : ressort, pendule, roue, battements                 |
-| 7   | [Nombres complexes : formes et opérations](07-nombres-complexes.md)                        | Test 2 Pb 2 et Pb 3                                                |
-| 8   | [Racines complexes, équations et polynômes](08-racines-et-equations-complexes.md)          | Test 2 Pb 3 et Pb 4                                                |
-| 9   | [Vecteurs, combinaisons linéaires et bases](09-vecteurs-et-bases.md)                       | Test 3 Pb 1, Test 3A, TE F-2                                       |
-| 10  | [Produit scalaire, angles et projection orthogonale](10-produit-scalaire-et-projection.md) | Test 3 Pb 2 et Pb 3                                                |
-| 11  | [Produit vectoriel et produit mixte](11-produit-vectoriel-et-mixte.md)                     | Test 3 Pb 4, TE F-2 « Maison des lapins crétins »                  |
-| 12  | [Droites et plans](12-droites-et-plans.md)                                                 | TE F-2 « Droites & Co », « Plan »                                  |
-| 13  | [Coordonnées polaires et courbes polaires](13-coordonnees-polaires.md)                     | TE F-2 « Courbes polaires »                                        |
+| 7   | [Nombres complexes : formes et opérations](nombres-complexes/07-nombres-complexes.md)                        | Test 2 Pb 2 et Pb 3                                                |
+| 8   | [Racines complexes, équations et polynômes](nombres-complexes/08-racines-et-equations-complexes.md)          | Test 2 Pb 3 et Pb 4                                                |
+| 9   | [Vecteurs, combinaisons linéaires et bases](vecteurs-et-geometrie-analytique/09-vecteurs-et-bases.md)                       | Test 3 Pb 1, Test 3A, TE F-2                                       |
+| 10  | [Produit scalaire, angles et projection orthogonale](vecteurs-et-geometrie-analytique/10-produit-scalaire-et-projection.md) | Test 3 Pb 2 et Pb 3                                                |
+| 11  | [Produit vectoriel et produit mixte](vecteurs-et-geometrie-analytique/11-produit-vectoriel-et-mixte.md)                     | Test 3 Pb 4, TE F-2 « Maison des lapins crétins »                  |
+| 12  | [Droites et plans](vecteurs-et-geometrie-analytique/12-droites-et-plans.md)                                                 | TE F-2 « Droites & Co », « Plan »                                  |
+| 13  | [Coordonnées polaires et courbes polaires](vecteurs-et-geometrie-analytique/13-coordonnees-polaires.md)                     | TE F-2 « Courbes polaires »                                        |
 
 ## Comment les chapitres s'enchaînent
 

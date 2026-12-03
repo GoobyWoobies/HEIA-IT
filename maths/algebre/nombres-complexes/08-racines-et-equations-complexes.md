@@ -28,7 +28,7 @@ $$\Large \boxed{z_k = \sqrt[n]{\rho}\;e^{j\left(\frac{\theta}{n} + \frac{2k\pi}{
 **Interprétation géométrique** : les n racines sont les sommets d'un <mark style="color:green;">polygone régulier à n côtés</mark>, inscrit dans le cercle de rayon ⁿ√ρ. Deux racines consécutives sont séparées de l'angle 2π/n.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/alg08-polygones.png" alt="Racines de l'unité" width="760"><figcaption><p>n = 3 : triangle équilatéral ; n = 4 : carré ; n = 6 : hexagone.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg08-polygones.png" alt="Racines de l'unité" width="760"><figcaption><p>n = 3 : triangle équilatéral ; n = 4 : carré ; n = 6 : hexagone.</p></figcaption></figure>
 
 ### 1.2 Racine carrée en forme algébrique
 
@@ -60,7 +60,7 @@ $$\large \sqrt{\Delta} = \pm j\sqrt{-\Delta}$$
 
 <mark style="color:blue;">Polynôme à coefficients réels</mark> : si z₀ est un zéro, son <mark style="color:green;">conjugué</mark> z̄₀ l'est aussi. Les zéros non réels vont donc par paires conjuguées. Conséquence : un polynôme réel de degré <mark style="color:green;">impair</mark> a toujours au moins un zéro réel.
 
-<figure><img src="../../.gitbook/assets/alg08-conjugues.png" alt="Zéros conjugués" width="420"><figcaption><p>Les zéros d'un polynôme réel sont symétriques par rapport à l'axe réel.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg08-conjugues.png" alt="Zéros conjugués" width="420"><figcaption><p>Les zéros d'un polynôme réel sont symétriques par rapport à l'axe réel.</p></figcaption></figure>
 
 ---
 
@@ -116,7 +116,7 @@ $$\large z_k = 3\,e^{j\left(-\frac{\pi}{6} + \frac{2k\pi}{3}\right)}, \qquad k =
 
 $$\large z_0 = 3e^{-j\frac{\pi}{6}} = \color{#2F9E44}\frac{3\sqrt{3}}{2} - \frac{3}{2}j \qquad z_1 = 3e^{j\frac{\pi}{2}} = \color{#2F9E44}3j \qquad z_2 = 3e^{j\frac{7\pi}{6}} = \color{#2F9E44}-\frac{3\sqrt{3}}{2} - \frac{3}{2}j$$
 
-<figure><img src="../../.gitbook/assets/alg08-racines-cubiques.png" alt="Racines cubiques de -27j" width="440"><figcaption><p>Les trois racines forment un triangle équilatéral inscrit dans le cercle de rayon 3.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg08-racines-cubiques.png" alt="Racines cubiques de -27j" width="440"><figcaption><p>Les trois racines forment un triangle équilatéral inscrit dans le cercle de rayon 3.</p></figcaption></figure>
 
 <mark style="color:blue;">Contrôle</mark> : z₁³ = (3j)³ = 27j³ = −27j ✓.
 
@@ -134,7 +134,7 @@ $$\large x = \pm\sqrt{\frac{13 + 5}{2}} = \pm 3 \qquad y = \pm\sqrt{\frac{13 - 5
 
 $$\Large \color{#2F9E44}\sqrt{5 - 12j} = \pm(3 - 2j)$$
 
-<figure><img src="../../.gitbook/assets/alg08-racine-carree.png" alt="Racines carrées de 5 - 12j" width="400"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg08-racine-carree.png" alt="Racines carrées de 5 - 12j" width="400"><figcaption></figcaption></figure>
 
 <mark style="color:blue;">Contrôle</mark> : (3 − 2j)² = 9 − 12j + 4j² = 5 − 12j ✓.
 
@@ -187,7 +187,7 @@ $$\large 2y\left[(y - 1) - xj\right] = 0$$
 
 $$\Large \color{#2F9E44} S = \mathbb{R} \cup \{j\}$$
 
-<figure><img src="../../.gitbook/assets/alg08-ensembles-solutions.png" alt="Ensembles de solutions" width="620"><figcaption><p>À gauche, l'exemple 4 ; à droite, l'exercice 3 : les solutions forment une droite plus un point.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg08-ensembles-solutions.png" alt="Ensembles de solutions" width="620"><figcaption><p>À gauche, l'exemple 4 ; à droite, l'exercice 3 : les solutions forment une droite plus un point.</p></figcaption></figure>
 
 ### Exemple 5 — Polynômes réels (Test 2 Pb 4, variante A)
 
@@ -237,7 +237,7 @@ z₁ = −2 est la racine réelle attendue.
 
 <mark style="color:orange;">3.</mark> Dessin : triangle équilatéral inscrit dans le cercle de rayon 2, avec un sommet en −2 et deux sommets conjugués.
 
-<figure><img src="../../.gitbook/assets/alg08-racines-moins-8.png" alt="Racines cubiques de -8" width="360"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg08-racines-moins-8.png" alt="Racines cubiques de -8" width="360"><figcaption></figcaption></figure>
 </details>
 
 ### Exercice 2 — Second degré

@@ -39,7 +39,7 @@ Le produit scalaire contient l'information d'angle :
 
 $$\Large (\vec{a}, \vec{b}) = \lVert\vec{a}\rVert\,\lVert\vec{b}\rVert\cos\gamma \quad\Rightarrow\quad \gamma = \arccos\left(\frac{(\vec{a}, \vec{b})}{\lVert\vec{a}\rVert\,\lVert\vec{b}\rVert}\right) \in [0, \pi]$$
 
-<figure><img src="../../.gitbook/assets/alg10-signe-produit-scalaire.png" alt="Signe du produit scalaire" width="760"><figcaption><p>Le signe du produit scalaire donne la nature de l'angle.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg10-signe-produit-scalaire.png" alt="Signe du produit scalaire" width="760"><figcaption><p>Le signe du produit scalaire donne la nature de l'angle.</p></figcaption></figure>
 
 | Signe de (a, b) | Angle | Interprétation (« avis ») |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ $$\Large \boxed{\operatorname{proj}_{\vec{a}}(\vec{v}) = \frac{(\vec{v}, \vec{a}
 
 Le reste v − proj(v) est <mark style="color:red;">perpendiculaire</mark> à a.
 
-<figure><img src="../../.gitbook/assets/alg10-projection.png" alt="Projection orthogonale" width="480"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg10-projection.png" alt="Projection orthogonale" width="480"><figcaption></figcaption></figure>
 
 ### 1.5 Projection sur un sous-espace W = span(a₁, a₂)
 
@@ -67,7 +67,7 @@ La projection w = proj\_W(v) = α₁a₁ + α₂a₂ est le vecteur de W <mark s
 <mark style="color:green;">v − w est orthogonal à a₁ et à a₂.</mark>
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/alg10-projection-plan.png" alt="Projection sur un plan" width="460"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg10-projection-plan.png" alt="Projection sur un plan" width="460"><figcaption></figcaption></figure>
 
 Cela donne les <mark style="color:blue;">équations normales</mark> :
 
@@ -95,7 +95,7 @@ Propriétés à connaître (Test 3 Pb 3) :
 
 ### Méthode A — Identifier un quadrilatère ABCD
 
-<figure><img src="../../.gitbook/assets/alg10-quadrilateres.png" alt="Types de quadrilatères" width="780"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg10-quadrilateres.png" alt="Types de quadrilatères" width="780"><figcaption></figcaption></figure>
 
 ```mermaid
 flowchart TD
@@ -185,7 +185,7 @@ $$\large (\vec{a}, \vec{b}) = -2 \qquad (\vec{a}, \vec{c}) = 4 \qquad (\vec{b}, 
 
 *A(−1 ; 3 ; 2), B(3 ; 3 ; 0), C(2 ; −3 ; −1). Trouver D tel que ABCD soit un cerf-volant d'axe (AC) : S est le pied de la perpendiculaire issue de B sur (AC), et D est le symétrique de B par rapport à S.*
 
-<figure><img src="../../.gitbook/assets/alg10-cerf-volant.png" alt="Construction du cerf-volant" width="400"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg10-cerf-volant.png" alt="Construction du cerf-volant" width="400"><figcaption></figcaption></figure>
 
 <mark style="color:orange;">Étape 1 — Projection.</mark>
 
@@ -217,7 +217,7 @@ $$\large 5\alpha_1 = 3 \Rightarrow \alpha_1 = \frac{3}{5} \qquad 10\alpha_2 = 13
 
 $$\Large \color{#2F9E44} \vec{s} = \frac{3}{5}\vec{s}_1 + \frac{13}{10}\vec{s}_2 = \frac{1}{10}\begin{pmatrix} -13 \\ 25 \\ 20 \\ 26 \end{pmatrix}$$
 
-<figure><img src="../../.gitbook/assets/alg10-signal.png" alt="Reconstruction du signal" width="560"><figcaption><p>Les écarts en pointillés rouges sont les plus petits possibles (au sens de la somme des carrés).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg10-signal.png" alt="Reconstruction du signal" width="560"><figcaption><p>Les écarts en pointillés rouges sont les plus petits possibles (au sens de la somme des carrés).</p></figcaption></figure>
 
 ---
 

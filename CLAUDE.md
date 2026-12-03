@@ -7,7 +7,7 @@ Ce dépôt est à la fois :
 
 ## Comment t'en servir (Claude)
 
-1. **Cherche avant de répondre** : `grep -ril "mot-clé" --include=*.md .` — les notes sont en français (sauf `maths-chinois/`).
+1. **Cherche avant de répondre** : `grep -ril "mot-clé" --include=*.md .` — les notes sont en français.
 2. **`SUMMARY.md` est la table des matières** : c'est l'ordre officiel des chapitres et la liste de ce qui est publié sur GitBook.
 3. **`_ressources/`** contient les sources brutes (énoncés, anciens examens, séries, slides). Elles ne sont pas publiées sur GitBook, mais servent de matière première pour les révisions.
 4. Cite le fichier utilisé (chemin relatif) quand tu t'appuies sur une note.
@@ -29,8 +29,7 @@ Ce dossier local est **le même** que le coffre Obsidian : toute modification es
 | `programmation/` | Programmation Java (1er sem.) | 15 chapitres, de l'intro aux bonnes pratiques |
 | `teleinformatique/` | Téléinformatique | réseaux locaux, Ethernet physique, fibre optique, transmission & codage, rapports de TP, TE blancs |
 | `technique-numerique/` | Technique numérique / logique | concepts de base, codage des nombres |
-| `maths/` | Algèbre linéaire 1, Analyse 1 | `algebre/`, `analyse/` |
-| `maths-chinois/` | Même cours de maths, en chinois | `algebre/`, `analyse/` |
+| `maths/` | Algèbre linéaire 1, Analyse 1 | `algebre/` (trigonometrie, nombres-complexes, vecteurs-et-geometrie-analytique), `analyse/` |
 | `economie-droit-it/` | Économie et droit IT | introduction, questions de révision, examen 2022 corrigé |
 | `allemand/` | Allemand | conjugaison, grammaire, vocabulaire |
 | `anglais/` | Anglais | conjugaison, grammaire |

@@ -91,7 +91,7 @@ Réseaux locaux et Wireshark, Ethernet à l'oscilloscope, fibre optique, Nyquist
 {% column %}
 #### [Mathématiques](maths/maths.md)
 
-[Algèbre linéaire 1](maths/algebre/algebre.md) et [Analyse 1](maths/analyse/analyse.md), construits à partir des anciennes évaluations. Aussi disponible [en chinois](maths-chinois/maths-chinois.md).
+[Algèbre linéaire 1](maths/algebre/algebre.md) et [Analyse 1](maths/analyse/analyse.md), construits à partir des anciennes évaluations.
 
 #### [Économie et Droit IT](economie-droit-it/README.md)
 
@@ -111,7 +111,7 @@ Culture générale d'entreprise et droit appliqué à l'informatique.
 | ISC        | Technique Numérique         | <mark style="color:green;">Concepts de base (3), codage des nombres (8)</mark> |
 | Autres     | Allemand                    | <mark style="color:green;">Conjugaison (5), grammaire (2), vocabulaire (1)</mark> |
 | Autres     | Anglais                     | <mark style="color:green;">Conjugaison (9), grammaire (8)</mark>          |
-| Autres     | Mathématiques               | <mark style="color:green;">Algèbre (17), Analyse (11), FR + 中文</mark> |
+| Autres     | Mathématiques               | <mark style="color:green;">Algèbre (17), Analyse (11)</mark> |
 | Autres     | Économie et Droit IT        | <mark style="color:green;">Introduction (6 pages)</mark>              |
 
 ***
@@ -189,10 +189,6 @@ Les couleurs ont toujours un sens :
 │   └── grammaire/
 ├── maths/
 │   ├── maths.md           # Page d'accueil du cours
-│   ├── algebre/
-│   └── analyse/
-├── maths-chinois/             # Même cours, en chinois
-│   ├── maths-chinois.md
 │   ├── algebre/
 │   └── analyse/
 └── economie-droit-it/

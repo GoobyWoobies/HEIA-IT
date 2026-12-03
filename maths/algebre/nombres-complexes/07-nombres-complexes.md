@@ -28,7 +28,7 @@ $$\Large z = a + bj \qquad a, b \in \mathbb{R}$$
 
 On représente z par le point (a ; b) du <mark style="color:blue;">plan de Gauss</mark> (axe horizontal réel, axe vertical imaginaire).
 
-<figure><img src="../../.gitbook/assets/alg07-plan-gauss.png" alt="Plan de Gauss" width="440"><figcaption><p>Le nombre z, son conjugué, son module r et son argument φ.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg07-plan-gauss.png" alt="Plan de Gauss" width="440"><figcaption><p>Le nombre z, son conjugué, son module r et son argument φ.</p></figcaption></figure>
 
 ### 1.2 Module et argument
 
@@ -44,7 +44,7 @@ $$\Large \cos\varphi = \frac{a}{r} \qquad \sin\varphi = \frac{b}{r}$$
 tan φ = b/a <mark style="color:red;">ne suffit pas</mark> : si a < 0, le point est à gauche et il faut <mark style="color:red;">ajouter π</mark> à arctan(b/a). Faites toujours un petit croquis du point.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/alg07-piege-argument.png" alt="Piège de l'argument" width="440"><figcaption><p>arctan(b/a) donne la direction opposée quand a < 0.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg07-piege-argument.png" alt="Piège de l'argument" width="440"><figcaption><p>arctan(b/a) donne la direction opposée quand a < 0.</p></figcaption></figure>
 
 ### 1.3 Les trois formes
 
@@ -63,7 +63,7 @@ $$\Large \boxed{e^{j\varphi} = \cos\varphi + j\sin\varphi}$$
 | Quotient | <mark style="color:purple;">exponentielle</mark>, ou algébrique avec le conjugué | $$\frac{r_1e^{j\varphi_1}}{r_2e^{j\varphi_2}} = \frac{r_1}{r_2}e^{j(\varphi_1 - \varphi_2)}$$ |
 | Puissance | <mark style="color:purple;">exponentielle</mark> (De Moivre) | $$\left(re^{j\varphi}\right)^n = r^n e^{jn\varphi}$$ |
 
-<figure><img src="../../.gitbook/assets/alg07-produit.png" alt="Produit de deux complexes" width="440"><figcaption><p>Multiplier : les modules se multiplient, les arguments s'additionnent.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg07-produit.png" alt="Produit de deux complexes" width="440"><figcaption><p>Multiplier : les modules se multiplient, les arguments s'additionnent.</p></figcaption></figure>
 
 Propriétés utiles :
 
@@ -183,7 +183,7 @@ $$\large \cos\left(\frac{n\pi}{6}\right) = 0 \iff \frac{n\pi}{6} = \frac{\pi}{2}
 
 <mark style="color:orange;">4.</mark> Avec n ≥ 1 : <mark style="color:green;">n ∈ {3, 9, 15, 21, …}</mark>.
 
-<figure><img src="../../.gitbook/assets/alg07-puissances.png" alt="Directions des puissances" width="400"><figcaption><p>Chaque puissance tourne de −π/6 : on tombe sur l'axe imaginaire pour n = 3 et n = 9.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg07-puissances.png" alt="Directions des puissances" width="400"><figcaption><p>Chaque puissance tourne de −π/6 : on tombe sur l'axe imaginaire pour n = 3 et n = 9.</p></figcaption></figure>
 
 ### Exemple 5 — Grande puissance (Test 2017)
 
@@ -205,7 +205,7 @@ Le plus petit entier positif : k = 2, <mark style="color:green;">n = 3</mark>.
 
 ### Exemple 6 — Ensembles (Test 2 Pb 2, variante A)
 
-<figure><img src="../../.gitbook/assets/alg07-ensembles.png" alt="Ensembles A, B, C, D" width="780"><figcaption><p>Les quatre ensembles de l'exemple.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg07-ensembles.png" alt="Ensembles A, B, C, D" width="780"><figcaption><p>Les quatre ensembles de l'exemple.</p></figcaption></figure>
 
 * <mark style="color:blue;">𝒜 = {z : −1 ≤ |z| ≤ 3}</mark> : un module est toujours ≥ 0, la condition −1 ≤ est automatique. C'est le <mark style="color:green;">disque fermé</mark> de centre O et de rayon 3.
 * <mark style="color:red;">ℬ = {z : Re(z) = |Im(z) − 2|}</mark> : avec z = x + yj, x = |y − 2|.
@@ -314,5 +314,5 @@ Donc <mark style="color:green;">n ∈ {2, 6, 10, 14, …}</mark>. Contrôle : (1
 
 <mark style="color:orange;">b)</mark> x + y = 2 ⟺ y = 2 − x : la droite passant par 2 (sur l'axe réel) et 2j (sur l'axe imaginaire), de pente −1.
 
-<figure><img src="../../.gitbook/assets/alg07-droite.png" alt="Droite Re + Im = 2" width="320"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/alg07-droite.png" alt="Droite Re + Im = 2" width="320"><figcaption></figcaption></figure>
 </details>
