@@ -1,0 +1,10 @@
+# Obsidian : état local de l'interface (propre à chaque appareil)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# Système
+.DS_Store
+Thumbs.db
