@@ -1,319 +1,771 @@
 ---
+description: Le produit scalaire expliqué simplement — calcul, signe et angle, perpendicularité, développements, projection (l'ombre d'un vecteur), projeté d'un point, meilleure approximation et reconnaissance d'un quadrilatère.
 icon: ruler-combined
 ---
 
-# 10. Produit scalaire, norme, angles et projection orthogonale
+# 10. Produit scalaire, angles et projection orthogonale
+
+<mark style="color:blue;">**Le produit scalaire est un nombre qui dit si deux vecteurs vont dans le même sens. Avec lui, on mesure des angles et on projette des ombres.**</mark>
+
+&#x20;
 
 {% hint style="info" %}
-**Objectif** : utiliser le produit scalaire euclidien pour calculer longueurs et angles, reconnaître un quadrilatère, projeter un vecteur sur une droite ou sur un sous-espace, et trouver la <mark style="color:blue;">meilleure approximation</mark> d'un signal. C'est « Test 3 Pb 2 et Pb 3 ».
+**En bref**
+
+* Calcul : on multiplie ligne par ligne et on additionne. $$\vec{u} \cdot \vec{v} = u_1v_1 + u_2v_2 + u_3v_3$$.
+* Son **signe** donne l'angle : positif = aigu, nul = droit, négatif = obtus.
+* **Perpendiculaires** $$\iff$$ produit scalaire **nul**.
+* La **projection** est l'**ombre** d'un vecteur sur une direction.
 {% endhint %}
 
----
+&#x20;
 
-## 1. Introduction & définitions
+***
 
-### 1.1 Produit scalaire euclidien
+&#x20;
 
-Pour a, b ∈ ℝⁿ, le <mark style="color:blue;">produit scalaire</mark> (noté (a, b)₂ ou a · b) est un <mark style="color:green;">nombre</mark> :
+## <mark style="color:purple;">01</mark> · Calculer un produit scalaire
 
-$$\Large \boxed{(\vec{a}, \vec{b})_2 = a_1b_1 + a_2b_2 + \dots + a_nb_n}$$
+&#x20;
 
-Propriétés :
+On multiplie **ligne par ligne**, puis on **additionne**. Le résultat est un **nombre**, pas un vecteur.
 
-$$\large (\vec{a}, \vec{b}) = (\vec{b}, \vec{a}) \qquad (\alpha\vec{a} + \beta\vec{b}, \vec{c}) = \alpha(\vec{a}, \vec{c}) + \beta(\vec{b}, \vec{c}) \qquad (\vec{a}, \vec{a}) \geq 0$$
+$$\Large \vec{u} \cdot \vec{v} = u_1v_1 + u_2v_2 + u_3v_3$$
 
-(symétrique, linéaire, positif).
+&#x20;
 
-### 1.2 Norme et distance
+Exemple avec $$\vec{u} = (2, -1, 3)$$ et $$\vec{v} = (1, 4, 2)$$ :
 
-La <mark style="color:blue;">norme euclidienne</mark> (longueur) :
+$$\large \vec{u} \cdot \vec{v} = 2 \cdot 1 + (-1) \cdot 4 + 3 \cdot 2$$
 
-$$\Large \lVert\vec{a}\rVert_2 = \sqrt{(\vec{a}, \vec{a})} = \sqrt{a_1^2 + \dots + a_n^2}$$
+$$\large \vec{u} \cdot \vec{v} = 2 - 4 + 6 = 4$$
 
-* La <mark style="color:blue;">distance</mark> entre deux points est d(A, B) = ‖AB‖.
-* Un vecteur <mark style="color:blue;">unitaire</mark> a une norme égale à 1 ; on normalise a en calculant a / ‖a‖.
+&#x20;
 
-### 1.3 Angle entre deux vecteurs
+{% hint style="info" %}
+**Notations.** Le cours écrit aussi $$(\vec{u}, \vec{v})$$ ou $$(\vec{u}, \vec{v})_2$$. C'est la même chose que $$\vec{u} \cdot \vec{v}$$.
+{% endhint %}
 
-Le produit scalaire contient l'information d'angle :
+&#x20;
 
-$$\Large (\vec{a}, \vec{b}) = \lVert\vec{a}\rVert\,\lVert\vec{b}\rVert\cos\gamma \quad\Rightarrow\quad \gamma = \arccos\left(\frac{(\vec{a}, \vec{b})}{\lVert\vec{a}\rVert\,\lVert\vec{b}\rVert}\right) \in [0, \pi]$$
+**Lien avec la norme** : un vecteur multiplié par lui-même donne sa longueur au carré.
+
+$$\Large \vec{u} \cdot \vec{u} = \lVert\vec{u}\rVert^2$$
+
+&#x20;
+
+**Règles de calcul** : comme avec des nombres.
+
+$$\large \vec{u} \cdot \vec{v} = \vec{v} \cdot \vec{u}$$
+
+$$\large \vec{u} \cdot (\vec{v} + \vec{w}) = \vec{u} \cdot \vec{v} + \vec{u} \cdot \vec{w}$$
+
+$$\large (\lambda\,\vec{u}) \cdot \vec{v} = \lambda\,(\vec{u} \cdot \vec{v})$$
+
+&#x20;
+
+{% hint style="danger" %}
+$$\vec{u} \cdot \vec{v}$$ est un nombre. L'écriture $$\vec{u} \cdot \vec{v} \cdot \vec{w}$$ **n'a pas de sens**.
+{% endhint %}
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">02</mark> · Le signe donne l'angle
+
+&#x20;
+
+L'autre formule du produit scalaire contient l'angle $$\theta$$ entre les deux vecteurs :
+
+$$\Large \vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert\,\lVert\vec{v}\rVert\cos\theta$$
+
+Les normes sont toujours positives. Donc le **signe** du produit scalaire est celui de $$\cos\theta$$.
 
 <figure><img src="../../../.gitbook/assets/alg10-signe-produit-scalaire.png" alt="Signe du produit scalaire" width="760"><figcaption><p>Le signe du produit scalaire donne la nature de l'angle.</p></figcaption></figure>
 
-| Signe de (a, b) | Angle | Interprétation (« avis ») |
-| --- | --- | --- |
-| <mark style="color:green;">> 0</mark> | aigu | orientations <mark style="color:green;">similaires</mark> |
-| <mark style="color:blue;">= 0</mark> | droit : a ⊥ b | <mark style="color:blue;">indépendants</mark>, complémentaires |
-| <mark style="color:red;">< 0</mark> | obtus | orientations <mark style="color:red;">opposées</mark> |
+&#x20;
 
-Le quotient cos γ s'appelle aussi <mark style="color:blue;">similarité cosinus</mark> : il est utilisé pour comparer des profils (réponses à un questionnaire, documents…).
+| $$\vec{u} \cdot \vec{v}$$ | Angle | En mots |
+| ------------------------- | ----- | ------- |
+| $$> 0$$ | aigu ($$< 90°$$) | ils vont **dans le même sens** |
+| $$= 0$$ | droit ($$90°$$) | ils sont **perpendiculaires** |
+| $$< 0$$ | obtus ($$> 90°$$) | ils vont **en sens opposés** |
 
-### 1.4 Projection orthogonale sur un vecteur
+&#x20;
 
-La <mark style="color:green;">projection orthogonale</mark> de v sur la direction de a est l'« ombre » de v sur la droite portée par a :
+{% hint style="success" %}
+**La règle la plus utilisée du chapitre**
 
-$$\Large \boxed{\operatorname{proj}_{\vec{a}}(\vec{v}) = \frac{(\vec{v}, \vec{a})}{(\vec{a}, \vec{a})}\,\vec{a}}$$
+$$\Large \vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0$$
+{% endhint %}
 
-Le reste v − proj(v) est <mark style="color:red;">perpendiculaire</mark> à a.
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">03</mark> · Mesurer un angle
+
+&#x20;
+
+On isole $$\cos\theta$$ dans la formule :
+
+$$\Large \cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\,\lVert\vec{v}\rVert}$$
+
+&#x20;
+
+**Exemple** : angle entre $$\vec{u} = (1, 1, 0)$$ et $$\vec{v} = (1, 0, 1)$$.
+
+Produit scalaire :
+
+$$\large \vec{u} \cdot \vec{v} = 1 + 0 + 0 = 1$$
+
+Normes :
+
+$$\large \lVert\vec{u}\rVert = \sqrt{2} \qquad \lVert\vec{v}\rVert = \sqrt{2}$$
+
+Cosinus :
+
+$$\large \cos\theta = \frac{1}{\sqrt{2} \cdot \sqrt{2}} = \frac{1}{2}$$
+
+$$\large \theta = \arccos\left(\frac{1}{2}\right) = 60°$$
+
+&#x20;
+
+{% hint style="warning" %}
+**Contrôle automatique (Cauchy-Schwarz).** Un cosinus est toujours entre $$-1$$ et $$1$$. Si tu trouves $$1{,}3$$, il y a une erreur de calcul.
+{% endhint %}
+
+&#x20;
+
+**Similarité cosinus.** On peut comparer des listes de réponses (questionnaires, documents) avec ce cosinus : proche de $$1$$ = profils semblables, $$0$$ = sans rapport, négatif = opposés.
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">04</mark> · Développer comme une identité remarquable
+
+&#x20;
+
+On développe exactement comme $$(a + b)^2$$, en remplaçant $$a^2$$ par $$\lVert\vec{a}\rVert^2$$ :
+
+$$\Large \lVert\vec{a} + \vec{b}\rVert^2 = \lVert\vec{a}\rVert^2 + 2\,\vec{a} \cdot \vec{b} + \lVert\vec{b}\rVert^2$$
+
+$$\Large \lVert\vec{a} - \vec{b}\rVert^2 = \lVert\vec{a}\rVert^2 - 2\,\vec{a} \cdot \vec{b} + \lVert\vec{b}\rVert^2$$
+
+$$\Large (\vec{a} + \vec{b}) \cdot (\vec{a} - \vec{b}) = \lVert\vec{a}\rVert^2 - \lVert\vec{b}\rVert^2$$
+
+&#x20;
+
+**Exemple** : $$\lVert\vec{a}\rVert = 3$$, $$\lVert\vec{b}\rVert = 2$$ et $$\vec{a} \cdot \vec{b} = 1$$. Que vaut $$\lVert\vec{a} + \vec{b}\rVert$$ ?
+
+$$\large \lVert\vec{a} + \vec{b}\rVert^2 = 9 + 2 \cdot 1 + 4$$
+
+$$\large \lVert\vec{a} + \vec{b}\rVert^2 = 15$$
+
+$$\large \lVert\vec{a} + \vec{b}\rVert = \sqrt{15}$$
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">05</mark> · Trouver un vecteur perpendiculaire
+
+&#x20;
+
+{% hint style="success" %}
+**Astuce dans le plan** : on échange les deux nombres et on change un signe.
+
+$$\Large (a, b) \perp (-b, a)$$
+
+**Dans l'espace** : on met une coordonnée à $$0$$ et on fait la même astuce avec les deux autres.
+
+$$(1, -2, 3) \perp (2, 1, 0)$$
+{% endhint %}
+
+&#x20;
+
+**Trouver un paramètre.** Exemple : pour quel $$k$$ a-t-on $$(k, 2, 1) \perp (1, -1, 3)$$ ?
+
+On écrit « produit scalaire $$= 0$$ » :
+
+$$\large k \cdot 1 + 2 \cdot (-1) + 1 \cdot 3 = 0$$
+
+$$\large k + 1 = 0$$
+
+$$\large k = -1$$
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">06</mark> · La projection : l'ombre d'un vecteur
+
+&#x20;
+
+Imagine une lampe au-dessus de $$\vec{v}$$, qui éclaire perpendiculairement à la droite portée par $$\vec{a}$$. L'**ombre** de $$\vec{v}$$ sur cette droite est sa **projection** :
+
+$$\Large \operatorname{proj}_{\vec{a}}(\vec{v}) = \frac{\vec{v} \cdot \vec{a}}{\vec{a} \cdot \vec{a}}\,\vec{a}$$
+
+* Le nombre $$\frac{\vec{v} \cdot \vec{a}}{\vec{a} \cdot \vec{a}}$$ dit **combien de fois** $$\vec{a}$$ tient dans l'ombre.
+* Ce qui reste, $$\vec{v} - \operatorname{proj}_{\vec{a}}(\vec{v})$$, est **perpendiculaire** à $$\vec{a}$$.
 
 <figure><img src="../../../.gitbook/assets/alg10-projection.png" alt="Projection orthogonale" width="480"><figcaption></figcaption></figure>
 
-### 1.5 Projection sur un sous-espace W = span(a₁, a₂)
+&#x20;
 
-La projection w = proj\_W(v) = α₁a₁ + α₂a₂ est le vecteur de W <mark style="color:green;">le plus proche</mark> de v : il minimise ‖v − w‖₂. Elle est caractérisée par :
+### Couper un vecteur en deux morceaux
+
+Tout vecteur se coupe en un morceau **parallèle** à $$\vec{a}$$ et un morceau **perpendiculaire** :
+
+$$\Large \vec{v} = \underbrace{\vec{v}_{\parallel}}_{\text{l'ombre}} + \underbrace{\vec{v}_{\perp}}_{\text{le reste}}$$
+
+&#x20;
+
+**Exemple** : $$\vec{v} = (4, 3)$$ le long de $$\vec{a} = (2, 1)$$.
+
+**Étape 1 — Les deux produits scalaires**
+
+$$\large \vec{v} \cdot \vec{a} = 8 + 3 = 11$$
+
+$$\large \vec{a} \cdot \vec{a} = 4 + 1 = 5$$
+
+&#x20;
+
+**Étape 2 — L'ombre**
+
+$$\large \vec{v}_{\parallel} = \frac{11}{5}\begin{pmatrix} 2 \\ 1 \end{pmatrix}$$
+
+$$\large \vec{v}_{\parallel} = \begin{pmatrix} 22/5 \\ 11/5 \end{pmatrix}$$
+
+&#x20;
+
+**Étape 3 — Le reste**
+
+$$\large \vec{v}_{\perp} = \begin{pmatrix} 4 - 22/5 \\ 3 - 11/5 \end{pmatrix}$$
+
+$$\large \vec{v}_{\perp} = \begin{pmatrix} -2/5 \\ 4/5 \end{pmatrix}$$
+
+&#x20;
+
+**Étape 4 — Contrôle** : le reste doit être perpendiculaire à $$\vec{a}$$.
+
+$$\large \vec{v}_{\perp} \cdot \vec{a} = -\frac{4}{5} + \frac{4}{5} = 0 \ \checkmark$$
+
+<figure><img src="../../../.gitbook/assets/alg10b-decomposition.png" alt="Décomposition parallèle-orthogonale" width="480"><figcaption><p>v = (4 ; 3) coupé le long de a = (2 ; 1).</p></figcaption></figure>
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">07</mark> · Projeté d'un point sur une droite
+
+&#x20;
+
+Le **projeté** $$H$$ de $$P$$ sur la droite $$(AB)$$ est le point de la droite **le plus proche** de $$P$$. On projette $$\overrightarrow{AP}$$ sur la direction $$\overrightarrow{AB}$$.
 
 {% hint style="success" %}
-<mark style="color:green;">v − w est orthogonal à a₁ et à a₂.</mark>
+**Méthode**
+
+1. Calculer $$\overrightarrow{AB}$$ et $$\overrightarrow{AP}$$.
+2. Projeter : $$\overrightarrow{AH} = \dfrac{\overrightarrow{AP} \cdot \overrightarrow{AB}}{\overrightarrow{AB} \cdot \overrightarrow{AB}}\,\overrightarrow{AB}$$.
+3. Le point : $$H = A + \overrightarrow{AH}$$.
+4. Distance de $$P$$ à la droite : $$\lVert\overrightarrow{HP}\rVert$$.
+5. Symétrique de $$P$$ (de l'autre côté) : $$S = 2H - P$$.
 {% endhint %}
+
+Un exemple complet est dans la section 10 (cerf-volant) et l'exercice 1.
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">08</mark> · Projeter sur un plan : la meilleure approximation
+
+&#x20;
+
+On veut le vecteur $$\vec{w} = \alpha_1\vec{a}_1 + \alpha_2\vec{a}_2$$ **le plus proche** de $$\vec{v}$$. C'est l'ombre de $$\vec{v}$$ sur le plan engendré par $$\vec{a}_1$$ et $$\vec{a}_2$$.
 
 <figure><img src="../../../.gitbook/assets/alg10-projection-plan.png" alt="Projection sur un plan" width="460"><figcaption></figcaption></figure>
 
-Cela donne les <mark style="color:blue;">équations normales</mark> :
+&#x20;
 
-$$\Large \begin{cases} (\vec{a}_1, \vec{a}_1)\,\alpha_1 + (\vec{a}_1, \vec{a}_2)\,\alpha_2 = (\vec{a}_1, \vec{v}) \\ (\vec{a}_2, \vec{a}_1)\,\alpha_1 + (\vec{a}_2, \vec{a}_2)\,\alpha_2 = (\vec{a}_2, \vec{v}) \end{cases}$$
+{% hint style="success" %}
+**L'idée clé** : le reste $$\vec{v} - \vec{w}$$ doit être perpendiculaire à $$\vec{a}_1$$ **et** à $$\vec{a}_2$$.
 
-{% hint style="danger" %}
-Si a₁ ⊥ a₂, le système se découple et l'on retrouve la somme des projections :
+Cela donne deux équations (les **équations normales**) :
 
-$$\alpha_k = \frac{(\vec{a}_k, \vec{v})}{(\vec{a}_k, \vec{a}_k)}$$
-
-<mark style="color:red;">Mais</mark> cette formule est <mark style="color:red;">fausse</mark> si a₁ et a₂ ne sont pas orthogonaux (question « Vrai/Faux » classique).
+$$\begin{cases} (\vec{a}_1 \cdot \vec{a}_1)\,\alpha_1 + (\vec{a}_1 \cdot \vec{a}_2)\,\alpha_2 = \vec{a}_1 \cdot \vec{v} \\ (\vec{a}_2 \cdot \vec{a}_1)\,\alpha_1 + (\vec{a}_2 \cdot \vec{a}_2)\,\alpha_2 = \vec{a}_2 \cdot \vec{v} \end{cases}$$
 {% endhint %}
 
-Propriétés à connaître (Test 3 Pb 3) :
+&#x20;
 
-* w ∈ W ;
-* (v − w) ⊥ a₁ et (v − w) ⊥ a₂ ;
-* si w = 0, alors v ⊥ W ;
-* si w = v, alors v ∈ W ;
-* ‖v − w‖ ≤ ‖v − z‖ pour tout z <mark style="color:red;">de W</mark> (pas pour tout z de l'espace).
+{% hint style="success" %}
+**Méthode**
 
----
+1. Calculer les **cinq** produits scalaires : $$\vec{a}_1 \cdot \vec{a}_1$$, $$\vec{a}_1 \cdot \vec{a}_2$$, $$\vec{a}_2 \cdot \vec{a}_2$$, $$\vec{a}_1 \cdot \vec{v}$$, $$\vec{a}_2 \cdot \vec{v}$$.
+2. Les placer dans le système.
+3. Résoudre pour $$\alpha_1$$ et $$\alpha_2$$.
+4. Écrire $$\vec{w} = \alpha_1\vec{a}_1 + \alpha_2\vec{a}_2$$.
+{% endhint %}
 
-## 2. Méthodes de résolution
+&#x20;
 
-### Méthode A — Identifier un quadrilatère ABCD
+{% hint style="danger" %}
+**Cas facile** : si $$\vec{a}_1 \cdot \vec{a}_2 = 0$$, le système se sépare en deux équations simples.
+
+$$\alpha_1 = \frac{\vec{a}_1 \cdot \vec{v}}{\vec{a}_1 \cdot \vec{a}_1} \qquad \alpha_2 = \frac{\vec{a}_2 \cdot \vec{v}}{\vec{a}_2 \cdot \vec{a}_2}$$
+
+Mais **seulement** dans ce cas. Si $$\vec{a}_1$$ et $$\vec{a}_2$$ ne sont pas perpendiculaires, cette formule est **fausse** (question vrai/faux classique).
+{% endhint %}
+
+&#x20;
+
+**Pour vérifier qu'un $$\vec{w}$$ donné est la meilleure approximation** : on teste si $$\vec{v} - \vec{w}$$ est perpendiculaire à $$\vec{a}_1$$ et à $$\vec{a}_2$$ (exercice 3).
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">09</mark> · Reconnaître un quadrilatère
+
+&#x20;
 
 <figure><img src="../../../.gitbook/assets/alg10-quadrilateres.png" alt="Types de quadrilatères" width="780"><figcaption></figcaption></figure>
 
-```mermaid
-flowchart TD
-    A["Calculer AB, BC, CD, DA"] --> B{"Une paire de côtés opposés parallèles ?"}
-    B -- "Non" --> C{"Deux paires de côtés adjacents égaux ?"}
-    C -- "Oui" --> D["Cerf-volant"]
-    C -- "Non" --> E["Quadrilatère quelconque"]
-    B -- "Deux paires" --> F["Parallélogramme"]
-    B -- "Une seule paire" --> G["Trapèze"]
-    G --> H{"Côtés non parallèles de même longueur ?"}
-    H -- "Oui" --> I["Trapèze isocèle"]
-    H -- "Non" --> J{"Un angle droit : produit scalaire nul ?"}
-    J -- "Oui" --> K["Trapèze rectangle"]
-    J -- "Non" --> L["Trapèze quelconque"]
-```
+&#x20;
 
-* Deux côtés sont <mark style="color:blue;">parallèles</mark> si leurs vecteurs sont <mark style="color:blue;">proportionnels</mark> (par exemple BC = −½ DA).
-* Un angle est <mark style="color:green;">droit</mark> si le produit scalaire des deux côtés adjacents est nul.
+{% hint style="success" %}
+**Méthode**
 
-### Méthode B — Trouver des coefficients vérifiant une condition d'angle et de longueur
+1. Calculer les quatre côtés : $$\overrightarrow{AB}$$, $$\overrightarrow{BC}$$, $$\overrightarrow{CD}$$, $$\overrightarrow{DA}$$.
+2. **Côtés parallèles ?** Deux côtés opposés sont parallèles si l'un est un multiple de l'autre.
+   * deux paires : **parallélogramme** ;
+   * une seule paire : **trapèze**.
+3. **Longueurs** : les côtés non parallèles ont-ils la même longueur ? Oui : **trapèze isocèle**.
+4. **Angle droit ?** Produit scalaire de deux côtés voisins $$= 0$$ : **rectangle** ou **trapèze rectangle**.
+5. Aucune paire parallèle mais deux paires de côtés voisins égaux : **cerf-volant**.
+{% endhint %}
 
-1. Écrire la condition d'angle avec le produit scalaire ; la linéarité donne une équation <mark style="color:blue;">linéaire</mark> en α, β :
+&#x20;
 
-$$\large (\vec{v}, \vec{c}) = \lVert\vec{v}\rVert\lVert\vec{c}\rVert\cos\gamma$$
+***
 
-2. Écrire la condition de longueur ‖v‖² = L² : équation <mark style="color:blue;">du second degré</mark>.
-3. Substituer et résoudre.
+&#x20;
 
-### Méthode C — Meilleure approximation (moindres carrés)
+## <mark style="color:purple;">10</mark> · Exemples d'examen pas à pas
 
-1. Identifier y (cible) et les vecteurs s₁, s₂ de W.
-2. Précalculer les produits scalaires (sᵢ, sⱼ) et (sᵢ, y).
-3. Résoudre les <mark style="color:blue;">équations normales</mark> en α₁, α₂.
-4. Écrire s = α₁s₁ + α₂s₂.
+&#x20;
 
----
+### Exemple 1 — Quel quadrilatère ? (Test 3)
 
-## 3. Exemples de calculs détaillés
+*$$A(3, 2, -1)$$, $$B(4, 0, 1)$$, $$C(2, -2, 3)$$, $$D(-1, -2, 3)$$.*
 
-### Exemple 1 — Quel quadrilatère ? (Test 3 Pb 2, variante A)
+&#x20;
 
-*A(3 ; 2 ; −1), B(4 ; 0 ; 1), C(2 ; −2 ; 3), D(−1 ; −2 ; 3).*
-
-<mark style="color:orange;">Étape 1 — Côtés</mark> (« arrivée moins départ ») :
+**Étape 1 — Les côtés** (arrivée moins départ)
 
 $$\large \overrightarrow{AB} = \begin{pmatrix} 1 \\ -2 \\ 2 \end{pmatrix} \quad \overrightarrow{BC} = \begin{pmatrix} -2 \\ -2 \\ 2 \end{pmatrix} \quad \overrightarrow{CD} = \begin{pmatrix} -3 \\ 0 \\ 0 \end{pmatrix} \quad \overrightarrow{DA} = \begin{pmatrix} 4 \\ 4 \\ -4 \end{pmatrix}$$
 
-<mark style="color:orange;">Étape 2 — Parallélisme.</mark> BC = −½ DA : les côtés \[BC] et \[DA] sont parallèles. AB et CD ne sont pas proportionnels. C'est un <mark style="color:blue;">trapèze</mark>.
+&#x20;
 
-<mark style="color:orange;">Étape 3 — Longueurs des côtés non parallèles.</mark>
+**Étape 2 — Côtés parallèles**
 
-$$\large \lVert\overrightarrow{AB}\rVert = \sqrt{1 + 4 + 4} = 3 \qquad \lVert\overrightarrow{CD}\rVert = 3$$
+$$\large \overrightarrow{BC} = -\frac{1}{2}\,\overrightarrow{DA}$$
 
-Les deux côtés obliques ont la même longueur : c'est un <mark style="color:green;">trapèze isocèle</mark>.
+$$[BC]$$ et $$[DA]$$ sont parallèles. $$\overrightarrow{AB}$$ et $$\overrightarrow{CD}$$ ne le sont pas. C'est un **trapèze**.
 
-### Exemple 2 — Coefficients imposés (Test 3 Pb 2, variante A)
+&#x20;
 
-*Trouver α, β tels que v fasse un angle de 30° avec c et ait une longueur √6 :*
+**Étape 3 — Les deux autres côtés**
 
-$$\large \vec{v} = \alpha\underbrace{\begin{pmatrix} 2 \\ -3 \\ 1 \end{pmatrix}}_{\vec a} + \beta\underbrace{\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}}_{\vec b} \qquad \vec{c} = \begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}$$
+$$\large \lVert\overrightarrow{AB}\rVert = \sqrt{1 + 4 + 4} = 3$$
 
-<mark style="color:orange;">Étape 1 — Condition d'angle.</mark> (a, c) = 3 et (b, c) = 3. Par linéarité :
+$$\large \lVert\overrightarrow{CD}\rVert = \sqrt{9} = 3$$
 
-$$\large 3\alpha + 3\beta = \lVert\vec{v}\rVert\,\lVert\vec{c}\rVert\cos 30° = \sqrt{6}\cdot\sqrt{2}\cdot\frac{\sqrt{3}}{2} = 3 \quad\Rightarrow\quad \alpha = 1 - \beta$$
+Même longueur : c'est un **trapèze isocèle**.
 
-<mark style="color:orange;">Étape 2 — Condition de longueur.</mark> Avec α = 1 − β, on a v = a + β(b − a) et b − a = (0 ; 3 ; 0) :
+&#x20;
 
-$$\large \lVert\vec{v}\rVert^2 = (\vec{a}, \vec{a}) + 2\beta(\vec{a}, \vec{b} - \vec{a}) + \beta^2(\vec{b} - \vec{a}, \vec{b} - \vec{a}) = 14 - 18\beta + 9\beta^2$$
+### Exemple 2 — Trouver des coefficients (Test 3)
 
-<mark style="color:orange;">Étape 3 — Résoudre</mark> 14 − 18β + 9β² = 6, soit 9β² − 18β + 8 = 0 :
+*Trouver $$\alpha$$ et $$\beta$$ pour que $$\vec{v} = \alpha\,\vec{a} + \beta\,\vec{b}$$ fasse un angle de $$30°$$ avec $$\vec{c}$$ et ait une longueur $$\sqrt{6}$$.*
 
-$$\large \beta = \frac{18 \pm 6}{18} \quad\Rightarrow\quad \color{#2F9E44}\beta = \tfrac{4}{3},\ \alpha = -\tfrac{1}{3} \quad\text{ou}\quad \beta = \tfrac{2}{3},\ \alpha = \tfrac{1}{3}$$
+$$\large \vec{a} = \begin{pmatrix} 2 \\ -3 \\ 1 \end{pmatrix} \qquad \vec{b} = \begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix} \qquad \vec{c} = \begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}$$
 
-### Exemple 3 — Avis de répondants (Test 3 Pb 2, variante A)
+&#x20;
 
-*Réponses (de −2 à 2) aux questions Q₁ à Q₅. Quels répondants ont des avis les plus similaires, les plus opposés, complémentaires ?*
+**Étape 1 — Condition d'angle.** On calcule les deux côtés de $$\vec{v} \cdot \vec{c} = \lVert\vec{v}\rVert\,\lVert\vec{c}\rVert\cos 30°$$.
+
+À gauche :
+
+$$\large \vec{a} \cdot \vec{c} = 3 \qquad \vec{b} \cdot \vec{c} = 3$$
+
+$$\large \vec{v} \cdot \vec{c} = 3\alpha + 3\beta$$
+
+À droite :
+
+$$\large \sqrt{6} \cdot \sqrt{2} \cdot \frac{\sqrt{3}}{2} = \frac{\sqrt{36}}{2} = 3$$
+
+Donc :
+
+$$\large 3\alpha + 3\beta = 3$$
+
+$$\large \alpha = 1 - \beta$$
+
+&#x20;
+
+**Étape 2 — On écrit $$\vec{v}$$ avec $$\beta$$ seulement**
+
+$$\large \vec{v} = (1 - \beta)\begin{pmatrix} 2 \\ -3 \\ 1 \end{pmatrix} + \beta\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$$
+
+$$\large \vec{v} = \begin{pmatrix} 2 \\ 3\beta - 3 \\ 1 \end{pmatrix}$$
+
+&#x20;
+
+**Étape 3 — Condition de longueur** $$\lVert\vec{v}\rVert^2 = 6$$
+
+$$\large 4 + (3\beta - 3)^2 + 1 = 6$$
+
+$$\large (3\beta - 3)^2 = 1$$
+
+$$\large 3\beta - 3 = 1 \quad \text{ou} \quad 3\beta - 3 = -1$$
+
+&#x20;
+
+**Résultat** : deux solutions.
+
+$$\Large \beta = \frac{4}{3},\ \alpha = -\frac{1}{3} \qquad \text{ou} \qquad \beta = \frac{2}{3},\ \alpha = \frac{1}{3}$$
+
+&#x20;
+
+### Exemple 3 — Comparer des avis (Test 3)
+
+*Trois personnes répondent à cinq questions (de $$-2$$ à $$2$$). Qui a les avis les plus proches, les plus opposés, sans rapport ?*
 
 $$\large \vec{a} = (-1, 2, 2, 0, 1) \qquad \vec{b} = (-1, -2, 1, 0, -1) \qquad \vec{c} = (1, 0, 2, -1, 1)$$
 
-$$\large (\vec{a}, \vec{b}) = -2 \qquad (\vec{a}, \vec{c}) = 4 \qquad (\vec{b}, \vec{c}) = 0$$
+&#x20;
 
-* A et C : angle aigu → avis les plus <mark style="color:green;">similaires</mark>.
-* A et B : angle obtus → avis les plus <mark style="color:red;">opposés</mark>.
-* B et C : angle droit → avis <mark style="color:blue;">complémentaires</mark> (indifférents).
+On calcule les trois produits scalaires :
 
-### Exemple 4 — Cerf-volant par projection (Test 3 Pb 3, variante A)
+$$\large \vec{a} \cdot \vec{b} = 1 - 4 + 2 + 0 - 1 = -2$$
 
-*A(−1 ; 3 ; 2), B(3 ; 3 ; 0), C(2 ; −3 ; −1). Trouver D tel que ABCD soit un cerf-volant d'axe (AC) : S est le pied de la perpendiculaire issue de B sur (AC), et D est le symétrique de B par rapport à S.*
+$$\large \vec{a} \cdot \vec{c} = -1 + 0 + 4 + 0 + 1 = 4$$
+
+$$\large \vec{b} \cdot \vec{c} = -1 + 0 + 2 + 0 - 1 = 0$$
+
+&#x20;
+
+On lit les signes :
+
+* $$A$$ et $$C$$ : positif, avis **semblables** ;
+* $$A$$ et $$B$$ : négatif, avis **opposés** ;
+* $$B$$ et $$C$$ : nul, avis **sans rapport** (complémentaires).
+
+&#x20;
+
+### Exemple 4 — Construire un cerf-volant (Test 3)
+
+*$$A(-1, 3, 2)$$, $$B(3, 3, 0)$$, $$C(2, -3, -1)$$. On cherche $$D$$ pour que $$ABCD$$ soit un cerf-volant d'axe $$(AC)$$ : $$D$$ est le symétrique de $$B$$ par rapport à la droite $$(AC)$$.*
 
 <figure><img src="../../../.gitbook/assets/alg10-cerf-volant.png" alt="Construction du cerf-volant" width="400"><figcaption></figcaption></figure>
 
-<mark style="color:orange;">Étape 1 — Projection.</mark>
+&#x20;
 
-$$\large \overrightarrow{AB} = \begin{pmatrix} 4 \\ 0 \\ -2 \end{pmatrix} \quad \overrightarrow{AC} = \begin{pmatrix} 3 \\ -6 \\ -3 \end{pmatrix} \quad (\overrightarrow{AB}, \overrightarrow{AC}) = 18 \quad (\overrightarrow{AC}, \overrightarrow{AC}) = 54$$
+**Étape 1 — Les vecteurs**
 
-$$\large \overrightarrow{AS} = \frac{18}{54}\overrightarrow{AC} = \begin{pmatrix} 1 \\ -2 \\ -1 \end{pmatrix} \quad\Rightarrow\quad S = A + \overrightarrow{AS} = (0\,;\,1\,;\,1)$$
+$$\large \overrightarrow{AB} = \begin{pmatrix} 4 \\ 0 \\ -2 \end{pmatrix} \qquad \overrightarrow{AC} = \begin{pmatrix} 3 \\ -6 \\ -3 \end{pmatrix}$$
 
-<mark style="color:orange;">Étape 2 — Symétrique.</mark> BS = (−3 ; −2 ; 1) et SD = BS :
+&#x20;
 
-$$\Large \color{#2F9E44} D = S + \overrightarrow{BS} = (-3\,;\,-1\,;\,2)$$
+**Étape 2 — Projeter $$B$$ sur $$(AC)$$**
 
-<mark style="color:blue;">Contrôle</mark> : (BS, AC) = −9 + 12 − 3 = 0 ✓ (la diagonale \[BD] est bien perpendiculaire à \[AC]).
+$$\large \overrightarrow{AB} \cdot \overrightarrow{AC} = 12 + 0 + 6 = 18$$
 
-### Exemple 5 — Reconstruire un signal (Test 3 Pb 3, variante A)
+$$\large \overrightarrow{AC} \cdot \overrightarrow{AC} = 9 + 36 + 9 = 54$$
 
-*Signaux échantillonnés en t = 1, 2, 3, 4 s. Trouver s = α₁s₁ + α₂s₂ qui minimise ‖y − s‖₂.*
+$$\large \overrightarrow{AS} = \frac{18}{54}\,\overrightarrow{AC} = \frac{1}{3}\,\overrightarrow{AC} = \begin{pmatrix} 1 \\ -2 \\ -1 \end{pmatrix}$$
+
+$$\large S = A + \overrightarrow{AS} = (0, 1, 1)$$
+
+&#x20;
+
+**Étape 3 — Le symétrique**
+
+$$\large D = 2S - B$$
+
+$$\large D = (0 - 3,\ 2 - 3,\ 2 - 0) = (-3, -1, 2)$$
+
+&#x20;
+
+**Étape 4 — Contrôle** : $$[BD]$$ doit être perpendiculaire à $$(AC)$$.
+
+$$\large \overrightarrow{BS} = (-3, -2, 1)$$
+
+$$\large \overrightarrow{BS} \cdot \overrightarrow{AC} = -9 + 12 - 3 = 0 \ \checkmark$$
+
+&#x20;
+
+### Exemple 5 — Reconstruire un signal (Test 3)
+
+*Trouver $$\vec{s} = \alpha_1\vec{s}_1 + \alpha_2\vec{s}_2$$ le plus proche de $$\vec{y}$$.*
 
 $$\large \vec{y} = (-1, 2, 1, 4) \qquad \vec{s}_1 = (0, 2, -1, 0) \qquad \vec{s}_2 = (-1, 1, 2, 2)$$
 
-<mark style="color:orange;">Étape 1 — Produits scalaires.</mark>
+&#x20;
 
-$$\large (\vec{s}_1, \vec{s}_1) = 5 \quad (\vec{s}_1, \vec{s}_2) = 0 \quad (\vec{s}_2, \vec{s}_2) = 10 \quad (\vec{s}_1, \vec{y}) = 3 \quad (\vec{s}_2, \vec{y}) = 13$$
+**Étape 1 — Les cinq produits scalaires**
 
-<mark style="color:orange;">Étape 2 — Équations normales.</mark> Comme (s₁, s₂) = 0, le système est <mark style="color:green;">découplé</mark> :
+$$\large \vec{s}_1 \cdot \vec{s}_1 = 5 \qquad \vec{s}_1 \cdot \vec{s}_2 = 0 \qquad \vec{s}_2 \cdot \vec{s}_2 = 10$$
 
-$$\large 5\alpha_1 = 3 \Rightarrow \alpha_1 = \frac{3}{5} \qquad 10\alpha_2 = 13 \Rightarrow \alpha_2 = \frac{13}{10}$$
+$$\large \vec{s}_1 \cdot \vec{y} = 3 \qquad \vec{s}_2 \cdot \vec{y} = 13$$
 
-<mark style="color:orange;">Étape 3 — Résultat.</mark>
+&#x20;
 
-$$\Large \color{#2F9E44} \vec{s} = \frac{3}{5}\vec{s}_1 + \frac{13}{10}\vec{s}_2 = \frac{1}{10}\begin{pmatrix} -13 \\ 25 \\ 20 \\ 26 \end{pmatrix}$$
+**Étape 2 — Le système.** Comme $$\vec{s}_1 \cdot \vec{s}_2 = 0$$, c'est le cas facile :
 
-<figure><img src="../../../.gitbook/assets/alg10-signal.png" alt="Reconstruction du signal" width="560"><figcaption><p>Les écarts en pointillés rouges sont les plus petits possibles (au sens de la somme des carrés).</p></figcaption></figure>
+$$\large 5\,\alpha_1 = 3 \quad\Rightarrow\quad \alpha_1 = \frac{3}{5}$$
 
----
+$$\large 10\,\alpha_2 = 13 \quad\Rightarrow\quad \alpha_2 = \frac{13}{10}$$
 
-## 4. Visualisation : décomposition orthogonale
+&#x20;
 
-```mermaid
-flowchart LR
-    V["Vecteur v"] --> W["Composante dans W : w = proj_W(v)"]
-    V --> R["Reste : v - w, perpendiculaire à W"]
-    W --> M["w est le point de W le plus proche de v"]
-```
+**Étape 3 — Le résultat**
 
-$$\Large \vec{v} = \underbrace{\color{#2F9E44}\operatorname{proj}_W(\vec{v})}_{\in W} + \underbrace{\color{#E03131}\left(\vec{v} - \operatorname{proj}_W(\vec{v})\right)}_{\perp W}$$
+$$\large \vec{s} = \frac{3}{5}\,\vec{s}_1 + \frac{13}{10}\,\vec{s}_2$$
 
----
+$$\Large \vec{s} = \frac{1}{10}\begin{pmatrix} -13 \\ 25 \\ 20 \\ 26 \end{pmatrix}$$
 
-## 5. Exercices pratiques
+<figure><img src="../../../.gitbook/assets/alg10-signal.png" alt="Reconstruction du signal" width="560"><figcaption><p>Les écarts en pointillés rouges sont les plus petits possibles.</p></figcaption></figure>
 
-### Exercice 1 — Projeté d'un point sur une droite (Test 3 Pb 3, 2023)
+&#x20;
 
-Soient A(1 ; 3 ; 1), B(3 ; 1 ; 1) et C(0 ; 4 ; 3). Calculer les coordonnées du projeté orthogonal C' de C sur la droite (AB), puis la distance de C à cette droite.
+***
+
+&#x20;
+
+## <mark style="color:purple;">11</mark> · Exercices
+
+&#x20;
+
+### Exercice 1 — Projeté d'un point sur une droite (Test 3, 2023)
+
+$$A(1, 3, 1)$$, $$B(3, 1, 1)$$ et $$C(0, 4, 3)$$. Trouver le projeté $$C'$$ de $$C$$ sur la droite $$(AB)$$, puis la distance de $$C$$ à cette droite.
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-AC' = proj\_AB(AC) ; la distance cherchée est ‖C'C‖.
+<summary>Indice</summary>
+
+$$\overrightarrow{AC'} = \dfrac{\overrightarrow{AC} \cdot \overrightarrow{AB}}{\overrightarrow{AB} \cdot \overrightarrow{AB}}\,\overrightarrow{AB}$$, puis distance $$= \lVert\overrightarrow{C'C}\rVert$$.
+
 </details>
 
 <details>
-<summary>Solution détaillée</summary>
 
-<mark style="color:orange;">1.</mark> Vecteurs et produits scalaires :
+<summary>Solution</summary>
 
-$$\large \overrightarrow{AB} = \begin{pmatrix} 2 \\ -2 \\ 0 \end{pmatrix} \quad \overrightarrow{AC} = \begin{pmatrix} -1 \\ 1 \\ 2 \end{pmatrix} \quad (\overrightarrow{AC}, \overrightarrow{AB}) = -4 \quad (\overrightarrow{AB}, \overrightarrow{AB}) = 8$$
+**Étape 1 — Vecteurs**
 
-<mark style="color:orange;">2.</mark> Projection :
+$$\large \overrightarrow{AB} = \begin{pmatrix} 2 \\ -2 \\ 0 \end{pmatrix} \qquad \overrightarrow{AC} = \begin{pmatrix} -1 \\ 1 \\ 2 \end{pmatrix}$$
 
-$$\large \overrightarrow{AC'} = \frac{-4}{8}\overrightarrow{AB} = \begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix} \quad\Rightarrow\quad \color{#2F9E44}C' = (0\,;\,4\,;\,1)$$
+&#x20;
 
-<mark style="color:orange;">3.</mark> Distance : C'C = (0 ; 0 ; 2), donc <mark style="color:green;">d = 2</mark>. Contrôle : (C'C, AB) = 0 ✓.
+**Étape 2 — Produits scalaires**
+
+$$\large \overrightarrow{AC} \cdot \overrightarrow{AB} = -2 - 2 + 0 = -4$$
+
+$$\large \overrightarrow{AB} \cdot \overrightarrow{AB} = 4 + 4 + 0 = 8$$
+
+&#x20;
+
+**Étape 3 — Projeté**
+
+$$\large \overrightarrow{AC'} = \frac{-4}{8}\,\overrightarrow{AB} = \begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix}$$
+
+$$\large C' = A + \overrightarrow{AC'} = (0, 4, 1)$$
+
+&#x20;
+
+**Étape 4 — Distance**
+
+$$\large \overrightarrow{C'C} = (0, 0, 2)$$
+
+$$\large d = \lVert\overrightarrow{C'C}\rVert = 2$$
+
+Contrôle :
+
+$$\large \overrightarrow{C'C} \cdot \overrightarrow{AB} = 0 \ \checkmark$$
+
 </details>
 
-### Exercice 2 — Quadrilatère (Test 3 Pb 2, variante B)
+&#x20;
 
-A(1 ; 0 ; −1), B(3 ; 1 ; 0), C(1 ; 3 ; 2), D(0 ; 1 ; 0). De quel type de quadrilatère s'agit-il ?
+### Exercice 2 — Quel quadrilatère ? (Test 3)
+
+$$A(1, 0, -1)$$, $$B(3, 1, 0)$$, $$C(1, 3, 2)$$, $$D(0, 1, 0)$$.
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-Cherchez deux côtés proportionnels, puis testez les angles avec le produit scalaire.
+<summary>Indice</summary>
+
+Cherche deux côtés proportionnels, puis teste les angles avec le produit scalaire.
+
 </details>
 
 <details>
-<summary>Solution détaillée</summary>
 
-<mark style="color:orange;">1.</mark> Côtés :
+<summary>Solution</summary>
+
+**Étape 1 — Les côtés**
 
 $$\large \overrightarrow{AB} = \begin{pmatrix} 2 \\ 1 \\ 1 \end{pmatrix} \quad \overrightarrow{BC} = \begin{pmatrix} -2 \\ 2 \\ 2 \end{pmatrix} \quad \overrightarrow{CD} = \begin{pmatrix} -1 \\ -2 \\ -2 \end{pmatrix} \quad \overrightarrow{DA} = \begin{pmatrix} 1 \\ -1 \\ -1 \end{pmatrix}$$
 
-<mark style="color:orange;">2.</mark> BC = −2 DA : \[BC] ∥ \[DA] ; AB et CD ne sont pas proportionnels. C'est un <mark style="color:blue;">trapèze</mark>.
+&#x20;
 
-<mark style="color:orange;">3.</mark> Côtés obliques : ‖AB‖ = √6 et ‖CD‖ = 3 : pas isocèle.
+**Étape 2 — Parallèles**
 
-<mark style="color:orange;">4.</mark> Angle en B : (AB, BC) = −4 + 2 + 2 = 0. Angle droit ! C'est un <mark style="color:green;">trapèze rectangle</mark>.
+$$\large \overrightarrow{BC} = -2\,\overrightarrow{DA}$$
+
+Une seule paire parallèle : **trapèze**.
+
+&#x20;
+
+**Étape 3 — Isocèle ?**
+
+$$\large \lVert\overrightarrow{AB}\rVert = \sqrt{6} \qquad \lVert\overrightarrow{CD}\rVert = 3$$
+
+Longueurs différentes : pas isocèle.
+
+&#x20;
+
+**Étape 4 — Angle droit ?**
+
+$$\large \overrightarrow{AB} \cdot \overrightarrow{BC} = -4 + 2 + 2 = 0$$
+
+Angle droit en $$B$$ : c'est un **trapèze rectangle**.
+
 </details>
 
-### Exercice 3 — Meilleure approximation (Test 3 Pb 3, 2023)
+&#x20;
 
-Soit v = (4, 0, −4, 3) ∈ ℝ⁴, a₁ = (1, 0, −3, 1) et a₂ = (−1, −1, 1, 2). Le vecteur v\* = 2a₁ + a₂ est-il la meilleure approximation de v dans span(a₁, a₂) ? Sinon, calculer cette meilleure approximation.
+### Exercice 3 — Meilleure approximation (Test 3, 2023)
+
+$$\vec{v} = (4, 0, -4, 3)$$, $$\vec{a}_1 = (1, 0, -3, 1)$$, $$\vec{a}_2 = (-1, -1, 1, 2)$$. Le vecteur $$\vec{v}^* = 2\,\vec{a}_1 + \vec{a}_2$$ est-il la meilleure approximation de $$\vec{v}$$ dans $$\operatorname{span}(\vec{a}_1, \vec{a}_2)$$ ? Sinon, la calculer.
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-v\* est la meilleure approximation si et seulement si v − v\* est orthogonal à a₁ **et** à a₂.
+<summary>Indice</summary>
+
+$$\vec{v}^*$$ est la meilleure approximation seulement si $$\vec{v} - \vec{v}^*$$ est perpendiculaire à $$\vec{a}_1$$ **et** à $$\vec{a}_2$$.
+
 </details>
 
 <details>
-<summary>Solution détaillée</summary>
 
-<mark style="color:orange;">1.</mark> v\* = (1, −1, −5, 4) et v − v\* = (3, 1, 1, −1).
+<summary>Solution</summary>
 
-<mark style="color:orange;">2.</mark> Test : (v − v\*, a₁) = 3 + 0 − 3 − 1 = −1 ≠ 0. <mark style="color:red;">Non</mark>, ce n'est pas la projection.
+**Étape 1 — Tester $$\vec{v}^*$$**
 
-<mark style="color:orange;">3.</mark> Équations normales, avec (a₁, a₁) = 11, (a₁, a₂) = −2, (a₂, a₂) = 7, (a₁, v) = 19, (a₂, v) = −2 :
+$$\large \vec{v}^* = (1, -1, -5, 4)$$
 
-$$\large \begin{cases} 11\alpha_1 - 2\alpha_2 = 19 \\ -2\alpha_1 + 7\alpha_2 = -2 \end{cases}$$
+$$\large \vec{v} - \vec{v}^* = (3, 1, 1, -1)$$
 
-<mark style="color:orange;">4.</mark> De la 2e : α₁ = (7α₂ + 2)/2. Dans la 1re :
+$$\large (\vec{v} - \vec{v}^*) \cdot \vec{a}_1 = 3 + 0 - 3 - 1 = -1 \neq 0$$
 
-$$\large \frac{11(7\alpha_2 + 2)}{2} - 2\alpha_2 = 19 \iff 77\alpha_2 + 22 - 4\alpha_2 = 38 \iff \alpha_2 = \frac{16}{73} \qquad \alpha_1 = \frac{129}{73}$$
+Le reste n'est pas perpendiculaire : **non**, ce n'est pas la meilleure approximation.
 
-<mark style="color:orange;">5.</mark> Résultat :
+&#x20;
 
-$$\Large \color{#2F9E44} \vec{w} = \frac{129}{73}\vec{a}_1 + \frac{16}{73}\vec{a}_2 = \frac{1}{73}(113, -16, -371, 161)$$
+**Étape 2 — Les cinq produits scalaires**
 
-<mark style="color:orange;">6.</mark> Contrôle :
+$$\large \vec{a}_1 \cdot \vec{a}_1 = 11 \qquad \vec{a}_1 \cdot \vec{a}_2 = -2 \qquad \vec{a}_2 \cdot \vec{a}_2 = 7$$
 
-$$\large (\vec{v} - \vec{w}, \vec{a}_2) = \frac{1}{73}(-179 - 16 + 79 + 116) = 0 \ ✓$$
+$$\large \vec{a}_1 \cdot \vec{v} = 19 \qquad \vec{a}_2 \cdot \vec{v} = -2$$
+
+&#x20;
+
+**Étape 3 — Le système**
+
+$$\large \begin{cases} 11\,\alpha_1 - 2\,\alpha_2 = 19 \\ -2\,\alpha_1 + 7\,\alpha_2 = -2 \end{cases}$$
+
+&#x20;
+
+**Étape 4 — Résoudre.** De la 2e ligne :
+
+$$\large \alpha_1 = \frac{7\,\alpha_2 + 2}{2}$$
+
+Dans la 1re (on multiplie tout par $$2$$) :
+
+$$\large 11\,(7\,\alpha_2 + 2) - 4\,\alpha_2 = 38$$
+
+$$\large 73\,\alpha_2 = 16$$
+
+$$\large \alpha_2 = \frac{16}{73} \qquad \alpha_1 = \frac{129}{73}$$
+
+&#x20;
+
+**Résultat**
+
+$$\Large \vec{w} = \frac{1}{73}\,(113,\ -16,\ -371,\ 161)$$
+
+&#x20;
+
+**Contrôle**
+
+$$\large \vec{v} - \vec{w} = \frac{1}{73}\,(179,\ 16,\ 79,\ 58)$$
+
+$$\large (\vec{v} - \vec{w}) \cdot \vec{a}_2 = \frac{-179 - 16 + 79 + 116}{73} = 0 \ \checkmark$$
+
 </details>
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">12</mark> · À retenir
+
+&#x20;
+
+{% hint style="success" %}
+* $$\vec{u} \cdot \vec{v} = u_1v_1 + u_2v_2 + u_3v_3$$ : un **nombre**.
+* Signe : $$> 0$$ aigu, $$= 0$$ perpendiculaire, $$< 0$$ obtus.
+* Angle : $$\cos\theta = \dfrac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\,\lVert\vec{v}\rVert}$$, toujours entre $$-1$$ et $$1$$.
+* Perpendiculaire à $$(a, b)$$ : $$(-b, a)$$.
+* Ombre : $$\operatorname{proj}_{\vec{a}}(\vec{v}) = \dfrac{\vec{v} \cdot \vec{a}}{\vec{a} \cdot \vec{a}}\,\vec{a}$$. Le reste est perpendiculaire à $$\vec{a}$$.
+* Projeté d'un point : $$H = A + \operatorname{proj}$$. Symétrique : $$S = 2H - P$$.
+* Meilleure approximation : le reste est perpendiculaire à $$\vec{a}_1$$ et à $$\vec{a}_2$$, d'où deux équations.
+{% endhint %}
+
+&#x20;
+
+### Questions de révision
+
+1. Le produit scalaire de deux vecteurs est négatif. Que sais-tu de leur angle ?
+2. Comment trouve-t-on un paramètre $$k$$ qui rend deux vecteurs perpendiculaires ?
+3. Que représente $$\operatorname{proj}_{\vec{a}}(\vec{v})$$ sur un dessin ?
+4. Comment calcule-t-on le symétrique d'un point par rapport à une droite ?
+5. Dans quel cas peut-on calculer $$\alpha_1$$ et $$\alpha_2$$ séparément pour la meilleure approximation ?
+
+&#x20;
+
+**Suite** → [10 bis. Produit scalaire en pratique](10b-produit-scalaire-en-pratique.md) (corrigés de la série 6), puis [11. Produit vectoriel](11-produit-vectoriel-et-mixte.md).

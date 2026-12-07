@@ -21,7 +21,7 @@ icon: arrows-up-down-left-right
 | 13     | [Coordonnées polaires et courbes polaires](13-coordonnees-polaires.md)                   |       |
 
 {% hint style="info" %}
-Les chapitres numérotés résument la matière d'examen. Les pages **bis** et **ter** reprennent la théorie pas à pas, avec les exercices des séries d'O. Vaccarelli corrigés.
+**Par où commencer ?** Les chapitres numérotés (9 à 12) contiennent **toute la théorie, expliquée simplement**, avec un mini-exemple pour chaque notion et des exemples d'examen pas à pas. Les pages **bis** et **ter** contiennent les corrigés des séries d'O. Vaccarelli.
 {% endhint %}
 
 Le plan complet du cours est sur la page [Algèbre linéaire 1](../algebre.md).

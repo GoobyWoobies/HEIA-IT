@@ -1,330 +1,838 @@
 ---
+description: Les vecteurs expliqués simplement — coordonnées, « arrivée moins départ », opérations, Chasles, milieu et barycentre, combinaisons linéaires, indépendance, base, coordonnées dans une base et dimension.
 icon: arrows-up-down-left-right
 ---
 
 # 9. Vecteurs, combinaisons linéaires et bases
 
+<mark style="color:blue;">**Un vecteur est un déplacement. Tout le chapitre revient à additionner des déplacements et à se demander lesquels sont vraiment différents.**</mark>
+
+&#x20;
+
 {% hint style="info" %}
-**Objectif** : calculer avec des vecteurs (points, parallélogrammes, barycentres), exprimer un vecteur dans une base, et décider si des vecteurs sont linéairement indépendants, engendrent un espace ou forment une base. C'est <mark style="color:blue;">« Test 3 Pb 1 », « Test 3A »</mark> et l'exercice « Vecteurs » des TE F-2.
+**En bref**
+
+* Un vecteur se calcule par **« arrivée moins départ »** : $$\overrightarrow{AB} = B - A$$.
+* On additionne et on multiplie **coordonnée par coordonnée**.
+* Des vecteurs sont **indépendants** si aucun ne peut se fabriquer avec les autres.
+* Une **base** = juste assez de vecteurs indépendants pour atteindre tout l'espace. Dans une base, chaque vecteur a des **coordonnées uniques**.
 {% endhint %}
 
----
+&#x20;
 
-## 1. Introduction & définitions
+***
 
-### 1.1 Vecteurs et points
+&#x20;
 
-Un <mark style="color:blue;">vecteur</mark> est caractérisé par une direction, un sens et une longueur ; il ne dépend pas de son point de départ. Dans un repère, on l'écrit en <mark style="color:blue;">colonne</mark> :
+## <mark style="color:purple;">01</mark> · Un vecteur, c'est un déplacement
 
-$$\Large \vec{v} = \begin{pmatrix} v_1 \\ v_2 \\ v_3 \end{pmatrix} \in \mathbb{R}^3$$
+&#x20;
 
-Un <mark style="color:green;">point</mark> A est repéré par son <mark style="color:green;">vecteur-position</mark> OA. Le vecteur qui va de A à B est :
+Un vecteur dit **comment aller d'un point à un autre**. Il a trois informations :
 
-$$\Large \boxed{\overrightarrow{AB} = \overrightarrow{OB} - \overrightarrow{OA}} \qquad \text{« arrivée moins départ »}$$
+* une **direction** (la droite sur laquelle il est posé) ;
+* un **sens** (le côté où pointe la flèche) ;
+* une **norme** (sa longueur).
 
-<mark style="color:blue;">Relation de Chasles</mark> :
+Peu importe où on le dessine : deux flèches identiques déplacées sur la feuille sont **le même vecteur**.
+
+&#x20;
+
+On l'écrit en **colonne** :
+
+$$\Large \vec{v} = \begin{pmatrix} v_1 \\ v_2 \\ v_3 \end{pmatrix}$$
+
+&#x20;
+
+### Le vecteur entre deux points
+
+{% hint style="success" %}
+**Règle d'or : arrivée moins départ.**
+
+$$\Large \overrightarrow{AB} = B - A$$
+{% endhint %}
+
+&#x20;
+
+Exemple avec $$A(1, 2)$$ et $$B(4, 6)$$ :
+
+$$\large \overrightarrow{AB} = \begin{pmatrix} 4 - 1 \\ 6 - 2 \end{pmatrix}$$
+
+$$\large \overrightarrow{AB} = \begin{pmatrix} 3 \\ 4 \end{pmatrix}$$
+
+Pour aller de $$A$$ à $$B$$, on fait $$3$$ pas à droite et $$4$$ pas en haut.
+
+&#x20;
+
+### La norme (la longueur)
+
+C'est Pythagore :
+
+$$\Large \lVert\vec{v}\rVert = \sqrt{v_1^2 + v_2^2 + v_3^2}$$
+
+&#x20;
+
+Avec l'exemple :
+
+$$\large \lVert\overrightarrow{AB}\rVert = \sqrt{3^2 + 4^2}$$
+
+$$\large \lVert\overrightarrow{AB}\rVert = \sqrt{25} = 5$$
+
+La distance entre $$A$$ et $$B$$ vaut $$5$$.
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">02</mark> · Les trois opérations
+
+&#x20;
+
+<figure><img src="../../../.gitbook/assets/alg09b-operations.png" alt="Addition, soustraction et multiplication par un scalaire" width="780"><figcaption><p>Addition (parallélogramme), soustraction, multiplication par un nombre.</p></figcaption></figure>
+
+&#x20;
+
+Tout se fait **ligne par ligne**.
+
+&#x20;
+
+**Addition** : on met les flèches bout à bout.
+
+$$\large \begin{pmatrix} 1 \\ 2 \end{pmatrix} + \begin{pmatrix} 3 \\ -1 \end{pmatrix} = \begin{pmatrix} 4 \\ 1 \end{pmatrix}$$
+
+&#x20;
+
+**Multiplication par un nombre** $$\lambda$$ : on étire la flèche. Si $$\lambda < 0$$, elle se retourne.
+
+$$\large 3 \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix} 3 \\ 6 \end{pmatrix} \qquad -1 \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix} -1 \\ -2 \end{pmatrix}$$
+
+&#x20;
+
+**Soustraction** : on ajoute l'opposé.
+
+$$\large \begin{pmatrix} 1 \\ 2 \end{pmatrix} - \begin{pmatrix} 3 \\ -1 \end{pmatrix} = \begin{pmatrix} -2 \\ 3 \end{pmatrix}$$
+
+&#x20;
+
+**Vecteur unitaire** (longueur $$1$$, même sens) : on divise par la norme.
+
+$$\Large \hat{v} = \frac{\vec{v}}{\lVert\vec{v}\rVert}$$
+
+$$\large \hat{v} = \frac{1}{5}\begin{pmatrix} 3 \\ 4 \end{pmatrix} = \begin{pmatrix} 0{,}6 \\ 0{,}8 \end{pmatrix}$$
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">03</mark> · La relation de Chasles
+
+&#x20;
+
+Aller de $$A$$ à $$B$$, puis de $$B$$ à $$C$$, c'est aller de $$A$$ à $$C$$ :
 
 $$\Large \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$$
 
+Les lettres du milieu **s'emboîtent** (le $$B$$ disparaît).
+
 <figure><img src="../../../.gitbook/assets/alg09-chasles.png" alt="Arrivée moins départ et Chasles" width="720"><figcaption></figcaption></figure>
 
-### 1.2 Configurations classiques
+&#x20;
 
-<mark style="color:blue;">Parallélogramme</mark> ABCD (sommets dans l'ordre) :
+{% hint style="success" %}
+**Méthode pour simplifier une somme de vecteurs**
 
-$$\large \overrightarrow{AB} = \overrightarrow{DC} \qquad \overrightarrow{AD} = \overrightarrow{BC}$$
+1. Un signe moins retourne la flèche : $$-\overrightarrow{XY} = \overrightarrow{YX}$$.
+2. On réordonne pour que les lettres s'emboîtent.
+3. On contracte. Un trajet qui revient au départ vaut $$\vec{0}$$.
+{% endhint %}
 
-<mark style="color:blue;">Milieu</mark> M de \[AB] :
+&#x20;
 
-$$\large \overrightarrow{OM} = \frac{1}{2}\left(\overrightarrow{OA} + \overrightarrow{OB}\right)$$
+**Exemple** : simplifier $$\overrightarrow{AB} - \overrightarrow{AC} + \overrightarrow{DB} - \overrightarrow{DC}$$.
 
-<mark style="color:blue;">Point qui partage un segment</mark> : si P ∈ \[DC] avec DP : PC = 1 : 3, alors
+On retourne les deux vecteurs avec un moins :
 
-$$\large \overrightarrow{DP} = \frac{1}{4}\overrightarrow{DC}$$
+$$\large \overrightarrow{AB} + \overrightarrow{CA} + \overrightarrow{DB} + \overrightarrow{CD}$$
 
-<mark style="color:blue;">Barycentre (centre de gravité)</mark> S d'un triangle :
+On réordonne :
 
-$$\Large \overrightarrow{OS} = \frac{1}{3}\left(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC}\right) \qquad \overrightarrow{AS} = \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right)$$
+$$\large (\overrightarrow{CA} + \overrightarrow{AB}) + (\overrightarrow{CD} + \overrightarrow{DB})$$
 
-<figure><img src="../../../.gitbook/assets/alg09-barycentre.png" alt="Barycentre d'un triangle" width="420"><figcaption><p>Le barycentre S est à l'intersection des médianes (en pointillés verts).</p></figcaption></figure>
+On contracte :
 
-### 1.3 Combinaison linéaire, span
+$$\large \overrightarrow{CB} + \overrightarrow{CB} = 2\,\overrightarrow{CB}$$
 
-Une <mark style="color:blue;">combinaison linéaire</mark> de a₁, …, a\_k est un vecteur de la forme :
+&#x20;
 
-$$\Large \lambda_1\vec{a}_1 + \dots + \lambda_k\vec{a}_k \qquad \lambda_i \in \mathbb{R}$$
+### Résoudre une équation vectorielle
 
-L'ensemble de toutes ces combinaisons est l'<mark style="color:green;">espace engendré</mark> :
+On la traite **comme une équation normale**. Avec des points, on exprime tout depuis **un même point de départ** (souvent $$A$$) grâce à Chasles.
 
-$$\large \operatorname{span}(\vec{a}_1, \dots, \vec{a}_k) = \left\{\lambda_1\vec{a}_1 + \dots + \lambda_k\vec{a}_k : \lambda_i \in \mathbb{R}\right\}$$
+&#x20;
 
-C'est un <mark style="color:blue;">sous-espace vectoriel</mark> (il contient le vecteur nul et est stable par addition et multiplication par un scalaire).
+**Exemple** : trouver $$M$$ tel que $$2\,\overrightarrow{MA} + 3\,\overrightarrow{BM} = \overrightarrow{AB}$$.
 
-### 1.4 Indépendance linéaire
+On écrit tout depuis $$A$$ :
 
-Les vecteurs a₁, …, a\_k sont <mark style="color:green;">linéairement indépendants</mark> si la seule combinaison nulle est la combinaison triviale :
+$$\large \overrightarrow{MA} = -\overrightarrow{AM}$$
 
-$$\Large \lambda_1\vec{a}_1 + \dots + \lambda_k\vec{a}_k = \vec{0} \implies \lambda_1 = \dots = \lambda_k = 0$$
+$$\large \overrightarrow{BM} = \overrightarrow{BA} + \overrightarrow{AM} = \overrightarrow{AM} - \overrightarrow{AB}$$
 
-Sinon, ils sont <mark style="color:red;">dépendants</mark> : l'un d'eux au moins s'écrit comme combinaison des autres.
+On remplace :
+
+$$\large -2\,\overrightarrow{AM} + 3\,\overrightarrow{AM} - 3\,\overrightarrow{AB} = \overrightarrow{AB}$$
+
+$$\large \overrightarrow{AM} = 4\,\overrightarrow{AB}$$
+
+$$M$$ est sur la droite $$(AB)$$, quatre fois plus loin que $$B$$.
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">04</mark> · Points utiles : milieu, partage, barycentre, parallélogramme
+
+&#x20;
+
+| Situation | Formule |
+| --------- | ------- |
+| Milieu $$M$$ de $$[AB]$$ | $$M = \dfrac{A + B}{2}$$ |
+| Point $$P$$ au $$k$$-ième du chemin de $$A$$ vers $$B$$ | $$P = A + k\,\overrightarrow{AB}$$ |
+| Barycentre $$S$$ d'un triangle | $$S = \dfrac{A + B + C}{3}$$ |
+| Parallélogramme $$ABCD$$ | $$\overrightarrow{AB} = \overrightarrow{DC}$$ et $$\overrightarrow{AD} = \overrightarrow{BC}$$ |
+
+&#x20;
+
+<figure><img src="../../../.gitbook/assets/alg09-barycentre.png" alt="Barycentre d'un triangle" width="420"><figcaption><p>Le barycentre S est à l'intersection des médianes.</p></figcaption></figure>
+
+&#x20;
+
+{% hint style="info" %}
+**Partage d'un segment.** « $$P$$ coupe $$[DC]$$ dans les proportions $$1 : 3$$ » veut dire : on coupe $$[DC]$$ en $$1 + 3 = 4$$ morceaux et $$P$$ est après le premier.
+
+$$\overrightarrow{DP} = \frac{1}{4}\,\overrightarrow{DC}$$
+{% endhint %}
+
+&#x20;
+
+**Barycentre quand on ne connaît que des vecteurs.** On remplace $$B = A + \overrightarrow{AB}$$ et $$C = A + \overrightarrow{AC}$$ :
+
+$$\large S = \frac{A + (A + \overrightarrow{AB}) + (A + \overrightarrow{AC})}{3}$$
+
+$$\large S = A + \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right)$$
+
+$$\Large A = S - \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right)$$
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">05</mark> · Combinaison linéaire : une recette
+
+&#x20;
+
+Une **combinaison linéaire** de $$\vec{a}$$ et $$\vec{b}$$, c'est une recette : « tant de fois $$\vec{a}$$, plus tant de fois $$\vec{b}$$ ».
+
+$$\Large \lambda\,\vec{a} + \mu\,\vec{b} \qquad (\lambda, \mu \text{ sont des nombres})$$
+
+&#x20;
+
+Exemple avec $$\vec{a} = (1, 0, 2)$$ et $$\vec{b} = (0, 1, -1)$$ :
+
+$$\large 2\,\vec{a} + 3\,\vec{b} = \begin{pmatrix} 2 \\ 0 \\ 4 \end{pmatrix} + \begin{pmatrix} 0 \\ 3 \\ -3 \end{pmatrix}$$
+
+$$\large 2\,\vec{a} + 3\,\vec{b} = \begin{pmatrix} 2 \\ 3 \\ 1 \end{pmatrix}$$
+
+&#x20;
+
+Le **span** (espace engendré) est **tout ce qu'on peut fabriquer** avec ces vecteurs, en essayant toutes les recettes :
+
+$$\Large \operatorname{span}(\vec{a}, \vec{b}) = \left\{\lambda\,\vec{a} + \mu\,\vec{b}\right\}$$
+
+* le span d'**un** vecteur non nul est une **droite** ;
+* le span de **deux** vecteurs non colinéaires est un **plan**.
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">06</mark> · Indépendants ou dépendants ?
+
+&#x20;
+
+{% hint style="success" %}
+**L'idée simple**
+
+* **Dépendants** : au moins un vecteur se fabrique avec les autres. Il est **en trop**.
+* **Indépendants** : aucun ne se fabrique avec les autres. Chacun apporte une **nouvelle direction**.
+{% endhint %}
 
 <figure><img src="../../../.gitbook/assets/alg09-dependance.png" alt="Dépendance et indépendance" width="760"><figcaption></figcaption></figure>
 
-Repères rapides :
+&#x20;
 
-* deux vecteurs sont dépendants ⟺ ils sont <mark style="color:red;">colinéaires</mark> (parallèles) ;
-* trois vecteurs de ℝ³ sont dépendants ⟺ ils sont <mark style="color:red;">coplanaires</mark> ;
-* <mark style="color:red;">plus de n vecteurs</mark> de ℝⁿ sont <mark style="color:red;">toujours</mark> dépendants ;
-* toute famille contenant le vecteur nul est dépendante.
+La définition officielle dit la même chose : la seule recette qui donne $$\vec{0}$$ est « zéro fois chaque vecteur ».
 
-### 1.5 Base, coordonnées, dimension
+$$\Large \lambda_1\vec{a}_1 + \lambda_2\vec{a}_2 + \lambda_3\vec{a}_3 = \vec{0} \implies \lambda_1 = \lambda_2 = \lambda_3 = 0$$
 
-Une <mark style="color:green;">base</mark> d'un espace V est une famille de vecteurs à la fois <mark style="color:blue;">indépendants</mark> et <mark style="color:blue;">générateurs</mark> de V. Tout vecteur v ∈ V s'écrit alors de manière <mark style="color:green;">unique</mark> v = λ₁a₁ + … + λₙaₙ ; les λᵢ sont ses <mark style="color:blue;">coordonnées dans la base</mark> 𝓑 :
+&#x20;
 
-$$\Large [\vec{v}]_{\mathcal{B}} = \begin{pmatrix} \lambda_1 \\ \vdots \\ \lambda_n \end{pmatrix}$$
+### Les tests à connaître
 
-La <mark style="color:blue;">dimension</mark> dim V est le nombre de vecteurs d'une base (toutes les bases en ont le même nombre). Ainsi dim ℝⁿ = n, et dim span(a₁, …, a\_k) est le nombre <mark style="color:green;">maximal</mark> de vecteurs indépendants parmi les aᵢ.
+| Situation | Dépendants si… |
+| --------- | -------------- |
+| $$2$$ vecteurs | l'un est un multiple de l'autre (**colinéaires**) |
+| $$2$$ vecteurs de $$\mathbb{R}^2$$ | $$a_1b_2 - a_2b_1 = 0$$ |
+| $$3$$ vecteurs de $$\mathbb{R}^3$$ | ils sont dans un même plan (**coplanaires**) |
+| plus de $$n$$ vecteurs dans $$\mathbb{R}^n$$ | **toujours** |
+| un des vecteurs est $$\vec{0}$$ | **toujours** |
+
+&#x20;
+
+**Exemple du test dans le plan** : $$\vec{a} = (1, 2)$$ et $$\vec{b} = (2, -1)$$.
+
+$$\large a_1b_2 - a_2b_1 = 1 \cdot (-1) - 2 \cdot 2$$
+
+$$\large a_1b_2 - a_2b_1 = -5 \neq 0$$
+
+Ils sont indépendants.
+
+&#x20;
+
+**Exemple avec trois vecteurs** : $$\vec{a} = (1, 0, 1)$$, $$\vec{b} = (0, 1, 1)$$, $$\vec{c} = (1, 1, 0)$$.
+
+On cherche les recettes qui donnent $$\vec{0}$$ :
+
+$$\large \alpha\,\vec{a} + \beta\,\vec{b} + \gamma\,\vec{c} = \vec{0}$$
+
+Une équation par ligne :
+
+$$\large \begin{cases} \alpha + \gamma = 0 \\ \beta + \gamma = 0 \\ \alpha + \beta = 0 \end{cases}$$
+
+Les deux premières donnent $$\alpha = -\gamma$$ et $$\beta = -\gamma$$. Dans la troisième :
+
+$$\large -\gamma - \gamma = 0$$
+
+$$\large \gamma = 0 \quad\Rightarrow\quad \alpha = 0 \quad\text{et}\quad \beta = 0$$
+
+Seule la recette nulle marche : ils sont **indépendants**.
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">07</mark> · Base et coordonnées dans une base
+
+&#x20;
+
+Une **base**, ce sont des vecteurs :
+
+* **indépendants** (aucun en trop) ;
+* **générateurs** (on peut fabriquer tous les vecteurs de l'espace).
+
+&#x20;
+
+| Espace | Une base contient | Condition |
+| ------ | ----------------- | --------- |
+| $$\mathbb{R}^2$$ | $$2$$ vecteurs | non colinéaires |
+| $$\mathbb{R}^3$$ | $$3$$ vecteurs | non coplanaires |
+| $$\mathbb{R}^n$$ | $$n$$ vecteurs | indépendants |
 
 {% hint style="success" %}
-Dans un espace de dimension n, <mark style="color:green;">n vecteurs indépendants forment automatiquement une base</mark> : pas besoin de vérifier qu'ils engendrent l'espace.
+**Raccourci** : dans $$\mathbb{R}^n$$, $$n$$ vecteurs indépendants forment **automatiquement** une base.
 {% endhint %}
 
----
+&#x20;
 
-## 2. Méthodes de résolution
+### Les coordonnées dans une base
 
-### Méthode A — Trouver des sommets manquants
+Les **coordonnées** de $$\vec{v}$$ dans la base $$(\vec{a}, \vec{b})$$ sont les nombres de la recette :
 
-1. Traduire la figure en <mark style="color:blue;">égalités vectorielles</mark> (parallélogramme : AB = DC, partage : DP = ¼ DC…).
-2. Calculer les vecteurs connus par « arrivée moins départ ».
-3. Écrire le vecteur-position du point cherché avec Chasles :
+$$\Large \vec{v} = \alpha\,\vec{a} + \beta\,\vec{b} \quad\Longleftrightarrow\quad [\vec{v}]_{\mathcal{B}} = \begin{pmatrix} \alpha \\ \beta \end{pmatrix}$$
 
-$$\large \overrightarrow{OD} = \overrightarrow{OP} + \overrightarrow{PD}$$
+Changer de base change les coordonnées, **pas la flèche**.
 
-### Méthode B — Déterminer dim span(…) et tester une base
+&#x20;
 
-```mermaid
-flowchart TD
-    A["Vecteurs a1, ..., ak de Rⁿ"] --> B["Partir de a1 non nul : dim ≥ 1"]
-    B --> C{"a2 colinéaire à a1 ?"}
-    C -- "Non" --> D["dim ≥ 2"]
-    C -- "Oui" --> E["a2 n'apporte rien"]
-    D --> F{"a3 = λ1·a1 + λ2·a2 a une solution ?"}
-    F -- "Oui" --> G["a3 est dépendant, il n'apporte rien"]
-    F -- "Non" --> H["dim augmente de 1"]
-    E --> I["Continuer avec le vecteur suivant"]
-    G --> I
-    H --> I
-    I --> J["dim du span = nombre de vecteurs retenus"]
-    J --> K{"Base de Rⁿ ?"}
-    K --> L["Oui si et seulement si k = n = dim"]
-```
+{% hint style="success" %}
+**Méthode**
 
-### Méthode C — Coordonnées dans une base
+1. Écrire $$\vec{v} = \alpha\,\vec{a} + \beta\,\vec{b}$$.
+2. Écrire **une équation par ligne**.
+3. Résoudre le système.
+4. Contrôler en recalculant la recette.
+{% endhint %}
 
-1. Poser v = λ₁a₁ + λ₂a₂ + λ₃a₃.
-2. Écrire le système <mark style="color:blue;">composante par composante</mark>.
-3. Résoudre (par substitution ou élimination) ; la solution est <mark style="color:green;">unique</mark> si c'est une base.
+&#x20;
 
-### Méthode D — Lecture graphique dans une base non standard
+**Exemple** : $$\vec{a} = (1, 2)$$, $$\vec{b} = (2, -1)$$, $$\vec{v} = (5, 0)$$.
 
-Sur une figure (quadrillage, carré), on exprime un vecteur en <mark style="color:blue;">« comptant les pas »</mark> dans les directions a₁ et a₂. Par exemple, pour aller de l'origine à l'extrémité de v, il faut reculer de 2 fois a₁ et avancer de 1 fois a₂ :
+$$\large \begin{pmatrix} 5 \\ 0 \end{pmatrix} = \alpha\begin{pmatrix} 1 \\ 2 \end{pmatrix} + \beta\begin{pmatrix} 2 \\ -1 \end{pmatrix}$$
 
-$$\Large \vec{v} = -2\vec{a}_1 + \vec{a}_2 \qquad [\vec{v}]_{\mathcal{B}} = \begin{pmatrix} -2 \\ 1 \end{pmatrix}$$
+Une équation par ligne :
 
-<figure><img src="../../../.gitbook/assets/alg09-base-graphique.png" alt="Lecture graphique dans une base" width="440"><figcaption><p>Le quadrillage oblique est construit sur les vecteurs de la base.</p></figcaption></figure>
+$$\large \begin{cases} \alpha + 2\beta = 5 \\ 2\alpha - \beta = 0 \end{cases}$$
 
----
+La deuxième donne :
 
-## 3. Exemples de calculs détaillés
+$$\large \beta = 2\alpha$$
 
-### Exemple 1 — Parallélogramme (Test 3 Pb 1, variante A)
+Dans la première :
 
-*ABCD est un parallélogramme avec A(−2 ; −3), B(2 ; 5) ; le point P(1 ; 3) est sur \[DC], plus près de D, et coupe \[DC] dans les proportions ¼ : ¾. Trouver C et D.*
+$$\large \alpha + 4\alpha = 5$$
 
-<mark style="color:orange;">Étape 1</mark> — Vecteur connu :
+$$\large \alpha = 1 \qquad \beta = 2$$
 
-$$\large \overrightarrow{AB} = \begin{pmatrix} 2 - (-2) \\ 5 - (-3) \end{pmatrix} = \begin{pmatrix} 4 \\ 8 \end{pmatrix} = \overrightarrow{DC}$$
+$$\Large [\vec{v}]_{\mathcal{B}} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}$$
 
-<mark style="color:orange;">Étape 2</mark> — Partage :
+Contrôle :
 
-$$\large \overrightarrow{DP} = \frac{1}{4}\overrightarrow{DC} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}$$
+$$\large 1 \cdot (1, 2) + 2 \cdot (2, -1) = (5, 0) \ \checkmark$$
 
-<mark style="color:orange;">Étape 3</mark> — Point D :
+&#x20;
 
-$$\large \overrightarrow{OD} = \overrightarrow{OP} - \overrightarrow{DP} = \begin{pmatrix} 1 - 1 \\ 3 - 2 \end{pmatrix} = \begin{pmatrix} 0 \\ 1 \end{pmatrix} \quad\Rightarrow\quad \color{#2F9E44}D(0\,;\,1)$$
+### Lecture sur un dessin
 
-<mark style="color:orange;">Étape 4</mark> — Point C :
+Sur une grille construite avec $$\vec{a}_1$$ et $$\vec{a}_2$$, on **compte les pas**. Ici, pour atteindre le bout de $$\vec{v}$$, on recule de $$2$$ fois $$\vec{a}_1$$ et on avance de $$1$$ fois $$\vec{a}_2$$ :
 
-$$\large \overrightarrow{OC} = \overrightarrow{OD} + \overrightarrow{DC} = \begin{pmatrix} 0 + 4 \\ 1 + 8 \end{pmatrix} \quad\Rightarrow\quad \color{#2F9E44}C(4\,;\,9)$$
+$$\large \vec{v} = -2\,\vec{a}_1 + \vec{a}_2 \qquad [\vec{v}]_{\mathcal{B}} = \begin{pmatrix} -2 \\ 1 \end{pmatrix}$$
 
-<mark style="color:orange;">Étape 5 — Contrôle géométrique.</mark>
+<figure><img src="../../../.gitbook/assets/alg09-base-graphique.png" alt="Lecture graphique dans une base" width="440"><figcaption><p>La grille oblique est construite sur les vecteurs de la base.</p></figcaption></figure>
 
-$$\large \overrightarrow{AD} = \begin{pmatrix} 2 \\ 4 \end{pmatrix} = \frac{1}{2}\overrightarrow{AB}$$
+&#x20;
 
-AD est <mark style="color:red;">colinéaire</mark> à AB : les quatre points sont alignés, le parallélogramme est <mark style="color:red;">dégénéré (aplati)</mark>. Il faut le signaler dans la réponse (voir aussi l'exercice 1).
+***
 
-<figure><img src="../../../.gitbook/assets/alg09-parallelogramme.png" alt="Exemple 1 : parallélogramme aplati" width="380"><figcaption><p>Les données de cette variante donnent quatre points alignés.</p></figcaption></figure>
+&#x20;
 
-### Exemple 2 — Barycentre (Test 3 Pb 1, variante A)
+## <mark style="color:purple;">08</mark> · La dimension d'un span
 
-*Dans l'espace, on connaît AB, AC et le barycentre S(3 ; 3 ; 2). Trouver A, B, C.*
+&#x20;
 
-$$\large \overrightarrow{AB} = \begin{pmatrix} -1 \\ -5 \\ -1 \end{pmatrix} \qquad \overrightarrow{AC} = \begin{pmatrix} -2 \\ -1 \\ 1 \end{pmatrix}$$
+La **dimension** = le nombre de directions **vraiment différentes**. C'est le nombre de vecteurs indépendants qu'on peut garder.
 
-<mark style="color:orange;">Étape 1 — Relation clé.</mark> On part de OS = ⅓(OA + OB + OC) et on fait apparaître AB et AC en écrivant OB = OA + AB et OC = OA + AC :
+&#x20;
 
-$$\large \overrightarrow{OS} = \overrightarrow{OA} + \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right) \quad\Rightarrow\quad \overrightarrow{OA} = \overrightarrow{OS} - \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right)$$
+{% hint style="success" %}
+**Méthode : on garde ou on jette**
 
-<mark style="color:orange;">Étape 2 — Numériquement.</mark>
+1. On garde le premier vecteur (s'il n'est pas nul).
+2. Pour chaque vecteur suivant, on se demande : **peut-on le fabriquer avec ceux qu'on a gardés ?**
+   * Oui : on le jette (il n'apporte rien).
+   * Non : on le garde.
+3. La dimension = le nombre de vecteurs gardés.
+{% endhint %}
 
-$$\large \overrightarrow{AB} + \overrightarrow{AC} = \begin{pmatrix} -3 \\ -6 \\ 0 \end{pmatrix} \qquad \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right) = \begin{pmatrix} -1 \\ -2 \\ 0 \end{pmatrix}$$
+&#x20;
 
-$$\large \overrightarrow{OA} = \begin{pmatrix} 3 + 1 \\ 3 + 2 \\ 2 - 0 \end{pmatrix} = \begin{pmatrix} 4 \\ 5 \\ 2 \end{pmatrix}$$
-
-$$\Large \color{#2F9E44} A(4\,;\,5\,;\,2) \qquad B = A + \overrightarrow{AB} = (3\,;\,0\,;\,1) \qquad C = A + \overrightarrow{AC} = (2\,;\,4\,;\,3)$$
-
-<mark style="color:blue;">Contrôle</mark> : ⅓(4 + 3 + 2 ; 5 + 0 + 4 ; 2 + 1 + 3) = (3 ; 3 ; 2) = S ✓.
-
-### Exemple 3 — Dimension d'un span (Test 3A)
-
-*Dimension de V = span(a₁, a₂, a₃, a₄) ?*
+**Exemple (Test 3A)** : dimension de $$V = \operatorname{span}(\vec{a}_1, \vec{a}_2, \vec{a}_3, \vec{a}_4)$$.
 
 $$\large \vec{a}_1 = \begin{pmatrix} 1 \\ 2 \\ 0 \\ 1 \end{pmatrix} \quad \vec{a}_2 = \begin{pmatrix} -1 \\ 1 \\ 1 \\ -1 \end{pmatrix} \quad \vec{a}_3 = \begin{pmatrix} -1 \\ 4 \\ 2 \\ -1 \end{pmatrix} \quad \vec{a}_4 = \begin{pmatrix} 1 \\ 0 \\ -1 \\ 1 \end{pmatrix}$$
 
-<mark style="color:orange;">Étape 1</mark> — a₁ et a₂ ne sont pas colinéaires (la 3e composante de a₁ est nulle mais pas celle de a₂) : dim span(a₁, a₂) = 2.
+&#x20;
 
-<mark style="color:orange;">Étape 2</mark> — a₃ = λ₁a₁ + λ₂a₂ ? La 3e composante donne λ₂ = 2 ; la 1re : λ₁ − 2 = −1, donc λ₁ = 1. Vérification sur les autres : 2 + 2 = 4 ✓ et 1 − 2 = −1 ✓. Donc :
+**Étape 1 — $$\vec{a}_1$$ et $$\vec{a}_2$$**
 
-$$\large \vec{a}_3 = \vec{a}_1 + 2\vec{a}_2 \qquad \text{: il n'augmente pas la dimension}$$
+La 3e ligne de $$\vec{a}_1$$ vaut $$0$$, pas celle de $$\vec{a}_2$$ : ils ne sont pas multiples l'un de l'autre. On garde les deux.
 
-<mark style="color:orange;">Étape 3</mark> — a₄ = λ₁a₁ + λ₂a₂ ? 3e composante : λ₂ = −1 ; 2e : 2λ₁ − 1 = 0, donc λ₁ = ½ ; 1re : ½ + 1 = 3/2 ≠ 1. <mark style="color:red;">Contradiction</mark> : a₄ est indépendant de a₁, a₂.
+&#x20;
 
-<mark style="color:orange;">Conclusions</mark> :
+**Étape 2 — $$\vec{a}_3$$ se fabrique-t-il ?**
 
-* <mark style="color:green;">dim V = 3</mark>.
-* a₁, …, a₄ ne sont <mark style="color:red;">pas</mark> indépendants (sinon dim V = 4).
-* Ils ne forment <mark style="color:red;">pas</mark> une base de ℝ⁴ (dim V = 3 ≠ 4).
-* a₁, a₂, a₃ ne forment pas une base de V : ils sont dépendants et n'engendrent qu'un espace de dimension 2.
+On cherche $$\vec{a}_3 = \lambda_1\vec{a}_1 + \lambda_2\vec{a}_2$$. La 3e ligne donne :
 
-### Exemple 4 — Coordonnées dans une base de ℝ³ (Test 3A, 2015)
+$$\large 0 \cdot \lambda_1 + 1 \cdot \lambda_2 = 2 \quad\Rightarrow\quad \lambda_2 = 2$$
 
-*Coordonnées de v dans 𝓑 = (a₁, a₂, a₃) ?*
+La 1re ligne donne :
+
+$$\large \lambda_1 - \lambda_2 = -1 \quad\Rightarrow\quad \lambda_1 = 1$$
+
+On vérifie les lignes 2 et 4 :
+
+$$\large 2 \cdot 1 + 1 \cdot 2 = 4 \ \checkmark \qquad 1 \cdot 1 - 1 \cdot 2 = -1 \ \checkmark$$
+
+Donc $$\vec{a}_3 = \vec{a}_1 + 2\,\vec{a}_2$$ : on le **jette**.
+
+&#x20;
+
+**Étape 3 — $$\vec{a}_4$$ se fabrique-t-il ?**
+
+On cherche $$\vec{a}_4 = \lambda_1\vec{a}_1 + \lambda_2\vec{a}_2$$. La 3e ligne :
+
+$$\large \lambda_2 = -1$$
+
+La 2e ligne :
+
+$$\large 2\lambda_1 + \lambda_2 = 0 \quad\Rightarrow\quad \lambda_1 = \frac{1}{2}$$
+
+On vérifie la 1re ligne :
+
+$$\large \lambda_1 - \lambda_2 = \frac{1}{2} + 1 = \frac{3}{2} \neq 1$$
+
+Contradiction : impossible de le fabriquer. On le **garde**.
+
+&#x20;
+
+**Conclusion**
+
+On a gardé $$\vec{a}_1$$, $$\vec{a}_2$$, $$\vec{a}_4$$ :
+
+$$\Large \dim V = 3$$
+
+* Les quatre vecteurs sont **dépendants** (sinon la dimension serait $$4$$).
+* Ils ne forment **pas** une base de $$\mathbb{R}^4$$.
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">09</mark> · Exemples d'examen pas à pas
+
+&#x20;
+
+### Exemple 1 — Compléter un parallélogramme (Test 3)
+
+*$$ABCD$$ est un parallélogramme avec $$A(-1, -3)$$ et $$B(3, 5)$$. Le point $$P(4, 8)$$ est sur $$[DC]$$, dans les proportions $$3 : 1$$ (plus près de $$C$$). Trouver $$C$$ et $$D$$.*
+
+&#x20;
+
+**Étape 1 — Le côté connu.** Dans un parallélogramme, $$\overrightarrow{DC} = \overrightarrow{AB}$$ :
+
+$$\large \overrightarrow{AB} = \begin{pmatrix} 3 - (-1) \\ 5 - (-3) \end{pmatrix} = \begin{pmatrix} 4 \\ 8 \end{pmatrix} = \overrightarrow{DC}$$
+
+&#x20;
+
+**Étape 2 — Le partage.** $$P$$ est aux $$\frac{3}{4}$$ du chemin de $$D$$ vers $$C$$ :
+
+$$\large \overrightarrow{DP} = \frac{3}{4}\begin{pmatrix} 4 \\ 8 \end{pmatrix} = \begin{pmatrix} 3 \\ 6 \end{pmatrix}$$
+
+&#x20;
+
+**Étape 3 — Le point $$D$$.** On recule depuis $$P$$ :
+
+$$\large D = P - \overrightarrow{DP}$$
+
+$$\large D = (4 - 3,\ 8 - 6) = (1, 2)$$
+
+&#x20;
+
+**Étape 4 — Le point $$C$$.** On avance depuis $$D$$ :
+
+$$\large C = D + \overrightarrow{DC}$$
+
+$$\large C = (1 + 4,\ 2 + 8) = (5, 10)$$
+
+&#x20;
+
+**Étape 5 — Contrôle.**
+
+$$\large \overrightarrow{AD} = (2, 5) \qquad \overrightarrow{BC} = (2, 5) \ \checkmark$$
+
+&#x20;
+
+{% hint style="danger" %}
+**Toujours vérifier que le parallélogramme n'est pas aplati** : $$\overrightarrow{AB}$$ et $$\overrightarrow{AD}$$ ne doivent pas être colinéaires. Ici :
+
+$$4 \cdot 5 - 8 \cdot 2 = 4 \neq 0$$
+
+Certaines variantes d'examen donnent un parallélogramme aplati : il faut alors le dire (voir l'exercice 1).
+{% endhint %}
+
+&#x20;
+
+### Exemple 2 — Retrouver un triangle depuis son barycentre (Test 3)
+
+*On connaît le barycentre $$S(3, 3, 2)$$ et deux côtés. Trouver $$A$$, $$B$$, $$C$$.*
+
+$$\large \overrightarrow{AB} = \begin{pmatrix} -1 \\ -5 \\ -1 \end{pmatrix} \qquad \overrightarrow{AC} = \begin{pmatrix} -2 \\ -1 \\ 1 \end{pmatrix}$$
+
+&#x20;
+
+**Étape 1 — La formule** (section 04) :
+
+$$\large A = S - \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right)$$
+
+&#x20;
+
+**Étape 2 — La somme, puis le tiers.**
+
+$$\large \overrightarrow{AB} + \overrightarrow{AC} = \begin{pmatrix} -3 \\ -6 \\ 0 \end{pmatrix}$$
+
+$$\large \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right) = \begin{pmatrix} -1 \\ -2 \\ 0 \end{pmatrix}$$
+
+&#x20;
+
+**Étape 3 — Les trois sommets.**
+
+$$\large A = (3 + 1,\ 3 + 2,\ 2 - 0) = (4, 5, 2)$$
+
+$$\large B = A + \overrightarrow{AB} = (3, 0, 1)$$
+
+$$\large C = A + \overrightarrow{AC} = (2, 4, 3)$$
+
+&#x20;
+
+**Étape 4 — Contrôle.**
+
+$$\large \frac{A + B + C}{3} = \left(\frac{9}{3},\ \frac{9}{3},\ \frac{6}{3}\right) = (3, 3, 2) = S \ \checkmark$$
+
+&#x20;
+
+### Exemple 3 — Coordonnées dans une base de $$\mathbb{R}^3$$ (Test 3A)
 
 $$\large \vec{a}_1 = \begin{pmatrix} 1 \\ -1 \\ 1 \end{pmatrix} \quad \vec{a}_2 = \begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix} \quad \vec{a}_3 = \begin{pmatrix} 0 \\ 1 \\ 2 \end{pmatrix} \quad \vec{v} = \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}$$
 
-On résout λ₁a₁ + λ₂a₂ + λ₃a₃ = v :
+&#x20;
+
+**Étape 1 — Le système** ($$\vec{v} = \lambda_1\vec{a}_1 + \lambda_2\vec{a}_2 + \lambda_3\vec{a}_3$$, une ligne à la fois) :
 
 $$\large \begin{cases} \lambda_1 + \lambda_2 = 1 \\ -\lambda_1 + \lambda_2 + \lambda_3 = 0 \\ \lambda_1 + 2\lambda_3 = 0 \end{cases}$$
 
-De la 1re : λ₂ = 1 − λ₁ ; de la 3e : λ₃ = −λ₁/2. Dans la 2e :
+&#x20;
 
-$$\large -\lambda_1 + 1 - \lambda_1 - \frac{\lambda_1}{2} = 0 \iff \frac{5}{2}\lambda_1 = 1 \iff \lambda_1 = \frac{2}{5} \qquad \lambda_2 = \frac{3}{5} \qquad \lambda_3 = -\frac{1}{5}$$
+**Étape 2 — Tout exprimer avec $$\lambda_1$$.**
 
-$$\Large \color{#2F9E44} [\vec{v}]_{\mathcal{B}} = \frac{1}{5}\begin{pmatrix} 2 \\ 3 \\ -1 \end{pmatrix}$$
+$$\large \lambda_2 = 1 - \lambda_1$$
 
-La solution est <mark style="color:green;">unique</mark>, ce qui confirme au passage que 𝓑 est une base.
+$$\large \lambda_3 = -\frac{\lambda_1}{2}$$
 
----
+&#x20;
 
-## 4. Visualisation : les trois notions clés
+**Étape 3 — Remplacer dans la 2e équation.**
 
-```mermaid
-flowchart LR
-    I["Indépendants : aucun vecteur superflu"] --> B["BASE"]
-    G["Générateurs : on atteint tout V"] --> B
-    B --> D["dim V = nombre de vecteurs de la base"]
-    B --> C["Coordonnées uniques de chaque vecteur"]
-```
+$$\large -\lambda_1 + (1 - \lambda_1) - \frac{\lambda_1}{2} = 0$$
 
----
+$$\large \frac{5}{2}\lambda_1 = 1$$
 
-## 5. Exercices pratiques
+$$\large \lambda_1 = \frac{2}{5} \qquad \lambda_2 = \frac{3}{5} \qquad \lambda_3 = -\frac{1}{5}$$
 
-### Exercice 1 — Parallélogramme (Test 3 Pb 1, variante C)
+&#x20;
 
-ABCD est un parallélogramme avec A(−1 ; −3), B(3 ; 5), et P(4 ; 8) est sur \[DC], plus près de C, dans les proportions ¾ : ¼. Trouver C et D.
+**Résultat**
+
+$$\Large [\vec{v}]_{\mathcal{B}} = \frac{1}{5}\begin{pmatrix} 2 \\ 3 \\ -1 \end{pmatrix}$$
+
+La solution est **unique** : cela confirme que c'est bien une base.
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">10</mark> · Exercices
+
+&#x20;
+
+### Exercice 1 — Parallélogramme piège
+
+$$ABCD$$ est un parallélogramme avec $$A(-2, -3)$$ et $$B(2, 5)$$. Le point $$P(1, 3)$$ est sur $$[DC]$$, dans les proportions $$1 : 3$$ (plus près de $$D$$). Trouver $$C$$ et $$D$$.
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-« Plus près de C » avec les proportions ¾ : ¼ signifie DP = ¾ DC.
+<summary>Indice</summary>
+
+$$\overrightarrow{DP} = \frac{1}{4}\,\overrightarrow{DC}$$. N'oublie pas le contrôle « aplati ».
+
 </details>
 
 <details>
-<summary>Solution détaillée</summary>
 
-<mark style="color:orange;">1.</mark> Vecteur connu, puis partage :
+<summary>Solution</summary>
 
-$$\large \overrightarrow{AB} = \begin{pmatrix} 4 \\ 8 \end{pmatrix} = \overrightarrow{DC} \qquad \overrightarrow{DP} = \frac{3}{4}\begin{pmatrix} 4 \\ 8 \end{pmatrix} = \begin{pmatrix} 3 \\ 6 \end{pmatrix}$$
+**Étape 1 — Côté et partage**
 
-<mark style="color:orange;">2.</mark> Points D et C :
+$$\large \overrightarrow{DC} = \overrightarrow{AB} = \begin{pmatrix} 4 \\ 8 \end{pmatrix}$$
 
-$$\large \overrightarrow{OD} = \overrightarrow{OP} - \overrightarrow{DP} = \begin{pmatrix} 1 \\ 2 \end{pmatrix} \qquad \overrightarrow{OC} = \overrightarrow{OD} + \overrightarrow{DC} = \begin{pmatrix} 5 \\ 10 \end{pmatrix}$$
+$$\large \overrightarrow{DP} = \frac{1}{4}\begin{pmatrix} 4 \\ 8 \end{pmatrix} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}$$
 
-$$\Large \color{#2F9E44} D(1\,;\,2) \qquad C(5\,;\,10)$$
+&#x20;
 
-<mark style="color:orange;">3.</mark> Contrôle : AD = (2 ; 5) = BC ✓, et AD n'est pas colinéaire à AB : le parallélogramme n'est pas aplati.
+**Étape 2 — Les points**
 
-{% hint style="danger" %}
-Pensez toujours à ce contrôle géométrique : certaines variantes d'examen (comme l'exemple 1) donnent un parallélogramme <mark style="color:red;">dégénéré</mark>. Dans ce cas, il faut le signaler dans la réponse.
-{% endhint %}
+$$\large D = P - \overrightarrow{DP} = (0, 1)$$
+
+$$\large C = D + \overrightarrow{DC} = (4, 9)$$
+
+&#x20;
+
+**Étape 3 — Contrôle**
+
+$$\large \overrightarrow{AD} = \begin{pmatrix} 2 \\ 4 \end{pmatrix} = \frac{1}{2}\,\overrightarrow{AB}$$
+
+$$\overrightarrow{AD}$$ est colinéaire à $$\overrightarrow{AB}$$ : les quatre points sont **alignés**. Le parallélogramme est **aplati**, il faut le signaler.
+
+<figure><img src="../../../.gitbook/assets/alg09-parallelogramme.png" alt="Parallélogramme aplati" width="380"><figcaption><p>Les quatre points sont alignés.</p></figcaption></figure>
+
 </details>
+
+&#x20;
 
 ### Exercice 2 — Barycentre
 
-Le triangle ABC a pour barycentre S(−2 ; 1 ; −1), avec :
+Le triangle $$ABC$$ a pour barycentre $$S(-2, 1, -1)$$, avec :
 
 $$\large \overrightarrow{AB} = \begin{pmatrix} 6 \\ 3 \\ -4 \end{pmatrix} \qquad \overrightarrow{AC} = \begin{pmatrix} 0 \\ 6 \\ -2 \end{pmatrix}$$
 
-Trouver A, B et C.
+Trouver $$A$$, $$B$$ et $$C$$.
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-OA = OS − ⅓(AB + AC).
+<summary>Indice</summary>
+
+$$A = S - \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right)$$
+
 </details>
 
 <details>
-<summary>Solution détaillée</summary>
 
-<mark style="color:orange;">1.</mark> Somme et tiers :
+<summary>Solution</summary>
 
-$$\large \overrightarrow{AB} + \overrightarrow{AC} = \begin{pmatrix} 6 \\ 9 \\ -6 \end{pmatrix} \qquad \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right) = \begin{pmatrix} 2 \\ 3 \\ -2 \end{pmatrix}$$
+**Étape 1 — Somme et tiers**
 
-<mark style="color:orange;">2.</mark> Point A :
+$$\large \overrightarrow{AB} + \overrightarrow{AC} = \begin{pmatrix} 6 \\ 9 \\ -6 \end{pmatrix}$$
 
-$$\large \overrightarrow{OA} = \begin{pmatrix} -2 - 2 \\ 1 - 3 \\ -1 + 2 \end{pmatrix} = \begin{pmatrix} -4 \\ -2 \\ 1 \end{pmatrix}$$
+$$\large \frac{1}{3}\left(\overrightarrow{AB} + \overrightarrow{AC}\right) = \begin{pmatrix} 2 \\ 3 \\ -2 \end{pmatrix}$$
 
-$$\Large \color{#2F9E44} A(-4\,;\,-2\,;\,1) \qquad B(2\,;\,1\,;\,-3) \qquad C(-4\,;\,4\,;\,-1)$$
+&#x20;
 
-<mark style="color:orange;">3.</mark> Contrôle : ⅓(−4 + 2 − 4 ; −2 + 1 + 4 ; 1 − 3 − 1) = (−2 ; 1 ; −1) ✓.
+**Étape 2 — Les sommets**
+
+$$\large A = (-2 - 2,\ 1 - 3,\ -1 + 2) = (-4, -2, 1)$$
+
+$$\large B = A + \overrightarrow{AB} = (2, 1, -3)$$
+
+$$\large C = A + \overrightarrow{AC} = (-4, 4, -1)$$
+
+&#x20;
+
+**Étape 3 — Contrôle**
+
+$$\large \frac{A + B + C}{3} = \left(\frac{-6}{3},\ \frac{3}{3},\ \frac{-3}{3}\right) = (-2, 1, -1) \ \checkmark$$
+
 </details>
 
-### Exercice 3 — Vrai ou faux (Test 3A)
+&#x20;
 
-* a) Trois vecteurs a, b, c tels que a + b = c sont forcément linéairement dépendants.
-* b) Si 0·a + 0·b + 0·c = 0, alors a, b, c sont indépendants.
-* c) Trois vecteurs de ℝ² sont forcément dépendants.
-* d) Si a₁, a₂ ∈ ℝ³ et V = span(a₁, a₂), alors dim V ≤ 2.
-* e) ℝ² est un sous-espace vectoriel de ℝ³.
+### Exercice 3 — Dans une base de $$\mathbb{R}^3$$
+
+$$\vec{a} = (1, 0, 1)$$, $$\vec{b} = (0, 1, 1)$$, $$\vec{c} = (1, 1, 0)$$ forment une base (section 06). Trouver les coordonnées de $$\vec{u} = (3, 1, 2)$$ dans cette base.
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-Revenez à la **définition** de l'indépendance : c'est une **implication** qui porte sur **toutes** les combinaisons nulles. Pour e), un élément de ℝ² a-t-il 3 composantes ?
+<summary>Indice</summary>
+
+Additionne les trois équations : tu obtiens $$\alpha + \beta + \gamma$$ d'un coup.
+
 </details>
 
 <details>
-<summary>Solution détaillée</summary>
 
-<mark style="color:orange;">a)</mark> <mark style="color:green;">Vrai</mark> : a + b − c = 0 est une combinaison nulle non triviale (coefficients 1, 1, −1).
+<summary>Solution</summary>
 
-<mark style="color:orange;">b)</mark> <mark style="color:red;">Faux</mark> : la combinaison triviale est <mark style="color:red;">toujours</mark> nulle, pour n'importe quels vecteurs. Elle ne prouve rien.
+**Étape 1 — Le système**
 
-<mark style="color:orange;">c)</mark> <mark style="color:green;">Vrai</mark> : plus de n = 2 vecteurs dans ℝ² sont toujours dépendants.
+$$\large \begin{cases} \alpha + \gamma = 3 \\ \beta + \gamma = 1 \\ \alpha + \beta = 2 \end{cases}$$
 
-<mark style="color:orange;">d)</mark> <mark style="color:green;">Vrai</mark> : deux vecteurs engendrent un espace de dimension 0, 1 ou 2.
+&#x20;
 
-<mark style="color:orange;">e)</mark> <mark style="color:red;">Faux</mark> : les vecteurs de ℝ² ont 2 composantes, ceux de ℝ³ en ont 3 ; ℝ² n'est pas <mark style="color:blue;">inclus</mark> dans ℝ³ (le plan {z = 0} de ℝ³ lui « ressemble », mais c'est un autre ensemble).
+**Étape 2 — Additionner les trois lignes**
+
+$$\large 2(\alpha + \beta + \gamma) = 6$$
+
+$$\large \alpha + \beta + \gamma = 3$$
+
+&#x20;
+
+**Étape 3 — Retrancher chaque ligne de ce total**
+
+$$\large \beta = 3 - 3 = 0$$
+
+$$\large \alpha = 3 - 1 = 2$$
+
+$$\large \gamma = 3 - 2 = 1$$
+
+&#x20;
+
+**Résultat**
+
+$$\Large [\vec{u}]_{\mathcal{B}} = \begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$$
+
+Contrôle :
+
+$$\large 2\,(1, 0, 1) + (1, 1, 0) = (3, 1, 2) \ \checkmark$$
+
 </details>
+
+&#x20;
+
+### Exercice 4 — Vrai ou faux (Test 3A)
+
+* a) Si $$\vec{a} + \vec{b} = \vec{c}$$, alors $$\vec{a}$$, $$\vec{b}$$, $$\vec{c}$$ sont dépendants.
+* b) Si $$0\,\vec{a} + 0\,\vec{b} + 0\,\vec{c} = \vec{0}$$, alors $$\vec{a}$$, $$\vec{b}$$, $$\vec{c}$$ sont indépendants.
+* c) Trois vecteurs de $$\mathbb{R}^2$$ sont toujours dépendants.
+* d) Deux vecteurs de $$\mathbb{R}^3$$ engendrent un espace de dimension au plus $$2$$.
+* e) $$\mathbb{R}^2$$ est un sous-espace de $$\mathbb{R}^3$$.
+
+<details>
+
+<summary>Solution</summary>
+
+**a) Vrai.** $$\vec{c}$$ se fabrique avec $$\vec{a}$$ et $$\vec{b}$$ : il est en trop.
+
+**b) Faux.** « Zéro fois chaque vecteur » donne toujours $$\vec{0}$$, pour n'importe quels vecteurs. Ça ne prouve rien.
+
+**c) Vrai.** Plus de $$2$$ vecteurs dans $$\mathbb{R}^2$$ : toujours dépendants.
+
+**d) Vrai.** Deux vecteurs donnent au plus deux directions.
+
+**e) Faux.** Un vecteur de $$\mathbb{R}^2$$ a $$2$$ lignes, un vecteur de $$\mathbb{R}^3$$ en a $$3$$ : ce ne sont pas les mêmes objets.
+
+</details>
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">11</mark> · À retenir
+
+&#x20;
+
+{% hint style="success" %}
+* $$\overrightarrow{AB} = B - A$$, norme $$\sqrt{v_1^2 + v_2^2 + v_3^2}$$.
+* Chasles : retourner les « moins », emboîter les lettres.
+* Milieu $$\frac{A + B}{2}$$, barycentre $$\frac{A + B + C}{3}$$, partage $$A + k\,\overrightarrow{AB}$$.
+* Indépendants = aucun vecteur en trop. Dans le plan : $$a_1b_2 - a_2b_1 \neq 0$$.
+* Base = indépendants + on atteint tout. Coordonnées = les nombres de la recette, trouvés avec un système.
+* Dimension = nombre de vecteurs gardés avec la méthode « on garde ou on jette ».
+{% endhint %}
+
+&#x20;
+
+### Questions de révision
+
+1. Comment calcule-t-on le vecteur $$\overrightarrow{AB}$$ à partir des points $$A$$ et $$B$$ ?
+2. Que vaut $$\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CA}$$ ? Pourquoi ?
+3. Que veut dire « trois vecteurs sont dépendants », avec des mots simples ?
+4. Pourquoi quatre vecteurs de $$\mathbb{R}^3$$ ne peuvent-ils jamais être indépendants ?
+5. Quelle est la méthode pour trouver les coordonnées d'un vecteur dans une base ?
+
+&#x20;
+
+**Suite** → [9 bis. Vecteurs en pratique](09b-vecteurs-en-pratique.md) (corrigés de la série 5), puis [10. Produit scalaire](10-produit-scalaire-et-projection.md).

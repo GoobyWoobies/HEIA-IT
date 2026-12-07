@@ -1,273 +1,587 @@
 ---
+description: Le produit vectoriel et le produit mixte expliqués simplement — calcul pas à pas, règle de la main droite, aires, volumes, coplanarité, distance point-droite et point-plan, sens de rotation dans le plan.
 icon: cube
 ---
 
 # 11. Produit vectoriel et produit mixte
 
+<mark style="color:blue;">**Le produit vectoriel fabrique un vecteur perpendiculaire à deux autres. Sa longueur est une aire. Le produit mixte va un cran plus loin : c'est un volume.**</mark>
+
+&#x20;
+
 {% hint style="info" %}
-**Objectif** : calculer produits vectoriels et produits mixtes pour obtenir <mark style="color:blue;">aires</mark>, <mark style="color:blue;">volumes</mark>, <mark style="color:blue;">distances</mark> (point-droite, point-plan) et angles dans l'espace. C'est « Test 3 Pb 4 » et l'exercice « Maison des lapins crétins » des TE F-2.
+**En bref**
+
+* $$\vec{a} \times \vec{b}$$ est un **vecteur** perpendiculaire à $$\vec{a}$$ et à $$\vec{b}$$. Il n'existe que dans $$\mathbb{R}^3$$.
+* Sa **longueur** = l'**aire** du parallélogramme construit sur $$\vec{a}$$ et $$\vec{b}$$.
+* Le **produit mixte** $$[\vec{a}, \vec{b}, \vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c}$$ est un **nombre** : le **volume** de la « boîte » construite sur les trois vecteurs.
+* Résultat nul : $$\vec{a} \times \vec{b} = \vec{0}$$ si **parallèles**, $$[\vec{a}, \vec{b}, \vec{c}] = 0$$ si **coplanaires**.
 {% endhint %}
 
----
+&#x20;
 
-## 1. Introduction & définitions
+***
 
-### 1.1 Produit vectoriel (seulement dans ℝ³)
+&#x20;
 
-$$\Large \vec{a}\times\vec{b} = \begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix}\times\begin{pmatrix} b_1 \\ b_2 \\ b_3 \end{pmatrix} = \begin{pmatrix} a_2b_3 - a_3b_2 \\ a_3b_1 - a_1b_3 \\ a_1b_2 - a_2b_1 \end{pmatrix}$$
+## <mark style="color:purple;">01</mark> · À quoi ressemble $$\vec{a} \times \vec{b}$$ ?
+
+&#x20;
+
+Pose $$\vec{a}$$ et $$\vec{b}$$ à plat sur une table. $$\vec{a} \times \vec{b}$$ est un vecteur **planté droit** dans la table.
+
+| Information | Valeur |
+| ----------- | ------ |
+| **Direction** | perpendiculaire à $$\vec{a}$$ et à $$\vec{b}$$ |
+| **Sens** | règle de la **main droite** |
+| **Longueur** | l'aire du parallélogramme construit sur $$\vec{a}$$ et $$\vec{b}$$ |
+
+<figure><img src="../../../.gitbook/assets/alg11-produit-vectoriel.png" alt="Produit vectoriel" width="460"><figcaption><p>a × b est perpendiculaire au plan de a et b ; sa longueur est l'aire du parallélogramme vert.</p></figcaption></figure>
+
+&#x20;
+
+{% hint style="info" %}
+**Main droite** : pouce $$= \vec{a}$$, index $$= \vec{b}$$, le majeur (plié vers toi) donne $$\vec{a} \times \vec{b}$$.
+{% endhint %}
+
+&#x20;
+
+La longueur se calcule aussi avec l'angle $$\theta$$ entre les deux vecteurs :
+
+$$\Large \lVert\vec{a} \times \vec{b}\rVert = \lVert\vec{a}\rVert\,\lVert\vec{b}\rVert\sin\theta$$
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">02</mark> · Le calculer sans se tromper
+
+&#x20;
+
+$$\Large \vec{a} \times \vec{b} = \begin{pmatrix} a_2b_3 - a_3b_2 \\ a_3b_1 - a_1b_3 \\ a_1b_2 - a_2b_1 \end{pmatrix}$$
+
+&#x20;
 
 {% hint style="success" %}
-**Astuce de calcul** : pour la 1re composante, on <mark style="color:green;">cache la 1re ligne</mark> et on fait « produit en croix » des lignes 2 et 3 ; pour la 2e, on cache la 2e ligne et on fait les lignes 3 puis 1 ; pour la 3e, lignes 1 et 2.
+**Méthode : cacher une ligne**
+
+Écris $$\vec{a}$$ et $$\vec{b}$$ côte à côte, en colonnes.
+
+* **1re ligne du résultat** : cache la ligne 1, fais le produit en croix des lignes **2 et 3**.
+* **2e ligne** : produit en croix des lignes **3 et 1** (dans cet ordre).
+* **3e ligne** : produit en croix des lignes **1 et 2**.
+
+Produit en croix = « descendante moins montante ».
+
+Puis **toujours** contrôler : le résultat est perpendiculaire à $$\vec{a}$$ et à $$\vec{b}$$, donc les deux produits scalaires valent $$0$$.
 {% endhint %}
 
-<mark style="color:blue;">Propriétés géométriques</mark> — le résultat est un <mark style="color:green;">vecteur</mark> :
+&#x20;
 
-* <mark style="color:red;">perpendiculaire</mark> à a et à b (c'est un vecteur normal au plan qu'ils engendrent) ;
-* de sens donné par la <mark style="color:blue;">règle de la main droite</mark> (a = pouce, b = index, a × b = majeur) ;
-* de norme égale à l'<mark style="color:green;">aire du parallélogramme</mark> construit sur a et b :
+**Exemple** : $$\vec{a} = (1, 2, 0)$$ et $$\vec{b} = (-1, 1, 2)$$.
 
-$$\Large \boxed{\lVert\vec{a}\times\vec{b}\rVert = \lVert\vec{a}\rVert\,\lVert\vec{b}\rVert\sin\gamma}$$
+&#x20;
 
-<figure><img src="../../../.gitbook/assets/alg11-produit-vectoriel.png" alt="Produit vectoriel" width="460"><figcaption><p>a × b est normal au plan de a et b ; sa norme est l'aire du parallélogramme vert.</p></figcaption></figure>
+1re ligne (lignes 2 et 3) :
 
-<mark style="color:blue;">Propriétés algébriques</mark> :
+$$\large a_2b_3 - a_3b_2 = 2 \cdot 2 - 0 \cdot 1 = 4$$
 
-$$\large \vec{b}\times\vec{a} = -\vec{a}\times\vec{b} \qquad \vec{a}\times\vec{a} = \vec{0} \qquad \vec{a}\times\vec{b} = \vec{0} \iff \vec{a} \parallel \vec{b}$$
+2e ligne (lignes 3 et 1) :
+
+$$\large a_3b_1 - a_1b_3 = 0 \cdot (-1) - 1 \cdot 2 = -2$$
+
+3e ligne (lignes 1 et 2) :
+
+$$\large a_1b_2 - a_2b_1 = 1 \cdot 1 - 2 \cdot (-1) = 3$$
+
+&#x20;
+
+$$\Large \vec{a} \times \vec{b} = \begin{pmatrix} 4 \\ -2 \\ 3 \end{pmatrix}$$
+
+&#x20;
+
+Contrôles :
+
+$$\large (4, -2, 3) \cdot (1, 2, 0) = 4 - 4 + 0 = 0 \ \checkmark$$
+
+$$\large (4, -2, 3) \cdot (-1, 1, 2) = -4 - 2 + 6 = 0 \ \checkmark$$
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">03</mark> · Les règles à connaître
+
+&#x20;
+
+**Échanger change le signe** (la flèche se retourne) :
+
+$$\Large \vec{b} \times \vec{a} = -\,\vec{a} \times \vec{b}$$
+
+&#x20;
+
+**Parallèles = résultat nul** (le parallélogramme est aplati, son aire vaut $$0$$) :
+
+$$\Large \vec{a} \parallel \vec{b} \iff \vec{a} \times \vec{b} = \vec{0}$$
+
+En particulier :
+
+$$\large \vec{a} \times \vec{a} = \vec{0}$$
+
+&#x20;
+
+{% hint style="warning" %}
+**Ne pas confondre**
+
+* **Perpendiculaires** : produit **scalaire** nul, $$\vec{a} \cdot \vec{b} = 0$$.
+* **Parallèles** : produit **vectoriel** nul, $$\vec{a} \times \vec{b} = \vec{0}$$.
+{% endhint %}
+
+&#x20;
 
 {% hint style="danger" %}
-Le produit vectoriel est <mark style="color:red;">non associatif</mark> : en général a × (b × c) ≠ (a × b) × c.
+Les parenthèses comptent : en général $$\vec{a} \times (\vec{b} \times \vec{c}) \neq (\vec{a} \times \vec{b}) \times \vec{c}$$.
 {% endhint %}
 
-<mark style="color:blue;">Identité de Lagrange</mark> (pratique pour une aire sans calculer le produit vectoriel) :
+&#x20;
 
-$$\Large \lVert\vec{a}\times\vec{b}\rVert^2 = \lVert\vec{a}\rVert^2\lVert\vec{b}\rVert^2 - (\vec{a}, \vec{b})^2$$
+### Dans le plan : le déterminant
 
-### 1.2 Produit mixte
+Dans $$\mathbb{R}^2$$, on garde seulement la 3e ligne du produit vectoriel. C'est le **déterminant** :
 
-Le <mark style="color:blue;">produit mixte</mark> de trois vecteurs de ℝ³ est un <mark style="color:green;">nombre</mark> :
+$$\Large d = a_1b_2 - a_2b_1$$
 
-$$\Large \boxed{[\vec{a}, \vec{b}, \vec{c}] = (\vec{a}\times\vec{b}, \vec{c}) = \det\begin{pmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{pmatrix}}$$
+* $$|d|$$ = aire du parallélogramme (le triangle vaut $$\frac{|d|}{2}$$) ;
+* $$d > 0$$ : pour aller de $$\vec{a}$$ vers $$\vec{b}$$, on tourne dans le sens **antihoraire** ;
+* $$d < 0$$ : sens **horaire** ;
+* $$d = 0$$ : colinéaires.
 
-<figure><img src="../../../.gitbook/assets/alg11-parallelepipede.png" alt="Parallélépipède" width="440"><figcaption><p>La valeur absolue du produit mixte est le volume du parallélépipède.</p></figcaption></figure>
+&#x20;
 
-* |\[a, b, c]| est le <mark style="color:green;">volume du parallélépipède</mark> construit sur les trois vecteurs.
-* \[a, b, c] = 0 ⟺ les trois vecteurs sont <mark style="color:red;">coplanaires</mark> (linéairement dépendants).
-* Il est invariant par <mark style="color:blue;">permutation circulaire</mark> : \[a, b, c] = \[b, c, a] = \[c, a, b] ; il change de signe si l'on échange deux vecteurs.
-* Son <mark style="color:blue;">signe</mark> indique de quel côté du plan (a, b) se trouve c : positif si c est du côté de a × b.
+**Exemple** : $$\vec{a} = (3, 1)$$ et $$\vec{b} = (1, 4)$$.
 
-### 1.3 Le formulaire géométrique
+$$\large d = 3 \cdot 4 - 1 \cdot 1 = 11$$
 
-| Grandeur | Formule |
-| --- | --- |
-| Aire du parallélogramme ABDC | $$\lVert\overrightarrow{AB}\times\overrightarrow{AC}\rVert$$ |
-| Aire du triangle ABC | $$\frac{1}{2}\lVert\overrightarrow{AB}\times\overrightarrow{AC}\rVert$$ |
-| Distance de C à la droite (AB) | $$\dfrac{\lVert\overrightarrow{AB}\times\overrightarrow{AC}\rVert}{\lVert\overrightarrow{AB}\rVert}$$ (aire / base) |
-| Volume du parallélépipède | $$\lvert[\overrightarrow{AB}, \overrightarrow{AC}, \overrightarrow{AD}]\rvert$$ |
-| Volume du tétraèdre ABCD | $$\frac{1}{6}\lvert[\overrightarrow{AB}, \overrightarrow{AC}, \overrightarrow{AD}]\rvert$$ |
-| Volume d'une pyramide à base parallélogramme | $$\frac{1}{3}\lvert[\dots]\rvert$$ (deux tétraèdres) |
-| Distance de D au plan (ABC) | $$\dfrac{\lvert[\overrightarrow{AB}, \overrightarrow{AC}, \overrightarrow{AD}]\rvert}{\lVert\overrightarrow{AB}\times\overrightarrow{AC}\rVert}$$ (volume / aire de base) |
+$$d > 0$$ : de $$\vec{a}$$ vers $$\vec{b}$$, on tourne dans le sens antihoraire. L'aire du parallélogramme vaut $$11$$.
 
-Les deux formules de distance découlent de <mark style="color:green;">« aire = base × hauteur »</mark> et <mark style="color:green;">« volume = aire de base × hauteur »</mark>.
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">04</mark> · Aire d'un triangle et distance point-droite
+
+&#x20;
+
+Le triangle $$ABC$$ est la **moitié** du parallélogramme construit sur $$\overrightarrow{AB}$$ et $$\overrightarrow{AC}$$ :
+
+$$\Large \text{Aire}(ABC) = \frac{1}{2}\,\lVert\overrightarrow{AB} \times \overrightarrow{AC}\rVert$$
+
+&#x20;
+
+**Distance de $$C$$ à la droite $$(AB)$$.** C'est la **hauteur** du parallélogramme. Comme aire $$=$$ base $$\times$$ hauteur :
+
+$$\Large d(C, (AB)) = \frac{\text{aire}}{\text{base}} = \frac{\lVert\overrightarrow{AB} \times \overrightarrow{AC}\rVert}{\lVert\overrightarrow{AB}\rVert}$$
 
 <figure><img src="../../../.gitbook/assets/alg11-distance-droite.png" alt="Distance point-droite" width="480"><figcaption><p>La hauteur du parallélogramme est la distance de C à la droite (AB).</p></figcaption></figure>
 
----
+&#x20;
 
-## 2. Méthodes de résolution
+***
 
-```mermaid
-flowchart TD
-    A["4 points A, B, C, D dans l'espace"] --> B["Vecteurs issus d'un même sommet : AB, AC, AD"]
-    B --> C["n = AB × AC, vecteur normal au plan ABC"]
-    C --> D["Aire ABC = ‖n‖ / 2"]
-    C --> E["Distance C à (AB) = ‖n‖ / ‖AB‖"]
-    C --> F["Produit mixte : (n, AD)"]
-    F --> G["Volume tétraèdre = valeur absolue du mixte / 6"]
-    F --> H["Distance D au plan = valeur absolue du mixte / ‖n‖"]
-    F --> I["Signe du mixte : côté du plan où se trouve D"]
-```
+&#x20;
 
-<mark style="color:blue;">Conseils</mark> :
+## <mark style="color:purple;">05</mark> · Le produit mixte : un volume
 
-* Toujours partir <mark style="color:green;">du même sommet</mark> pour les trois vecteurs.
-* Calculer n = AB × AC <mark style="color:green;">une seule fois</mark> et le réutiliser.
-* Vérifier le produit vectoriel : (n, AB) = 0 et (n, AC) = 0.
+&#x20;
 
----
+On fait d'abord le produit vectoriel, puis un produit scalaire avec le troisième vecteur :
 
-## 3. Exemples de calculs détaillés
+$$\Large [\vec{a}, \vec{b}, \vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c}$$
 
-### Exemple 1 — Le problème complet (Test 3 Pb 4, variante A)
+Le résultat est un **nombre**.
 
-*A(1 ; −1 ; 2), B(2 ; 0 ; 1), C(3 ; −4 ; 1), D(2 ; 1 ; 5) en mètres. 𝒫 est le plan (ABC) et ℒ la droite (AD).*
+<figure><img src="../../../.gitbook/assets/alg11-parallelepipede.png" alt="Parallélépipède" width="440"><figcaption><p>La valeur absolue du produit mixte est le volume de la boîte.</p></figcaption></figure>
+
+&#x20;
+
+**Pourquoi un volume ?** Volume d'une boîte $$=$$ aire du fond $$\times$$ hauteur. $$\vec{a} \times \vec{b}$$ donne l'aire du fond, et le produit scalaire avec $$\vec{c}$$ ajoute la hauteur.
+
+&#x20;
+
+| Produit mixte | Ce que ça veut dire |
+| ------------- | ------------------- |
+| $$= 0$$ | volume nul : les trois vecteurs sont **coplanaires** (dépendants) |
+| $$> 0$$ | $$\vec{c}$$ est du **même côté** que $$\vec{a} \times \vec{b}$$ |
+| $$< 0$$ | $$\vec{c}$$ est du **côté opposé** |
+
+&#x20;
+
+**Exemple** : avec $$\vec{a} \times \vec{b} = (4, -2, 3)$$ (section 02) et $$\vec{c} = (2, 1, -1)$$.
+
+$$\large [\vec{a}, \vec{b}, \vec{c}] = 4 \cdot 2 + (-2) \cdot 1 + 3 \cdot (-1)$$
+
+$$\large [\vec{a}, \vec{b}, \vec{c}] = 8 - 2 - 3 = 3$$
+
+$$3 \neq 0$$ : les trois vecteurs ne sont **pas** coplanaires. Ils forment une base de $$\mathbb{R}^3$$.
+
+&#x20;
+
+{% hint style="info" %}
+**Ordre des vecteurs.** Tourner en rond ne change rien : $$[\vec{a}, \vec{b}, \vec{c}] = [\vec{b}, \vec{c}, \vec{a}] = [\vec{c}, \vec{a}, \vec{b}]$$. Échanger deux vecteurs change le signe.
+{% endhint %}
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">06</mark> · Le formulaire
+
+&#x20;
+
+Toutes les formules partent du **même sommet** $$A$$ et utilisent $$\vec{n} = \overrightarrow{AB} \times \overrightarrow{AC}$$.
+
+| On cherche | Formule | Idée |
+| ---------- | ------- | ---- |
+| Aire du triangle $$ABC$$ | $$\dfrac{\lVert\vec{n}\rVert}{2}$$ | moitié du parallélogramme |
+| Distance de $$C$$ à $$(AB)$$ | $$\dfrac{\lVert\vec{n}\rVert}{\lVert\overrightarrow{AB}\rVert}$$ | aire / base |
+| Volume de la boîte | $$\lvert\vec{n} \cdot \overrightarrow{AD}\rvert$$ | produit mixte |
+| Volume du tétraèdre $$ABCD$$ | $$\dfrac{\lvert\vec{n} \cdot \overrightarrow{AD}\rvert}{6}$$ | un sixième de la boîte |
+| Volume d'une pyramide à base parallélogramme | $$\dfrac{\lvert\vec{n} \cdot \overrightarrow{AS}\rvert}{3}$$ | deux tétraèdres |
+| Distance de $$D$$ au plan $$(ABC)$$ | $$\dfrac{\lvert\vec{n} \cdot \overrightarrow{AD}\rvert}{\lVert\vec{n}\rVert}$$ | volume / aire du fond |
+
+&#x20;
+
+{% hint style="success" %}
+**Méthode type examen (quatre points $$A$$, $$B$$, $$C$$, $$D$$)**
+
+1. Calculer $$\overrightarrow{AB}$$, $$\overrightarrow{AC}$$, $$\overrightarrow{AD}$$ (toujours depuis $$A$$).
+2. Calculer $$\vec{n} = \overrightarrow{AB} \times \overrightarrow{AC}$$ **une seule fois**, et le contrôler.
+3. Calculer $$\lVert\vec{n}\rVert$$ et le produit mixte $$\vec{n} \cdot \overrightarrow{AD}$$.
+4. Brancher dans le tableau.
+{% endhint %}
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">07</mark> · Exemples d'examen pas à pas
+
+&#x20;
+
+### Exemple 1 — Le problème complet (Test 3)
+
+*$$A(1, -1, 2)$$, $$B(2, 0, 1)$$, $$C(3, -4, 1)$$, $$D(2, 1, 5)$$, en mètres.*
 
 <figure><img src="../../../.gitbook/assets/alg11-tetraedre.png" alt="Tétraèdre ABCD" width="440"><figcaption></figcaption></figure>
 
-<mark style="color:orange;">Vecteurs de base :</mark>
+&#x20;
+
+**Étape 1 — Les vecteurs depuis $$A$$**
 
 $$\large \overrightarrow{AB} = \begin{pmatrix} 1 \\ 1 \\ -1 \end{pmatrix} \qquad \overrightarrow{AC} = \begin{pmatrix} 2 \\ -3 \\ -1 \end{pmatrix} \qquad \overrightarrow{AD} = \begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix}$$
 
-<mark style="color:orange;">Produit vectoriel :</mark>
+&#x20;
 
-$$\large \overrightarrow{AB}\times\overrightarrow{AC} = \begin{pmatrix} 1\cdot(-1) - (-1)(-3) \\ (-1)\cdot 2 - 1\cdot(-1) \\ 1\cdot(-3) - 1\cdot 2 \end{pmatrix} = \begin{pmatrix} -4 \\ -1 \\ -5 \end{pmatrix} \qquad \lVert\cdot\rVert = \sqrt{42}$$
+**Étape 2 — Le produit vectoriel**
 
-Vérification : (n, AB) = −4 − 1 + 5 = 0 ✓.
+$$\large n_1 = 1 \cdot (-1) - (-1) \cdot (-3) = -4$$
 
-<mark style="color:orange;">a) Aire du triangle ABC</mark> :
+$$\large n_2 = (-1) \cdot 2 - 1 \cdot (-1) = -1$$
 
-$$\large \frac{\sqrt{42}}{2} \approx \color{#2F9E44}3{,}24 \text{ m}^2$$
+$$\large n_3 = 1 \cdot (-3) - 1 \cdot 2 = -5$$
 
-<mark style="color:orange;">b) Distance de C à (AB)</mark> :
+$$\large \vec{n} = \begin{pmatrix} -4 \\ -1 \\ -5 \end{pmatrix} \qquad \lVert\vec{n}\rVert = \sqrt{16 + 1 + 25} = \sqrt{42}$$
 
-$$\large \frac{\sqrt{42}}{\sqrt{3}} = \sqrt{14} \approx \color{#2F9E44}3{,}74 \text{ m}$$
+Contrôle :
 
-<mark style="color:orange;">Produit mixte :</mark>
+$$\large \vec{n} \cdot \overrightarrow{AB} = -4 - 1 + 5 = 0 \ \checkmark$$
 
-$$\large [\overrightarrow{AB}, \overrightarrow{AC}, \overrightarrow{AD}] = (-4)(1) + (-1)(2) + (-5)(3) = -21$$
+&#x20;
 
-<mark style="color:orange;">c) Distance de D au plan</mark> (même valeur que l'aire, par hasard) :
+**Étape 3 — Le produit mixte**
 
-$$\large \frac{\lvert -21 \rvert}{\sqrt{42}} = \frac{\sqrt{42}}{2} \approx \color{#2F9E44}3{,}24 \text{ m}$$
+$$\large \vec{n} \cdot \overrightarrow{AD} = -4 - 2 - 15 = -21$$
 
-<mark style="color:orange;">d) Volume du tétraèdre</mark> :
+&#x20;
 
-$$\large V = \frac{21}{6} = \color{#2F9E44}3{,}5 \text{ m}^3$$
+**a) Aire du triangle $$ABC$$**
 
-<mark style="color:orange;">e) Angle entre n (normal, côté D) et AD.</mark> Le mixte est <mark style="color:red;">négatif</mark> : D est du côté <mark style="color:red;">opposé</mark> à AB × AC. Le normal qui pointe vers D est donc n = (4 ; 1 ; 5) :
+$$\large \frac{\sqrt{42}}{2} \approx 3{,}24 \text{ m}^2$$
 
-$$\large \cos\gamma = \frac{(\vec{n}, \overrightarrow{AD})}{\lVert\vec{n}\rVert\,\lVert\overrightarrow{AD}\rVert} = \frac{21}{\sqrt{42}\,\sqrt{14}} = \frac{\sqrt{3}}{2} \quad\Rightarrow\quad \color{#2F9E44}\gamma = 30°$$
+&#x20;
 
-<mark style="color:orange;">f) Point X ∈ ℒ, du même côté que D, tel que V(ABCX) = 7 m³.</mark> On pose AX = λ AD avec λ > 0. Le produit mixte est linéaire :
+**b) Distance de $$C$$ à $$(AB)$$**
 
-$$\large V(ABCX) = \frac{1}{6}\lvert[\overrightarrow{AB}, \overrightarrow{AC}, \lambda\overrightarrow{AD}]\rvert = \frac{21\lambda}{6} = 7 \quad\Rightarrow\quad \lambda = 2$$
+$$\large \frac{\sqrt{42}}{\sqrt{3}} = \sqrt{14} \approx 3{,}74 \text{ m}$$
 
-$$\large \overrightarrow{OX} = \overrightarrow{OA} + 2\overrightarrow{AD} = \begin{pmatrix} 3 \\ 3 \\ 8 \end{pmatrix} \quad\Rightarrow\quad \color{#2F9E44}X(3\,;\,3\,;\,8)$$
+&#x20;
 
-### Exemple 2 — Calculs directs (Test 3 Pb 4, variante A)
+**c) Distance de $$D$$ au plan $$(ABC)$$**
 
-*Calculer (a, b), a × b, \[a, b, c] pour :*
+$$\large \frac{21}{\sqrt{42}} = \frac{\sqrt{42}}{2} \approx 3{,}24 \text{ m}$$
 
-$$\large \vec{a} = \begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix} \quad \vec{b} = \begin{pmatrix} 1 \\ -1 \\ 3 \end{pmatrix} \quad \vec{c} = \begin{pmatrix} 3 \\ 1 \\ -1 \end{pmatrix}$$
+&#x20;
 
-$$\large (\vec{a}, \vec{b}) = \color{#2F9E44}0 \qquad \vec{a}\times\vec{b} = \begin{pmatrix} 1\cdot 3 - 0\cdot(-1) \\ 0\cdot 1 - 1\cdot 3 \\ 1\cdot(-1) - 1\cdot 1 \end{pmatrix} = \color{#2F9E44}\begin{pmatrix} 3 \\ -3 \\ -2 \end{pmatrix}$$
+**d) Volume du tétraèdre**
 
-$$\large [\vec{a}, \vec{b}, \vec{c}] = (\vec{a}\times\vec{b}, \vec{c}) = 9 - 3 + 2 = \color{#2F9E44}8$$
+$$\large V = \frac{21}{6} = 3{,}5 \text{ m}^3$$
 
-### Exemple 3 — Pyramide (TE F-2, « Maison des lapins crétins »)
+&#x20;
 
-*Une pyramide a pour base le carré ABCD au sol avec A(1 ; 1 ; 0), B(5 ; −1 ; 0), C(7 ; 3 ; 0), D(3 ; 5 ; 0) et pour sommet S(4 ; 2 ; 9). Montrer que la base est un carré et calculer le volume.*
+**e) Angle entre $$\overrightarrow{AD}$$ et la normale du côté de $$D$$**
+
+Le produit mixte est **négatif** : $$D$$ est du côté opposé à $$\vec{n}$$. La normale qui pointe vers $$D$$ est donc :
+
+$$\large -\vec{n} = \begin{pmatrix} 4 \\ 1 \\ 5 \end{pmatrix}$$
+
+$$\large \cos\gamma = \frac{(-\vec{n}) \cdot \overrightarrow{AD}}{\lVert\vec{n}\rVert\,\lVert\overrightarrow{AD}\rVert} = \frac{21}{\sqrt{42}\,\sqrt{14}}$$
+
+$$\large \cos\gamma = \frac{\sqrt{3}}{2}$$
+
+$$\large \gamma = 30°$$
+
+&#x20;
+
+**f) Point $$X$$ sur la droite $$(AD)$$, du côté de $$D$$, avec un volume $$V(ABCX) = 7 \text{ m}^3$$**
+
+On pose $$\overrightarrow{AX} = \lambda\,\overrightarrow{AD}$$ avec $$\lambda > 0$$. Le volume est multiplié par $$\lambda$$ :
+
+$$\large \frac{21\,\lambda}{6} = 7$$
+
+$$\large \lambda = 2$$
+
+$$\large X = A + 2\,\overrightarrow{AD} = (3, 3, 8)$$
+
+&#x20;
+
+### Exemple 2 — Pyramide à base carrée (TE, « Maison des lapins crétins »)
+
+*Base $$A(1, 1, 0)$$, $$B(5, -1, 0)$$, $$C(7, 3, 0)$$, $$D(3, 5, 0)$$, sommet $$S(4, 2, 9)$$. Montrer que la base est un carré et calculer le volume.*
 
 <figure><img src="../../../.gitbook/assets/alg11-pyramide.png" alt="Pyramide" width="400"><figcaption></figcaption></figure>
 
-<mark style="color:orange;">Carré</mark> :
+&#x20;
+
+**Étape 1 — La base est un carré**
 
 $$\large \overrightarrow{AB} = \begin{pmatrix} 4 \\ -2 \\ 0 \end{pmatrix} = \overrightarrow{DC} \qquad \overrightarrow{AD} = \begin{pmatrix} 2 \\ 4 \\ 0 \end{pmatrix}$$
 
-* AB = DC : <mark style="color:blue;">parallélogramme</mark> ;
-* ‖AB‖ = ‖AD‖ = √20 : <mark style="color:blue;">losange</mark> ;
-* (AB, AD) = 8 − 8 = 0 : <mark style="color:blue;">angle droit</mark>.
+* $$\overrightarrow{AB} = \overrightarrow{DC}$$ : parallélogramme ;
+* $$\lVert\overrightarrow{AB}\rVert = \lVert\overrightarrow{AD}\rVert = \sqrt{20}$$ : losange ;
+* $$\overrightarrow{AB} \cdot \overrightarrow{AD} = 8 - 8 = 0$$ : angle droit.
 
-C'est un <mark style="color:green;">carré</mark>.
+C'est un **carré**.
 
-<mark style="color:orange;">Volume</mark> : la pyramide se coupe en deux tétraèdres ABDS et BCDS de même volume, donc V = ⅓ |\[AB, AD, AS]| :
+&#x20;
 
-$$\large \overrightarrow{AB}\times\overrightarrow{AD} = \begin{pmatrix} 0 \\ 0 \\ 20 \end{pmatrix} \qquad \overrightarrow{AS} = \begin{pmatrix} 3 \\ 1 \\ 9 \end{pmatrix} \qquad [\dots] = 20\cdot 9 = 180$$
+**Étape 2 — Le produit vectoriel**
 
-$$\Large V = \frac{180}{3} = \color{#2F9E44}60 \text{ unités}^3$$
+$$\large \overrightarrow{AB} \times \overrightarrow{AD} = \begin{pmatrix} 0 \\ 0 \\ 20 \end{pmatrix}$$
 
-<mark style="color:blue;">Contrôle</mark> avec la formule du collège : aire de base 20, hauteur 9, V = ⅓ · 20 · 9 = 60 ✓.
+&#x20;
 
----
+**Étape 3 — Le produit mixte**
 
-## 4. Visualisation : de l'aire au volume
+$$\large \overrightarrow{AS} = \begin{pmatrix} 3 \\ 1 \\ 9 \end{pmatrix}$$
 
-```mermaid
-flowchart LR
-    A["2 vecteurs"] -- "produit vectoriel" --> B["Vecteur normal n, ‖n‖ = aire du parallélogramme"]
-    B -- "produit scalaire avec un 3e vecteur" --> C["Produit mixte = volume signé du parallélépipède"]
-    C -- "÷ 6" --> D["Volume du tétraèdre"]
-    C -- "÷ ‖n‖" --> E["Hauteur = distance point-plan"]
-```
+$$\large (\overrightarrow{AB} \times \overrightarrow{AD}) \cdot \overrightarrow{AS} = 20 \cdot 9 = 180$$
 
----
+&#x20;
 
-## 5. Exercices pratiques
+**Étape 4 — Le volume** (pyramide à base parallélogramme $$=$$ deux tétraèdres)
 
-### Exercice 1 — Calculs de base (Test 3 Pb 4, variante B)
+$$\Large V = \frac{180}{3} = 60$$
 
-Calculer (a, b), a × b et \[a, b, c]. Les trois vecteurs sont-ils coplanaires ?
+Contrôle avec la formule classique :
 
-$$\large \vec{a} = \begin{pmatrix} 1 \\ 2 \\ 0 \end{pmatrix} \quad \vec{b} = \begin{pmatrix} -1 \\ 1 \\ 2 \end{pmatrix} \quad \vec{c} = \begin{pmatrix} 2 \\ 1 \\ -1 \end{pmatrix}$$
+$$\large V = \frac{1}{3} \cdot \text{aire de base} \cdot \text{hauteur} = \frac{1}{3} \cdot 20 \cdot 9 = 60 \ \checkmark$$
+
+&#x20;
+
+***
+
+&#x20;
+
+## <mark style="color:purple;">08</mark> · Exercices
+
+&#x20;
+
+### Exercice 1 — Calculs directs (Test 3)
+
+Calculer $$\vec{a} \cdot \vec{b}$$, $$\vec{a} \times \vec{b}$$ et $$[\vec{a}, \vec{b}, \vec{c}]$$.
+
+$$\large \vec{a} = \begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix} \qquad \vec{b} = \begin{pmatrix} 1 \\ -1 \\ 3 \end{pmatrix} \qquad \vec{c} = \begin{pmatrix} 3 \\ 1 \\ -1 \end{pmatrix}$$
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-Calculez a × b composante par composante, vérifiez qu'il est orthogonal à a, puis faites le produit scalaire avec c.
+<summary>Indice</summary>
+
+Cache une ligne à la fois pour le produit vectoriel, puis fais le produit scalaire du résultat avec $$\vec{c}$$.
+
 </details>
 
 <details>
-<summary>Solution détaillée</summary>
 
-<mark style="color:orange;">1.</mark> (a, b) = −1 + 2 + 0 = <mark style="color:green;">1</mark>.
+<summary>Solution</summary>
 
-<mark style="color:orange;">2.</mark> Produit vectoriel :
+**Produit scalaire**
 
-$$\large \vec{a}\times\vec{b} = \begin{pmatrix} 2\cdot 2 - 0\cdot 1 \\ 0\cdot(-1) - 1\cdot 2 \\ 1\cdot 1 - 2\cdot(-1) \end{pmatrix} = \color{#2F9E44}\begin{pmatrix} 4 \\ -2 \\ 3 \end{pmatrix}$$
+$$\large \vec{a} \cdot \vec{b} = 1 - 1 + 0 = 0$$
 
-Contrôle : (a × b, a) = 4 − 4 + 0 = 0 ✓.
+&#x20;
 
-<mark style="color:orange;">3.</mark> \[a, b, c] = 8 − 2 − 3 = <mark style="color:green;">3 ≠ 0</mark> : les vecteurs <mark style="color:red;">ne sont pas</mark> coplanaires.
+**Produit vectoriel**
+
+$$\large 1 \cdot 3 - 0 \cdot (-1) = 3$$
+
+$$\large 0 \cdot 1 - 1 \cdot 3 = -3$$
+
+$$\large 1 \cdot (-1) - 1 \cdot 1 = -2$$
+
+$$\large \vec{a} \times \vec{b} = \begin{pmatrix} 3 \\ -3 \\ -2 \end{pmatrix}$$
+
+Contrôle :
+
+$$\large (3, -3, -2) \cdot (1, -1, 3) = 3 + 3 - 6 = 0 \ \checkmark$$
+
+&#x20;
+
+**Produit mixte**
+
+$$\large [\vec{a}, \vec{b}, \vec{c}] = 9 - 3 + 2 = 8$$
+
 </details>
 
-### Exercice 2 — Tétraèdre (Test 3 Pb 4, 2023)
+&#x20;
 
-A(1 ; 2 ; 2), B(2 ; 1 ; −2), C(1 ; 1 ; 1), D(0 ; −2 ; 3). Calculer a) le volume du tétraèdre ABCD ; b) l'aire du triangle ABC ; c) la distance de D au plan (ABC).
+### Exercice 2 — Tétraèdre (Test 3, 2023)
+
+$$A(1, 2, 2)$$, $$B(2, 1, -2)$$, $$C(1, 1, 1)$$, $$D(0, -2, 3)$$. Calculer :
+
+* a) le volume du tétraèdre $$ABCD$$ ;
+* b) l'aire du triangle $$ABC$$ ;
+* c) la distance de $$D$$ au plan $$(ABC)$$.
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-Partez de A : AB, AC, AD. Calculez n = AB × AC, puis (n, AD).
+<summary>Indice</summary>
+
+Pars de $$A$$. Calcule $$\vec{n} = \overrightarrow{AB} \times \overrightarrow{AC}$$, puis $$\vec{n} \cdot \overrightarrow{AD}$$.
+
 </details>
 
 <details>
-<summary>Solution détaillée</summary>
 
-<mark style="color:orange;">1.</mark> Vecteurs :
+<summary>Solution</summary>
+
+**Étape 1 — Vecteurs**
 
 $$\large \overrightarrow{AB} = \begin{pmatrix} 1 \\ -1 \\ -4 \end{pmatrix} \quad \overrightarrow{AC} = \begin{pmatrix} 0 \\ -1 \\ -1 \end{pmatrix} \quad \overrightarrow{AD} = \begin{pmatrix} -1 \\ -4 \\ 1 \end{pmatrix}$$
 
-<mark style="color:orange;">2.</mark> Normal :
+&#x20;
 
-$$\large \vec{n} = \overrightarrow{AB}\times\overrightarrow{AC} = \begin{pmatrix} -3 \\ 1 \\ -1 \end{pmatrix} \qquad \lVert\vec{n}\rVert = \sqrt{11}$$
+**Étape 2 — Produit vectoriel**
 
-<mark style="color:orange;">3.</mark> Mixte : (n, AD) = 3 − 4 − 1 = −2.
+$$\large n_1 = (-1)(-1) - (-4)(-1) = 1 - 4 = -3$$
 
-$$\large \text{a) } V = \frac{2}{6} = \color{#2F9E44}\frac{1}{3} \qquad \text{b) } \mathcal{A} = \frac{\sqrt{11}}{2} \approx \color{#2F9E44}1{,}66 \qquad \text{c) } d = \frac{2}{\sqrt{11}} \approx \color{#2F9E44}0{,}60$$
+$$\large n_2 = (-4) \cdot 0 - 1 \cdot (-1) = 1$$
+
+$$\large n_3 = 1 \cdot (-1) - (-1) \cdot 0 = -1$$
+
+$$\large \vec{n} = \begin{pmatrix} -3 \\ 1 \\ -1 \end{pmatrix} \qquad \lVert\vec{n}\rVert = \sqrt{11}$$
+
+&#x20;
+
+**Étape 3 — Produit mixte**
+
+$$\large \vec{n} \cdot \overrightarrow{AD} = 3 - 4 - 1 = -2$$
+
+&#x20;
+
+**Résultats**
+
+$$\large \text{a) } V = \frac{2}{6} = \frac{1}{3}$$
+
+$$\large \text{b) } \mathcal{A} = \frac{\sqrt{11}}{2} \approx 1{,}66$$
+
+$$\large \text{c) } d = \frac{2}{\sqrt{11}} \approx 0{,}60$$
+
 </details>
 
-### Exercice 3 — Vrai ou faux (Test 3 Pb 4, 2023)
+&#x20;
 
-* a) Pour tous a, b ∈ ℝ³ : (a + b) × (a − b) = 2(b × a).
-* b) Si a, b, c sont coplanaires, alors (a × b) × c = 0.
-* c) Si ‖AB‖ = 4, ‖AC‖ = 3 et l'angle BAC vaut 30°, alors ‖AB × AC‖ = 6.
-* d) Pour e₁, e₂, e₃ la base canonique, \[e₁, e₂, e₃] = 1.
+### Exercice 3 — Vrai ou faux (Test 3, 2023)
+
+* a) $$(\vec{a} + \vec{b}) \times (\vec{a} - \vec{b}) = 2\,(\vec{b} \times \vec{a})$$.
+* b) Si $$\vec{a}$$, $$\vec{b}$$, $$\vec{c}$$ sont coplanaires, alors $$(\vec{a} \times \vec{b}) \times \vec{c} = \vec{0}$$.
+* c) Si $$\lVert\overrightarrow{AB}\rVert = 4$$, $$\lVert\overrightarrow{AC}\rVert = 3$$ et l'angle en $$A$$ vaut $$30°$$, alors $$\lVert\overrightarrow{AB} \times \overrightarrow{AC}\rVert = 6$$.
+* d) $$[\vec{e}_1, \vec{e}_2, \vec{e}_3] = 1$$.
 
 <details>
-<summary>Cliquez pour voir l'indice</summary>
 
-a) Développez en utilisant a × a = 0 et l'anticommutativité. b) Où se trouve a × b par rapport au plan ? Est-il parallèle à c ? c) ‖a × b‖ = ‖a‖‖b‖ sin γ.
+<summary>Solution</summary>
+
+**a) Vrai.** On développe, avec $$\vec{a} \times \vec{a} = \vec{0}$$ et $$\vec{b} \times \vec{b} = \vec{0}$$ :
+
+$$\large (\vec{a} + \vec{b}) \times (\vec{a} - \vec{b}) = -\,\vec{a} \times \vec{b} + \vec{b} \times \vec{a}$$
+
+$$\large = \vec{b} \times \vec{a} + \vec{b} \times \vec{a} = 2\,(\vec{b} \times \vec{a})$$
+
+&#x20;
+
+**b) Faux.** $$\vec{a} \times \vec{b}$$ est perpendiculaire au plan, $$\vec{c}$$ est dans le plan. Ils sont **perpendiculaires**, pas parallèles : c'est leur produit **scalaire** qui est nul, pas leur produit vectoriel.
+
+&#x20;
+
+**c) Vrai.**
+
+$$\large 4 \cdot 3 \cdot \sin 30° = 12 \cdot \frac{1}{2} = 6$$
+
+&#x20;
+
+**d) Vrai.** C'est le volume du cube de côté $$1$$.
+
 </details>
 
-<details>
-<summary>Solution détaillée</summary>
+&#x20;
 
-<mark style="color:orange;">a)</mark> <mark style="color:green;">Vrai</mark> :
+***
 
-$$\large (\vec{a} + \vec{b})\times(\vec{a} - \vec{b}) = \underbrace{\vec{a}\times\vec{a}}_{\vec 0} - \vec{a}\times\vec{b} + \vec{b}\times\vec{a} - \underbrace{\vec{b}\times\vec{b}}_{\vec 0} = 2(\vec{b}\times\vec{a})$$
+&#x20;
 
-<mark style="color:orange;">b)</mark> <mark style="color:red;">Faux</mark> : a × b est perpendiculaire au plan, et c est dans le plan ; ils sont orthogonaux, donc leur produit <mark style="color:blue;">scalaire</mark> est nul, mais leur produit <mark style="color:blue;">vectoriel</mark> a pour norme ‖a × b‖ ‖c‖ ≠ 0 en général.
+## <mark style="color:purple;">09</mark> · À retenir
 
-<mark style="color:orange;">c)</mark> <mark style="color:green;">Vrai</mark> : 4 · 3 · sin 30° = 12 · ½ = 6.
+&#x20;
 
-<mark style="color:orange;">d)</mark> <mark style="color:green;">Vrai</mark> : e₁ × e₂ = e₃ et (e₃, e₃) = 1 (c'est le volume du cube unité).
-</details>
+{% hint style="success" %}
+* $$\vec{a} \times \vec{b}$$ : cacher une ligne, produit en croix des deux autres. Puis contrôler avec deux produits scalaires nuls.
+* $$\vec{b} \times \vec{a} = -\,\vec{a} \times \vec{b}$$. Parallèles $$\iff \vec{a} \times \vec{b} = \vec{0}$$.
+* $$\lVert\vec{a} \times \vec{b}\rVert$$ = aire du parallélogramme. Triangle : la moitié.
+* $$[\vec{a}, \vec{b}, \vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c}$$ = volume. $$0$$ = coplanaires.
+* Tétraèdre : $$\frac{1}{6}$$ du produit mixte. Distance = aire / base, ou volume / aire du fond.
+* Dans le plan : $$d = a_1b_2 - a_2b_1$$, son signe donne le sens de rotation.
+{% endhint %}
+
+&#x20;
+
+### Questions de révision
+
+1. Dans quelle direction pointe $$\vec{a} \times \vec{b}$$ ?
+2. Comment vérifie-t-on qu'un produit vectoriel est juste ?
+3. Pourquoi $$\vec{a} \times \vec{b} = \vec{0}$$ quand les vecteurs sont parallèles ?
+4. Que veut dire un produit mixte nul ?
+5. Comment obtient-on la distance d'un point à un plan à partir d'un volume et d'une aire ?
+
+&#x20;
+
+**Suite** → [11 bis. Produit vectoriel en pratique](11b-produit-vectoriel-en-pratique.md) (corrigés de la série 7), puis [12. Droites et plans](12-droites-et-plans.md).
