@@ -41,7 +41,7 @@ Pose $$\vec{a}$$ et $$\vec{b}$$ à plat sur une table. $$\vec{a} \times \vec{b}$
 &#x20;
 
 {% hint style="info" %}
-**Main droite** : pouce $$= \vec{a}$$, index $$= \vec{b}$$, le majeur (plié vers toi) donne $$\vec{a} \times \vec{b}$$.
+**Main droite** : les quatre doigts tournent de $$\vec{a}$$ vers $$\vec{b}$$, le **pouce** donne $$\vec{a} \times \vec{b}$$. Autre geste : index $$= \vec{a}$$, majeur $$= \vec{b}$$, pouce $$=$$ le résultat.
 {% endhint %}
 
 &#x20;
