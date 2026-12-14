@@ -11,7 +11,7 @@ coverY: 0
 
 <mark style="color:blue;">**Toute la théorie de mes cours, expliquée simplement, au même endroit.**</mark>
 
-Ce GitBook regroupe mes notes de la **HEIA-FR** (filière Informatique et systèmes de communication), réparties en **deux sections** : les modules d'informatique d'un côté, les autres cours (langues, maths, économie) de l'autre. Chaque page est pensée pour être **lue et comprise**, pas seulement relue avant l'examen : analogies, schémas, exemples et questions de révision.
+Ce GitBook regroupe mes notes de la **HEIA-FR** (filière Informatique et systèmes de communication), réparties en **deux sections** : les modules d'informatique d'un côté, les autres cours (langues, maths, économie, communication) de l'autre. Chaque page est pensée pour être **lue et comprise**, pas seulement relue avant l'examen : analogies, schémas, exemples et questions de révision.
 
 {% hint style="info" %}
 **En bref**
@@ -37,6 +37,7 @@ flowchart LR
     AC --> AN["Anglais"]
     AC --> MA["Mathématiques"]
     AC --> E["Économie<br/>et Droit IT"]
+    AC --> CO["Communication"]
 
     style H fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
     style ISC fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
@@ -49,6 +50,7 @@ flowchart LR
     style AN fill:#fff7ed,stroke:#f97316,color:#7c2d12
     style MA fill:#fff7ed,stroke:#f97316,color:#7c2d12
     style E fill:#fff7ed,stroke:#f97316,color:#7c2d12
+    style CO fill:#fff7ed,stroke:#f97316,color:#7c2d12
 ```
 
 ### Informatique et systèmes de communication
@@ -96,6 +98,10 @@ Réseaux locaux et Wireshark, Ethernet à l'oscilloscope, fibre optique, Nyquist
 #### [Économie et Droit IT](economie-droit-it/README.md)
 
 Culture générale d'entreprise et droit appliqué à l'informatique.
+
+#### [Communication](communication/communication.md)
+
+[Non-verbal](communication/01-premiere-impression.md), [écoute active](communication/06-ecoute-active.md), [public cible](communication/07-public-cible.md), [elevator pitch](communication/02-elevator-pitch.md) et prise de parole en public.
 {% endcolumn %}
 {% endcolumns %}
 
@@ -113,6 +119,7 @@ Culture générale d'entreprise et droit appliqué à l'informatique.
 | Autres     | Anglais                     | <mark style="color:green;">Conjugaison (9), grammaire (8)</mark>          |
 | Autres     | Mathématiques               | <mark style="color:green;">Algèbre (23), Analyse (11)</mark> |
 | Autres     | Économie et Droit IT        | <mark style="color:green;">Introduction (6 pages)</mark>              |
+| Autres     | Communication               | <mark style="color:green;">11 chapitres, questions de révision</mark>  |
 
 ***
 
@@ -191,8 +198,10 @@ Les couleurs ont toujours un sens :
 │   ├── maths.md           # Page d'accueil du cours
 │   ├── algebre/
 │   └── analyse/
-└── economie-droit-it/
-    └── 01-introduction/
+├── economie-droit-it/
+│   └── 01-introduction/
+└── communication/
+    └── communication.md   # Page d'accueil du cours
 ```
 
 **Conventions :**
